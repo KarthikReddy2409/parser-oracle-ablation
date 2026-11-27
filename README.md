@@ -3,6 +3,15 @@
 Code release for the paper "Which Stage Breaks? Oracle Ablation of Modular Document Parsing Pipelines" (Karthik Lokendhar Reddy Abba).
 License: GPL-3.0-or-later (`LICENSE`); third-party components: `THIRD_PARTY.md`.
 
+**Paper:** [arXiv:XXXX.XXXXX](https://arxiv.org/abs/XXXX.XXXXX) (link to be updated once the arXiv identifier is assigned).
+
+## Key findings
+For three open-source parsers (MinerU, Docling, Marker), one stage at a time is replaced with OmniDocBench ground truth and 1,400 held-out pages are scored with paired bootstrap confidence intervals:
+- Each tool fails at a different stage: tables for MinerU; layout and reading order for Marker (narrowly ahead of tables, not robust to document clustering, on a baseline below its published score); and formulas for Docling, whose default configuration has no formula recognition.
+- Tables are a major cost for all three (+16.5 to +29.6 TEDS), while perfect text recognition improves text edit distance by at most 4.2 points alone and 7.3 with every other stage perfect.
+- Transplanted real components rank stages as the oracle does on 5 of 6 stage pairs; the one reversal coincides with stage-specific transfer rates.
+- OmniDocBench's evaluator couples or omits its metrics in five ways, which can credit the wrong stage; the paper recommends per-metric reporting.
+
 ## What this contains
 - `scripts/phase2/`: the ground-truth (GT) injection harnesses for MinerU 3.4.0 (pipeline backend), Docling 2.149.0 (standard pipeline,
   default config) and Marker 1.8.2 (`use_llm` off); the gate checkers (injection correctness, layout invariant, nested duplicates), the
@@ -30,4 +39,19 @@ Split files and score files list pseudonyms `pg_<sha256(page file name)[:16]><ex
 
 ## Reproduction
 `REPRODUCE.md`: evaluator and CDM image, dataset, environments, weights, baselines, oracle arms, transplants, scoring and bootstrap.
-Regenerating all test arms took about 90 CPU hours on a 10-core arm64 machine.
+Regenerating all test arms took about 90 hours of wall-clock time on one 10-core arm64 CPU machine (about half of it for Marker).
+
+## How to cite
+If you use this code or these scores, please cite the paper:
+```bibtex
+@misc{abba2026whichstage,
+  title         = {Which Stage Breaks? Oracle Ablation of Modular Document Parsing Pipelines},
+  author        = {Abba, Karthik Lokendhar Reddy},
+  year          = {2026},
+  eprint        = {XXXX.XXXXX},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV},
+  url           = {https://arxiv.org/abs/XXXX.XXXXX}
+}
+```
+GitHub's "Cite this repository" button uses `CITATION.cff`.

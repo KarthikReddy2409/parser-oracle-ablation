@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software or these scores, please cite it using the metadata below."
+title: "Which Stage Breaks? Oracle Ablation of Modular Document Parsing Pipelines: code, harness and per-page scores"
+type: software
+authors:
+  - family-names: "Abba"
+    given-names: "Karthik Lokendhar Reddy"
+    orcid: "https://orcid.org/0000-0001-9711-3017"
+repository-code: "https://github.com/KarthikReddy2409/parser-oracle-ablation"
+url: "https://github.com/KarthikReddy2409/parser-oracle-ablation"
+license: GPL-3.0-or-later
+version: 1.0.0
+date-released: 2026-11-27
+keywords:
+  - document parsing
+  - oracle ablation
+  - error propagation
+  - evaluation methodology
+  - OmniDocBench
