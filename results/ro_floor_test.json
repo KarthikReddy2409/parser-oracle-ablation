@@ -1,0 +1,7 @@
+{
+ "test_floor": 0.087821,
+ "n_pages": 1380,
+ "json2md_failures": 10,
+ "label": "test_GT_json2md_ROFLOOR",
+ "dev_floor": 0.0828
+}

@@ -1,0 +1,33 @@
+# Which Stage Breaks? Oracle ablation of modular document parsing pipelines: code, harness and per-page scores
+
+Code release for the paper "Which Stage Breaks? Oracle Ablation of Modular Document Parsing Pipelines" (Karthik Lokendhar Reddy Abba).
+License: GPL-3.0-or-later (`LICENSE`); third-party components: `THIRD_PARTY.md`.
+
+## What this contains
+- `scripts/phase2/`: the ground-truth (GT) injection harnesses for MinerU 3.4.0 (pipeline backend), Docling 2.149.0 (standard pipeline,
+  default config) and Marker 1.8.2 (`use_llm` off); the gate checkers (injection correctness, layout invariant, nested duplicates), the
+  checker mutation tests, the transplant harness, and the shell drivers exactly as they were run.
+- `scripts/infer/`: baseline inference runners (direct page images as input, short-name staging).
+- `scripts/eval_run.py`, `scripts/cdm_cache_main.py`: the wrapper around the official OmniDocBench evaluator (called unmodified) and its CDM
+  result cache; `docker/cdm/`: the Dockerfile of the evaluator image used for CDM (evaluator stack only, no parsing tools).
+- `scripts/bootstrap_gains.py`, `scripts/robust_bootstrap.py`, `scripts/round9_analyses.py`, `scripts/transplant_analysis.py`: paired page
+  bootstrap, document-clustered bootstrap, interaction and transplant analyses.
+- `locks/`: hash-pinned package locks per tool environment, and `locks/weights/*.sha256` (model weight files with sha256 and official source).
+- `splits/`: the dev (251 pages) / test (1,400 pages) split and helper page lists, keyed by page pseudonyms (see below).
+- `results/runs/<label>/result/`: the official OmniDocBench evaluator's score files for every arm the paper reports (baselines, oracle arms,
+  leave-one-out arms, IoU-sensitivity arms, transplants, the ground-truth reading-order floor): metric summaries (`*metric_result.json`) and
+  per-page / per-sample / per-table scores (`*per_page_edit.json`, `*per_sample_CDM.json`, `*per_table_TEDS.json`). Numbers only.
+- `results/page_status/`: per-page success status of each arm (used for the paired common page set); `results/*.csv`: the bootstrap,
+  interaction, document-cluster, IoU-sensitivity and transplant tables behind the paper's numbers. `python scripts/rederive_bootstrap.py <dir>`
+  recomputes the main bootstrap CSVs from these files.
+
+## What it does NOT contain
+OmniDocBench images, annotations or ground-truth text; tool predictions (markdown); caches; model weights; any parsing tool. Download the official dataset and install the tools from PyPI with the hash-pinned locks (`REPRODUCE.md`).
+
+## Page identifiers
+Split files and score files list pseudonyms `pg_<sha256(page file name)[:16]><ext>` instead of OmniDocBench page file names
+(`release_ids_manifest.json` lists the affected files). After downloading the official dataset, `python scripts/page_ids.py restore --omnidocbench <path>/OmniDocBench.json` maps them back.
+
+## Reproduction
+`REPRODUCE.md`: evaluator and CDM image, dataset, environments, weights, baselines, oracle arms, transplants, scoring and bootstrap.
+Regenerating all test arms took about 90 CPU hours on a 10-core arm64 machine.

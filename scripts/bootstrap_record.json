@@ -1,0 +1,9 @@
+{"_doc": "Bootstrap CSVs of record and how they were produced (B=1000, seed 20261111 defaults). Used by export_page_status.py and rederive_bootstrap.py.",
+ "runs": [
+  {"csv": "results/bootstrap_test_mineru_v6.csv", "split": "test", "baseline": "test_mineru_baseline"},
+  {"csv": "results/bootstrap_test_docling.csv",   "split": "test", "baseline": "test_docling_baseline"},
+  {"csv": "results/bootstrap_test_marker.csv",    "split": "test", "baseline": "test_marker_baseline"},
+  {"csv": "results/bootstrap_dev_mineru_fz.csv",  "split": "dev",  "baseline": "dev_mineru_baseline"},
+  {"csv": "results/bootstrap_dev_docling_B.csv",  "split": "dev",  "baseline": "dev_docling_baseline"},
+  {"csv": "results/bootstrap_dev_doclingF.csv",   "split": "dev",  "baseline": "dev_doclingF2_baseline"},
+  {"csv": "results/bootstrap_test_doclingF.csv",  "split": "test", "baseline": "test_doclingF_baseline"}]}

@@ -1,0 +1,337 @@
+{
+    "text_block": {
+        "all": {
+            "Edit_dist": {
+                "ALL_page_avg": 0.10001410672517962,
+                "edit_whole": 0.0740364826753427,
+                "edit_sample_avg": 0.09526593914270591
+            }
+        },
+        "group": {
+            "sample_count": {}
+        },
+        "page": {
+            "Edit_dist": {
+                "ALL": 0.10001410672517962,
+                "None": 0.07784940032769451,
+                "colorful_backgroud": 0.09060933246686301,
+                "data_source: PPT2PDF": 0.09906869769606544,
+                "data_source: academic_literature": 0.06908765731934587,
+                "data_source: book": 0.09529086579192107,
+                "data_source: colorful_textbook": 0.17995844897279978,
+                "data_source: exam_paper": 0.13776725897070785,
+                "data_source: historical_document": 0.7839598343319535,
+                "data_source: magazine": 0.062151070048604415,
+                "data_source: newspaper": 0.05843189756745573,
+                "data_source: note": 0.1188637299262374,
+                "data_source: research_report": 0.04106510996087163,
+                "fuzzy_content": 0.23808307107468918,
+                "fuzzy_scan": 0.10651522989447754,
+                "geometric_deformation": 0.1960562126515186,
+                "handwriting": 0.5979312299263178,
+                "language: en_ch_mixed": 0.12167265567227582,
+                "language: english": 0.08379424120732347,
+                "language: other": 0.3738532110091743,
+                "language: simplified_chinese": 0.10909666734676575,
+                "language: traditional_chinese": 0.28766171203264684,
+                "layout: 1andmore_column": 0.05221354298771833,
+                "layout: double_column": 0.09288276648729511,
+                "layout: other_layout": 0.12392341983675675,
+                "layout: single_column": 0.10187809169688794,
+                "layout: three_column": 0.07691413598272889,
+                "subset: equation_hard": 0.250645398069054,
+                "subset: layout_hard": 0.16254056151318744,
+                "subset: table_hard": 0.08221390749570472,
+                "subset: v1.5": 0.08502218553973673,
+                "text_L-shaped_wrap": 0.08626798812185944,
+                "text_O-shaped_wrap": 0.3333333333333333,
+                "text_embedded_in_image": 0.5886075949367089,
+                "transparent_pages": 0.09353165221959547,
+                "watermark": 0.12972507557646024,
+                "with_watermark": 0.05148802432676051
+            }
+        }
+    },
+    "display_formula": {
+        "all": {
+            "Edit_dist": {
+                "ALL_page_avg": 0.31322585144143994,
+                "edit_whole": 0.40257574408736163,
+                "edit_sample_avg": 0.3163243339973897
+            },
+            "CDM": {
+                "all": 0.7598572922111857
+            }
+        },
+        "group": {
+            "sample_count": {}
+        },
+        "page": {
+            "CDM": {
+                "ALL": 0.7919031837340625,
+                "None": 0.8765789703579663,
+                "colorful_backgroud": 0.847872052154195,
+                "data_source: PPT2PDF": 0.9368461038961039,
+                "data_source: academic_literature": 0.7888764317808552,
+                "data_source: book": 0.7723342265742532,
+                "data_source: colorful_textbook": 0.7474739583333333,
+                "data_source: exam_paper": 0.8153052560764517,
+                "data_source: note": 0.1743611111111111,
+                "fuzzy_content": 0.4025,
+                "fuzzy_scan": 0.490775,
+                "geometric_deformation": 0.955510101010101,
+                "handwriting": 0.721111111111111,
+                "language: en_ch_mixed": 0.967,
+                "language: english": 0.8595507560820489,
+                "language: simplified_chinese": 0.6341250571303696,
+                "layout: 1andmore_column": 0.9299748507553606,
+                "layout: double_column": 0.7941598846667296,
+                "layout: other_layout": 0.7455588888888889,
+                "layout: single_column": 0.7816659774531598,
+                "layout: three_column": 0.150625,
+                "subset: equation_hard": 0.7409972864291338,
+                "subset: layout_hard": 0.8298015873015874,
+                "subset: table_hard": 0.51,
+                "subset: v1.5": 0.814720070798835,
+                "text_L-shaped_wrap": 0.9962142857142857,
+                "text_O-shaped_wrap": 0.0,
+                "watermark": 0.5334768518518519,
+                "with_watermark": 0.7490416666666667
+            },
+            "Edit_dist": {
+                "ALL": 0.31322585144144,
+                "None": 0.21603828784585583,
+                "colorful_backgroud": 0.24311663987910329,
+                "data_source: PPT2PDF": 0.18634366946218858,
+                "data_source: academic_literature": 0.32526138440003277,
+                "data_source: book": 0.34774347388648136,
+                "data_source: colorful_textbook": 0.36434140032468076,
+                "data_source: exam_paper": 0.2600424031471832,
+                "data_source: note": 0.8513249508746746,
+                "fuzzy_content": 0.8132586367880486,
+                "fuzzy_scan": 0.5760093072009376,
+                "geometric_deformation": 0.15985589804524591,
+                "handwriting": 0.4017968333036826,
+                "language: en_ch_mixed": 0.24725274725274726,
+                "language: english": 0.24448065469202007,
+                "language: simplified_chinese": 0.4721644677674644,
+                "layout: 1andmore_column": 0.13930907874229392,
+                "layout: double_column": 0.2778787205091501,
+                "layout: other_layout": 0.3912641445437967,
+                "layout: single_column": 0.3357450250505055,
+                "layout: three_column": 0.8772954924874792,
+                "subset: equation_hard": 0.3976710148149782,
+                "subset: layout_hard": 0.30637780566036804,
+                "subset: table_hard": 0.49133333333333334,
+                "subset: v1.5": 0.275164948733594,
+                "text_L-shaped_wrap": 0.06941955396256472,
+                "text_O-shaped_wrap": 1.0,
+                "watermark": 0.5376409344985915,
+                "with_watermark": 0.39853796961914845
+            }
+        },
+        "metric_debug": {
+            "CDM": {
+                "stage": "CDM",
+                "workers": 4,
+                "sample_count": 1913,
+                "timeout_case_count": 0,
+                "timeout_cases": [],
+                "exception_case_count": 0,
+                "exception_cases": []
+            }
+        }
+    },
+    "table": {
+        "all": {
+            "TEDS": {
+                "all": 0.7982556766975516
+            },
+            "TEDS_structure_only": {
+                "all": 0.8657973124728761
+            },
+            "Edit_dist": {
+                "ALL_page_avg": 0.36265450955126893,
+                "edit_whole": 0.4612781871010814,
+                "edit_sample_avg": 0.3525120407704001
+            }
+        },
+        "group": {
+            "sample_count": {}
+        },
+        "page": {
+            "Edit_dist": {
+                "ALL": 0.3626545095512689,
+                "None": 0.6525092036569133,
+                "colorful_backgroud": 0.45040424758916253,
+                "data_source: PPT2PDF": 0.4317848493979649,
+                "data_source: academic_literature": 0.27371278451028525,
+                "data_source: book": 0.44341957002128696,
+                "data_source: colorful_textbook": 0.4716086345055118,
+                "data_source: exam_paper": 0.45006155521482516,
+                "data_source: magazine": 0.43370461617504213,
+                "data_source: newspaper": 0.38360122970248006,
+                "data_source: note": 0.6468837720761568,
+                "data_source: research_report": 0.24176650054953916,
+                "fuzzy_scan": 0.5483894302496108,
+                "geometric_deformation": 0.26873565709842456,
+                "language: en_ch_mixed": 0.44877332940852005,
+                "language: english": 0.3166542294775154,
+                "language: simplified_chinese": 0.3784239627929482,
+                "language: traditional_chinese": 0.3651517039275564,
+                "layout: 1andmore_column": 0.20503761975829202,
+                "layout: double_column": 0.3825343796099977,
+                "layout: other_layout": 0.3671164635591669,
+                "layout: single_column": 0.388190624655942,
+                "layout: three_column": 0.40565918337291285,
+                "subset: equation_hard": 0.3580245739845349,
+                "subset: layout_hard": 0.3278426844231019,
+                "subset: table_hard": 0.3631197493299541,
+                "subset: v1.5": 0.36325599755069876,
+                "watermark": 0.5480448034389286,
+                "with_watermark": 0.27140557623296674
+            },
+            "TEDS": {
+                "ALL": 0.8279344003135659,
+                "None": 0.4131027532338042,
+                "colorful_backgroud": 0.8638136574291359,
+                "data_source: PPT2PDF": 0.851497298739709,
+                "data_source: academic_literature": 0.7618573034538549,
+                "data_source: book": 0.9174059965128813,
+                "data_source: colorful_textbook": 0.939020350590686,
+                "data_source: exam_paper": 0.9284629698337952,
+                "data_source: magazine": 0.7562987090914077,
+                "data_source: newspaper": 0.5614285899279241,
+                "data_source: note": 0.5784171000725552,
+                "data_source: research_report": 0.8468042184932963,
+                "fuzzy_scan": 0.9095726903489536,
+                "geometric_deformation": 0.9530978426527307,
+                "language: en_ch_mixed": 0.8709346265294468,
+                "language: english": 0.768688505225933,
+                "language: simplified_chinese": 0.8589522759940362,
+                "language: traditional_chinese": 0.6948322578836618,
+                "layout: 1andmore_column": 0.8646078125976419,
+                "layout: double_column": 0.8989908549426219,
+                "layout: other_layout": 0.8025037428574782,
+                "layout: single_column": 0.819459710883694,
+                "layout: three_column": 0.4704337355027889,
+                "subset: equation_hard": 0.7798378967735453,
+                "subset: layout_hard": 0.8741521129272293,
+                "subset: table_hard": 0.7099257607840558,
+                "subset: v1.5": 0.8591930220911937,
+                "watermark": 0.9562137229393807,
+                "with_watermark": 0.7945863655060534
+            },
+            "TEDS_structure_only": {
+                "ALL": 0.8941366473197078,
+                "None": 0.4609375,
+                "colorful_backgroud": 0.9290417870484312,
+                "data_source: PPT2PDF": 0.9208712121212121,
+                "data_source: academic_literature": 0.8806076504114231,
+                "data_source: book": 0.9525958602408868,
+                "data_source: colorful_textbook": 0.9817262636630768,
+                "data_source: exam_paper": 0.970143340080417,
+                "data_source: magazine": 0.8595041823513832,
+                "data_source: newspaper": 0.6734989803059503,
+                "data_source: note": 0.6527130509154564,
+                "data_source: research_report": 0.8959035613195825,
+                "fuzzy_scan": 0.9333333333333333,
+                "geometric_deformation": 0.9642857142857143,
+                "language: en_ch_mixed": 0.9502375629811217,
+                "language: english": 0.8700868037555991,
+                "language: simplified_chinese": 0.9042819458117555,
+                "language: traditional_chinese": 0.7952387039062406,
+                "layout: 1andmore_column": 0.9485869412497103,
+                "layout: double_column": 0.9763873723409522,
+                "layout: other_layout": 0.886181830918253,
+                "layout: single_column": 0.8775808149218097,
+                "layout: three_column": 0.5611111111111111,
+                "subset: equation_hard": 0.9,
+                "subset: layout_hard": 0.9709566849327275,
+                "subset: table_hard": 0.8266045504933702,
+                "subset: v1.5": 0.9107948236926898,
+                "watermark": 0.9932432432432432,
+                "with_watermark": 0.9178989219226383
+            }
+        },
+        "metric_debug": {
+            "TEDS": {
+                "stage": "TEDS",
+                "workers": 4,
+                "timeout_sec": 120.0,
+                "sample_count": 569,
+                "timeout_case_count": 0,
+                "timeout_cases": [],
+                "error_case_count": 0,
+                "error_cases": []
+            }
+        }
+    },
+    "reading_order": {
+        "all": {
+            "Edit_dist": {
+                "ALL_page_avg": 0.16366296536613942,
+                "edit_whole": 0.1552093973442288,
+                "edit_sample_avg": 0.16366296536613942
+            }
+        },
+        "group": {
+            "sample_count": {}
+        },
+        "page": {
+            "Edit_dist": {
+                "ALL": 0.16366296536613942,
+                "None": 0.06100077651647992,
+                "colorful_backgroud": 0.13167797494953715,
+                "data_source: PPT2PDF": 0.1259953260254392,
+                "data_source: academic_literature": 0.20978151780062193,
+                "data_source: book": 0.1542491249138714,
+                "data_source: colorful_textbook": 0.17978949257658072,
+                "data_source: exam_paper": 0.13403020805149476,
+                "data_source: historical_document": 0.7394393241167434,
+                "data_source: magazine": 0.10711763315063172,
+                "data_source: newspaper": 0.13466773866061058,
+                "data_source: note": 0.12086772572512323,
+                "data_source: research_report": 0.3176289503272171,
+                "fuzzy_content": 0.27976190476190477,
+                "fuzzy_scan": 0.09764126317174662,
+                "geometric_deformation": 0.22700298477639155,
+                "handwriting": 0.45,
+                "language: en_ch_mixed": 0.14061324820417906,
+                "language: english": 0.13041021619863166,
+                "language: other": 0.35294117647058826,
+                "language: simplified_chinese": 0.1957372295851651,
+                "language: traditional_chinese": 0.36984126984126986,
+                "layout: 1andmore_column": 0.09402843132013897,
+                "layout: double_column": 0.09861950222999347,
+                "layout: other_layout": 0.17099102421863133,
+                "layout: single_column": 0.1906055884953524,
+                "layout: three_column": 0.10006747205646789,
+                "subset: equation_hard": 0.16327756765014406,
+                "subset: layout_hard": 0.18506779860869754,
+                "subset: table_hard": 0.4375195252528193,
+                "subset: v1.5": 0.14340894289805967,
+                "text_L-shaped_wrap": 0.0,
+                "text_O-shaped_wrap": 0.7222222222222222,
+                "text_embedded_in_image": 0.5454545454545454,
+                "transparent_pages": 0.1326468344774981,
+                "watermark": 0.1789107886899339,
+                "with_watermark": 0.16753527850225367
+            }
+        }
+    },
+    "match_debug": {
+        "workers": 4,
+        "page_count": 1400,
+        "quick_match_truncated_timeout_sec": 300,
+        "match_timeout_sec": 420,
+        "text_match_fallback_pages": {
+            "quick_match_timeout": [],
+            "page_timeout": []
+        },
+        "text_match_fallback_counts": {
+            "quick_match_timeout": 0,
+            "page_timeout": 0
+        }
+    }
+}

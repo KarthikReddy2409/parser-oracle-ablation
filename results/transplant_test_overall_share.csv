@@ -1,0 +1,15 @@
+host,split,stage,metric,oracle_gain,oracle_lo,transplant_gain,share,share_lo,share_hi,n_common
+marker,test,Tab,table_teds,29.6473,27.1168,15.3396,0.5174,0.4489,0.5808,1399
+marker,test,Tab,overall,9.8762,9.0221,5.1013,0.5165,0.4483,0.5799,1399
+marker,test,F,formula_cdm,4.0694,2.6252,-2.3694,-0.5823,-1.208,-0.2005,1399
+marker,test,F,overall,1.3657,0.8873,-0.7639,n/a (oracle gain lower CI < 2),,,1399
+marker,test,LRO,read_order_edit,20.9022,19.3762,15.5524,0.7441,0.707,0.7798,1399
+marker,test,LRO,overall,12.3049,10.9629,10.5331,0.856,0.8029,0.9101,1399
+docling,test,Tab,table_teds,19.9703,17.6102,6.1781,0.3094,0.2128,0.3979,1394
+docling,test,Tab,overall,6.7198,5.9269,2.1096,0.3139,0.2183,0.4012,1394
+docling,test,F,formula_cdm,58.1481,53.107,54.9766,0.9455,0.8832,1.0117,1394
+docling,test,F,overall,19.3781,17.6977,18.3443,0.9466,0.8841,1.0126,1394
+docling,test,LRO,read_order_edit,11.8916,10.668,7.6128,0.6402,0.581,0.6947,1394
+docling,test,LRO,overall,4.3858,3.3497,3.8243,0.872,0.7458,0.9972,1394
+doclingF,test,F,formula_cdm,7.3901,5.3909,-1.7013,-0.2302,-0.6019,0.0454,1396
+doclingF,test,F,overall,2.4805,1.8005,-0.5644,n/a (oracle gain lower CI < 2),,,1396

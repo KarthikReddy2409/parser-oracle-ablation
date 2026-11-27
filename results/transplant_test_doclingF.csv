@@ -1,0 +1,8 @@
+host,split,kind,stage,metric,quantity,point,ci_lo,ci_hi,n_common,n_split
+doclingF,test,own,F,formula_cdm,oracle_gain_vs_baseline,7.3901,5.3909,9.6012,1396,1400
+doclingF,test,own,F,formula_cdm,transplant_gain_vs_baseline,-1.7013,-3.829,0.3741,1396,1400
+doclingF,test,own,F,formula_cdm,residual_oracle_minus_transplant_vs_baseline,9.0915,6.6235,11.608,1396,1400
+doclingF,test,own,F,formula_cdm,recovered_share_vs_baseline,-0.2302,-0.6019,0.0454,1396,1400
+doclingF,test,overall,F,overall,oracle_gain_vs_baseline,2.4805,1.8005,3.2185,1396,1400
+doclingF,test,overall,F,overall,transplant_gain_vs_baseline,-0.5644,-1.2804,0.1336,1396,1400
+doclingF,test,overall,F,overall,residual_oracle_minus_transplant_vs_baseline,3.0449,2.2137,3.8822,1396,1400

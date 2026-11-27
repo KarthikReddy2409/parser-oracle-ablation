@@ -1,0 +1,10 @@
+# local artefacts (not part of the release)
+/envs/
+/models/
+/data/
+/vendor/
+/cache/
+/logs/
+__pycache__/
+*.pyc
+.DS_Store

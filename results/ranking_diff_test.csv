@@ -1,0 +1,7 @@
+tool,top,runner_up,bootstrap,diff_overall,ci_lo,ci_hi,n_pages,B
+MinerU,S-Tab,S-F,page,2.8985,1.8835,3.8875,1399,10000
+MinerU,S-Tab,S-F,cluster,2.8985,1.6107,4.3553,1399,10000
+Docling,S-F,S-T,page,12.1986,10.6304,13.7638,1396,10000
+Docling,S-F,S-T,cluster,12.1986,10.2522,14.2836,1396,10000
+Marker,S-LRO,S-Tab,page,2.4287,0.7996,4.1075,1400,10000
+Marker,S-LRO,S-Tab,cluster,2.4287,-0.116,4.7563,1400,10000
