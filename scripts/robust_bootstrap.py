@@ -20,7 +20,7 @@ import numpy as np
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from bootstrap_gains import load, page_status, aggregate, resample, ROOT, METRICS   # noqa: E402
 
-TOOLS = {"MinerU": ("results/bootstrap_test_mineru_v6.csv", "test_mineru_baseline"),
+TOOLS = {"MinerU": ("results/bootstrap_test_mineru_mz.csv", "test_mineru_baseline"),
          "Docling": ("results/bootstrap_test_docling.csv", "test_docling_baseline"),
          "Marker": ("results/bootstrap_test_marker.csv", "test_marker_baseline")}
 STAGES = {"LRO": ("S-LRO", "LOO-LRO", "read_order_edit"), "T": ("S-T", "LOO-T", "text_edit"),

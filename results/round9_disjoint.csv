@@ -3,10 +3,10 @@ MinerU,S-LRO,read_order_edit,all,1399,5.2254,4.4769,5.9845,10000
 MinerU,S-LRO,overall,all,1399,2.4179,1.6021,3.2482,10000
 MinerU,S-LRO,read_order_edit,doc_disjoint,930,5.9267,4.9233,6.9338,10000
 MinerU,S-LRO,overall,doc_disjoint,930,2.6903,1.7217,3.6448,10000
-MinerU,S-T,text_edit,all,1399,1.9842,1.6449,2.3317,10000
-MinerU,S-T,overall,all,1399,0.735,0.514,0.9696,10000
-MinerU,S-T,text_edit,doc_disjoint,930,1.899,1.4886,2.3455,10000
-MinerU,S-T,overall,doc_disjoint,930,0.5968,0.3692,0.7964,10000
+MinerU,S-T,text_edit,all,1399,2.2362,1.9126,2.5668,10000
+MinerU,S-T,overall,all,1399,0.819,0.5992,1.0524,10000
+MinerU,S-T,text_edit,doc_disjoint,930,2.2354,1.8489,2.6601,10000
+MinerU,S-T,overall,doc_disjoint,930,0.7089,0.485,0.901,10000
 MinerU,S-F,formula_cdm,all,1399,7.7733,5.7608,9.939,10000
 MinerU,S-F,overall,all,1399,2.61,1.9392,3.3321,10000
 MinerU,S-F,formula_cdm,doc_disjoint,930,7.8252,5.5285,10.3708,10000

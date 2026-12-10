@@ -9,8 +9,8 @@ authors:
 repository-code: "https://github.com/KarthikReddy2409/parser-oracle-ablation"
 url: "https://github.com/KarthikReddy2409/parser-oracle-ablation"
 license: GPL-3.0-or-later
-version: 1.0.0
-date-released: 2026-11-27
+version: 1.1.0
+date-released: 2026-12-10
 keywords:
   - document parsing
   - oracle ablation

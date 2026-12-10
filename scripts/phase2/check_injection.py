@@ -52,7 +52,7 @@ def _inj_bbox(g, b):   # same geometry as Oracle.inject (P base: GT box clipped 
     return [int(round(v)) for v in bb]
 
 ap = argparse.ArgumentParser(); ap.add_argument("split"); ap.add_argument("arm"); ap.add_argument("md"); ap.add_argument("--cache-p"); ap.add_argument("--cache-g")
-ap.add_argument("--ref"); ap.add_argument("--show", type=int, default=3); ap.add_argument("--title-label", default="paragraph_title"); a = ap.parse_args()
+ap.add_argument("--ref"); ap.add_argument("--bad-pages-out", help="write the names of pages with any malformed item to this file (NOT printed; test-safe)"); ap.add_argument("--show", type=int, default=3); ap.add_argument("--title-label", default="paragraph_title"); a = ap.parse_args()
 H.GT2LABEL["title"] = a.title_label; H.TEXT_GT.add("title")
 base, stages = H.ARMS[a.arm]; stages = set(stages); gt = H.GT(); orc = H.Oracle(gt, base, stages); cache = Path(a.cache_p if base == "P" else a.cache_g)
 st = json.load(open(Path(a.md) / "_stats.json")); names = [l.strip() for l in open(H.ROOT / f"splits/{a.split}.txt") if l.strip()]
@@ -137,6 +137,10 @@ for n in names:
                     cnt["ref_text_inline_formula_replaced_anylabel"] += 1; continue   # S-F-anylabel: GT latex in inline-labelled boxes (by design)
             cnt[f"COLLATERAL_{cat}_block_changed"] += 1; bad[f"COLLATERAL_{cat}_block_changed"].append((n, x[:50]))
 nbad = sum(v for k, v in cnt.items() if any(w in k for w in ("MALFORMED", "MISSING", "COLLATERAL")) or k == "page_doubled_$$")
+if a.bad_pages_out:
+    _bp = sorted({x[0] for v in bad.values() for x in v})
+    with open(a.bad_pages_out, "w") as _fh: _fh.write("".join(p + "\n" for p in _bp))
+    print(f"bad pages written: {len(_bp)}")
 print(f"[{a.arm}] {a.md}  pages={len(names)}  MALFORMED_TOTAL={nbad}  " + "  ".join(f"{k}={v}" for k, v in sorted(cnt.items())))
 for k, v in bad.items():
     pages = collections.Counter(x[0] if isinstance(x, tuple) else x for x in v)

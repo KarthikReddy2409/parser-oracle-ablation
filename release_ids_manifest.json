@@ -55,15 +55,7 @@
    "kind": "csv_col:image"
   },
   {
-   "path": "results/page_status/dev_doclingF_S-F.csv",
-   "kind": "csv_col:image"
-  },
-  {
    "path": "results/page_status/dev_doclingF_all.csv",
-   "kind": "csv_col:image"
-  },
-  {
-   "path": "results/page_status/dev_doclingF_baseline.csv",
    "kind": "csv_col:image"
   },
   {
@@ -103,6 +95,14 @@
    "kind": "csv_col:image"
   },
   {
+   "path": "results/page_status/dev_docling_S-T_tcov03.csv",
+   "kind": "csv_col:image"
+  },
+  {
+   "path": "results/page_status/dev_docling_S-T_tcov07.csv",
+   "kind": "csv_col:image"
+  },
+  {
    "path": "results/page_status/dev_docling_S-Tab.csv",
    "kind": "csv_col:image"
   },
@@ -119,11 +119,35 @@
    "kind": "csv_col:image"
   },
   {
-   "path": "results/page_status/dev_mineru_LOO-F_fz.csv",
+   "path": "results/page_status/dev_marker_S-T_tcov03.csv",
    "kind": "csv_col:image"
   },
   {
-   "path": "results/page_status/dev_mineru_LOO-LRO_fz.csv",
+   "path": "results/page_status/dev_marker_S-T_tcov05.csv",
+   "kind": "csv_col:image"
+  },
+  {
+   "path": "results/page_status/dev_marker_S-T_tcov07.csv",
+   "kind": "csv_col:image"
+  },
+  {
+   "path": "results/page_status/dev_marker_baseline.csv",
+   "kind": "csv_col:image"
+  },
+  {
+   "path": "results/page_status/dev_mineru_LOO-F_mz.csv",
+   "kind": "csv_col:image"
+  },
+  {
+   "path": "results/page_status/dev_mineru_LOO-LRO_mz.csv",
+   "kind": "csv_col:image"
+  },
+  {
+   "path": "results/page_status/dev_mineru_LOO-LRO_tagstrip.csv",
+   "kind": "csv_col:image"
+  },
+  {
+   "path": "results/page_status/dev_mineru_LOO-T_tagstrip.csv",
    "kind": "csv_col:image"
   },
   {
@@ -131,11 +155,23 @@
    "kind": "csv_col:image"
   },
   {
-   "path": "results/page_status/dev_mineru_LOO-Tab_fz.csv",
+   "path": "results/page_status/dev_mineru_LOO-Tab_mz.csv",
+   "kind": "csv_col:image"
+  },
+  {
+   "path": "results/page_status/dev_mineru_LOO-Tab_tagstrip.csv",
+   "kind": "csv_col:image"
+  },
+  {
+   "path": "results/page_status/dev_mineru_S-F-anylabel_tagstrip.csv",
    "kind": "csv_col:image"
   },
   {
    "path": "results/page_status/dev_mineru_S-F-anylabel_v3.csv",
+   "kind": "csv_col:image"
+  },
+  {
+   "path": "results/page_status/dev_mineru_S-F_tagstrip.csv",
    "kind": "csv_col:image"
   },
   {
@@ -147,7 +183,15 @@
    "kind": "csv_col:image"
   },
   {
-   "path": "results/page_status/dev_mineru_S-T_fz.csv",
+   "path": "results/page_status/dev_mineru_S-T_mz.csv",
+   "kind": "csv_col:image"
+  },
+  {
+   "path": "results/page_status/dev_mineru_S-T_tcov03.csv",
+   "kind": "csv_col:image"
+  },
+  {
+   "path": "results/page_status/dev_mineru_S-T_tcov07.csv",
    "kind": "csv_col:image"
   },
   {
@@ -155,7 +199,11 @@
    "kind": "csv_col:image"
   },
   {
-   "path": "results/page_status/dev_mineru_all_fz.csv",
+   "path": "results/page_status/dev_mineru_all_mz.csv",
+   "kind": "csv_col:image"
+  },
+  {
+   "path": "results/page_status/dev_mineru_all_tagstrip.csv",
    "kind": "csv_col:image"
   },
   {
@@ -207,6 +255,18 @@
    "kind": "csv_col:image"
   },
   {
+   "path": "results/page_status/test_docling_S-T_tcov03.csv",
+   "kind": "csv_col:image"
+  },
+  {
+   "path": "results/page_status/test_docling_S-T_tcov05.csv",
+   "kind": "csv_col:image"
+  },
+  {
+   "path": "results/page_status/test_docling_S-T_tcov07.csv",
+   "kind": "csv_col:image"
+  },
+  {
    "path": "results/page_status/test_docling_S-Tab.csv",
    "kind": "csv_col:image"
   },
@@ -251,6 +311,18 @@
    "kind": "csv_col:image"
   },
   {
+   "path": "results/page_status/test_marker_S-T_tcov03.csv",
+   "kind": "csv_col:image"
+  },
+  {
+   "path": "results/page_status/test_marker_S-T_tcov05.csv",
+   "kind": "csv_col:image"
+  },
+  {
+   "path": "results/page_status/test_marker_S-T_tcov07.csv",
+   "kind": "csv_col:image"
+  },
+  {
    "path": "results/page_status/test_marker_S-Tab.csv",
    "kind": "csv_col:image"
   },
@@ -267,11 +339,15 @@
    "kind": "csv_col:image"
   },
   {
-   "path": "results/page_status/test_mineru_LOO-F_v6.csv",
+   "path": "results/page_status/test_mineru_LOO-F_mz.csv",
    "kind": "csv_col:image"
   },
   {
-   "path": "results/page_status/test_mineru_LOO-LRO_v6.csv",
+   "path": "results/page_status/test_mineru_LOO-LRO_mz.csv",
+   "kind": "csv_col:image"
+  },
+  {
+   "path": "results/page_status/test_mineru_LOO-LRO_tagstrip.csv",
    "kind": "csv_col:image"
   },
   {
@@ -279,7 +355,15 @@
    "kind": "csv_col:image"
   },
   {
-   "path": "results/page_status/test_mineru_LOO-Tab_v6.csv",
+   "path": "results/page_status/test_mineru_LOO-T_tagstrip.csv",
+   "kind": "csv_col:image"
+  },
+  {
+   "path": "results/page_status/test_mineru_LOO-Tab_mz.csv",
+   "kind": "csv_col:image"
+  },
+  {
+   "path": "results/page_status/test_mineru_LOO-Tab_tagstrip.csv",
    "kind": "csv_col:image"
   },
   {
@@ -287,7 +371,15 @@
    "kind": "csv_col:image"
   },
   {
+   "path": "results/page_status/test_mineru_S-F-anylabel_tagstrip.csv",
+   "kind": "csv_col:image"
+  },
+  {
    "path": "results/page_status/test_mineru_S-F.csv",
+   "kind": "csv_col:image"
+  },
+  {
+   "path": "results/page_status/test_mineru_S-F_tagstrip.csv",
    "kind": "csv_col:image"
   },
   {
@@ -295,7 +387,19 @@
    "kind": "csv_col:image"
   },
   {
-   "path": "results/page_status/test_mineru_S-T_v6.csv",
+   "path": "results/page_status/test_mineru_S-T_mz.csv",
+   "kind": "csv_col:image"
+  },
+  {
+   "path": "results/page_status/test_mineru_S-T_tcov03.csv",
+   "kind": "csv_col:image"
+  },
+  {
+   "path": "results/page_status/test_mineru_S-T_tcov05.csv",
+   "kind": "csv_col:image"
+  },
+  {
+   "path": "results/page_status/test_mineru_S-T_tcov07.csv",
    "kind": "csv_col:image"
   },
   {
@@ -303,12 +407,20 @@
    "kind": "csv_col:image"
   },
   {
-   "path": "results/page_status/test_mineru_all_v6.csv",
+   "path": "results/page_status/test_mineru_all_mz.csv",
+   "kind": "csv_col:image"
+  },
+  {
+   "path": "results/page_status/test_mineru_all_tagstrip.csv",
    "kind": "csv_col:image"
   },
   {
    "path": "results/page_status/test_mineru_baseline.csv",
    "kind": "csv_col:image"
+  },
+  {
+   "path": "results/page_status/gate_excl_test_mineru_tcov.txt",
+   "kind": "lines"
   },
   {
    "path": "results/runs/dev_GT_json2md_ROFLOOR/result/dev_quick_match_display_formula_per_page_edit.json",
@@ -647,6 +759,54 @@
    "kind": "json_keys"
   },
   {
+   "path": "results/runs/dev_docling_S-T_tcov03/result/S-T_quick_match_display_formula_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/dev_docling_S-T_tcov03/result/S-T_quick_match_display_formula_per_sample_CDM.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/dev_docling_S-T_tcov03/result/S-T_quick_match_reading_order_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/dev_docling_S-T_tcov03/result/S-T_quick_match_table_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/dev_docling_S-T_tcov03/result/S-T_quick_match_table_per_table_TEDS.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/dev_docling_S-T_tcov03/result/S-T_quick_match_text_block_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/dev_docling_S-T_tcov07/result/S-T_quick_match_display_formula_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/dev_docling_S-T_tcov07/result/S-T_quick_match_display_formula_per_sample_CDM.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/dev_docling_S-T_tcov07/result/S-T_quick_match_reading_order_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/dev_docling_S-T_tcov07/result/S-T_quick_match_table_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/dev_docling_S-T_tcov07/result/S-T_quick_match_table_per_table_TEDS.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/dev_docling_S-T_tcov07/result/S-T_quick_match_text_block_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
    "path": "results/runs/dev_docling_S-Tab/result/S-Tab_quick_match_display_formula_per_page_edit.json",
    "kind": "json_keys"
   },
@@ -839,6 +999,78 @@
    "kind": "json_keys"
   },
   {
+   "path": "results/runs/dev_marker_S-T_tcov03/result/S-T_quick_match_display_formula_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/dev_marker_S-T_tcov03/result/S-T_quick_match_display_formula_per_sample_CDM.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/dev_marker_S-T_tcov03/result/S-T_quick_match_reading_order_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/dev_marker_S-T_tcov03/result/S-T_quick_match_table_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/dev_marker_S-T_tcov03/result/S-T_quick_match_table_per_table_TEDS.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/dev_marker_S-T_tcov03/result/S-T_quick_match_text_block_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/dev_marker_S-T_tcov05/result/S-T_quick_match_display_formula_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/dev_marker_S-T_tcov05/result/S-T_quick_match_display_formula_per_sample_CDM.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/dev_marker_S-T_tcov05/result/S-T_quick_match_reading_order_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/dev_marker_S-T_tcov05/result/S-T_quick_match_table_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/dev_marker_S-T_tcov05/result/S-T_quick_match_table_per_table_TEDS.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/dev_marker_S-T_tcov05/result/S-T_quick_match_text_block_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/dev_marker_S-T_tcov07/result/S-T_quick_match_display_formula_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/dev_marker_S-T_tcov07/result/S-T_quick_match_display_formula_per_sample_CDM.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/dev_marker_S-T_tcov07/result/S-T_quick_match_reading_order_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/dev_marker_S-T_tcov07/result/S-T_quick_match_table_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/dev_marker_S-T_tcov07/result/S-T_quick_match_table_per_table_TEDS.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/dev_marker_S-T_tcov07/result/S-T_quick_match_text_block_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
    "path": "results/runs/dev_marker_X-F/result/S-F_quick_match_display_formula_per_page_edit.json",
    "kind": "json_keys"
   },
@@ -959,51 +1191,123 @@
    "kind": "json_keys"
   },
   {
-   "path": "results/runs/dev_mineru_LOO-F_fz/result/LOO-F_quick_match_display_formula_per_page_edit.json",
+   "path": "results/runs/dev_marker_baseline/result/baseline_quick_match_display_formula_per_page_edit.json",
    "kind": "json_keys"
   },
   {
-   "path": "results/runs/dev_mineru_LOO-F_fz/result/LOO-F_quick_match_display_formula_per_sample_CDM.json",
+   "path": "results/runs/dev_marker_baseline/result/baseline_quick_match_display_formula_per_sample_CDM.json",
    "kind": "json_keys"
   },
   {
-   "path": "results/runs/dev_mineru_LOO-F_fz/result/LOO-F_quick_match_reading_order_per_page_edit.json",
+   "path": "results/runs/dev_marker_baseline/result/baseline_quick_match_reading_order_per_page_edit.json",
    "kind": "json_keys"
   },
   {
-   "path": "results/runs/dev_mineru_LOO-F_fz/result/LOO-F_quick_match_table_per_page_edit.json",
+   "path": "results/runs/dev_marker_baseline/result/baseline_quick_match_table_per_page_edit.json",
    "kind": "json_keys"
   },
   {
-   "path": "results/runs/dev_mineru_LOO-F_fz/result/LOO-F_quick_match_table_per_table_TEDS.json",
+   "path": "results/runs/dev_marker_baseline/result/baseline_quick_match_table_per_table_TEDS.json",
    "kind": "json_keys"
   },
   {
-   "path": "results/runs/dev_mineru_LOO-F_fz/result/LOO-F_quick_match_text_block_per_page_edit.json",
+   "path": "results/runs/dev_marker_baseline/result/baseline_quick_match_text_block_per_page_edit.json",
    "kind": "json_keys"
   },
   {
-   "path": "results/runs/dev_mineru_LOO-LRO_fz/result/LOO-LRO_quick_match_display_formula_per_page_edit.json",
+   "path": "results/runs/dev_mineru_LOO-F_mz/result/LOO-F_quick_match_display_formula_per_page_edit.json",
    "kind": "json_keys"
   },
   {
-   "path": "results/runs/dev_mineru_LOO-LRO_fz/result/LOO-LRO_quick_match_display_formula_per_sample_CDM.json",
+   "path": "results/runs/dev_mineru_LOO-F_mz/result/LOO-F_quick_match_display_formula_per_sample_CDM.json",
    "kind": "json_keys"
   },
   {
-   "path": "results/runs/dev_mineru_LOO-LRO_fz/result/LOO-LRO_quick_match_reading_order_per_page_edit.json",
+   "path": "results/runs/dev_mineru_LOO-F_mz/result/LOO-F_quick_match_reading_order_per_page_edit.json",
    "kind": "json_keys"
   },
   {
-   "path": "results/runs/dev_mineru_LOO-LRO_fz/result/LOO-LRO_quick_match_table_per_page_edit.json",
+   "path": "results/runs/dev_mineru_LOO-F_mz/result/LOO-F_quick_match_table_per_page_edit.json",
    "kind": "json_keys"
   },
   {
-   "path": "results/runs/dev_mineru_LOO-LRO_fz/result/LOO-LRO_quick_match_table_per_table_TEDS.json",
+   "path": "results/runs/dev_mineru_LOO-F_mz/result/LOO-F_quick_match_table_per_table_TEDS.json",
    "kind": "json_keys"
   },
   {
-   "path": "results/runs/dev_mineru_LOO-LRO_fz/result/LOO-LRO_quick_match_text_block_per_page_edit.json",
+   "path": "results/runs/dev_mineru_LOO-F_mz/result/LOO-F_quick_match_text_block_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/dev_mineru_LOO-LRO_mz/result/LOO-LRO_quick_match_display_formula_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/dev_mineru_LOO-LRO_mz/result/LOO-LRO_quick_match_display_formula_per_sample_CDM.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/dev_mineru_LOO-LRO_mz/result/LOO-LRO_quick_match_reading_order_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/dev_mineru_LOO-LRO_mz/result/LOO-LRO_quick_match_table_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/dev_mineru_LOO-LRO_mz/result/LOO-LRO_quick_match_table_per_table_TEDS.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/dev_mineru_LOO-LRO_mz/result/LOO-LRO_quick_match_text_block_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/dev_mineru_LOO-LRO_tagstrip/result/LOO-LRO_quick_match_display_formula_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/dev_mineru_LOO-LRO_tagstrip/result/LOO-LRO_quick_match_display_formula_per_sample_CDM.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/dev_mineru_LOO-LRO_tagstrip/result/LOO-LRO_quick_match_reading_order_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/dev_mineru_LOO-LRO_tagstrip/result/LOO-LRO_quick_match_table_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/dev_mineru_LOO-LRO_tagstrip/result/LOO-LRO_quick_match_table_per_table_TEDS.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/dev_mineru_LOO-LRO_tagstrip/result/LOO-LRO_quick_match_text_block_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/dev_mineru_LOO-T_tagstrip/result/LOO-T_quick_match_display_formula_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/dev_mineru_LOO-T_tagstrip/result/LOO-T_quick_match_display_formula_per_sample_CDM.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/dev_mineru_LOO-T_tagstrip/result/LOO-T_quick_match_reading_order_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/dev_mineru_LOO-T_tagstrip/result/LOO-T_quick_match_table_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/dev_mineru_LOO-T_tagstrip/result/LOO-T_quick_match_table_per_table_TEDS.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/dev_mineru_LOO-T_tagstrip/result/LOO-T_quick_match_text_block_per_page_edit.json",
    "kind": "json_keys"
   },
   {
@@ -1031,27 +1335,75 @@
    "kind": "json_keys"
   },
   {
-   "path": "results/runs/dev_mineru_LOO-Tab_fz/result/LOO-Tab_quick_match_display_formula_per_page_edit.json",
+   "path": "results/runs/dev_mineru_LOO-Tab_mz/result/LOO-Tab_quick_match_display_formula_per_page_edit.json",
    "kind": "json_keys"
   },
   {
-   "path": "results/runs/dev_mineru_LOO-Tab_fz/result/LOO-Tab_quick_match_display_formula_per_sample_CDM.json",
+   "path": "results/runs/dev_mineru_LOO-Tab_mz/result/LOO-Tab_quick_match_display_formula_per_sample_CDM.json",
    "kind": "json_keys"
   },
   {
-   "path": "results/runs/dev_mineru_LOO-Tab_fz/result/LOO-Tab_quick_match_reading_order_per_page_edit.json",
+   "path": "results/runs/dev_mineru_LOO-Tab_mz/result/LOO-Tab_quick_match_reading_order_per_page_edit.json",
    "kind": "json_keys"
   },
   {
-   "path": "results/runs/dev_mineru_LOO-Tab_fz/result/LOO-Tab_quick_match_table_per_page_edit.json",
+   "path": "results/runs/dev_mineru_LOO-Tab_mz/result/LOO-Tab_quick_match_table_per_page_edit.json",
    "kind": "json_keys"
   },
   {
-   "path": "results/runs/dev_mineru_LOO-Tab_fz/result/LOO-Tab_quick_match_table_per_table_TEDS.json",
+   "path": "results/runs/dev_mineru_LOO-Tab_mz/result/LOO-Tab_quick_match_table_per_table_TEDS.json",
    "kind": "json_keys"
   },
   {
-   "path": "results/runs/dev_mineru_LOO-Tab_fz/result/LOO-Tab_quick_match_text_block_per_page_edit.json",
+   "path": "results/runs/dev_mineru_LOO-Tab_mz/result/LOO-Tab_quick_match_text_block_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/dev_mineru_LOO-Tab_tagstrip/result/LOO-Tab_quick_match_display_formula_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/dev_mineru_LOO-Tab_tagstrip/result/LOO-Tab_quick_match_display_formula_per_sample_CDM.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/dev_mineru_LOO-Tab_tagstrip/result/LOO-Tab_quick_match_reading_order_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/dev_mineru_LOO-Tab_tagstrip/result/LOO-Tab_quick_match_table_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/dev_mineru_LOO-Tab_tagstrip/result/LOO-Tab_quick_match_table_per_table_TEDS.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/dev_mineru_LOO-Tab_tagstrip/result/LOO-Tab_quick_match_text_block_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/dev_mineru_S-F-anylabel_tagstrip/result/S-F-anylabel_quick_match_display_formula_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/dev_mineru_S-F-anylabel_tagstrip/result/S-F-anylabel_quick_match_display_formula_per_sample_CDM.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/dev_mineru_S-F-anylabel_tagstrip/result/S-F-anylabel_quick_match_reading_order_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/dev_mineru_S-F-anylabel_tagstrip/result/S-F-anylabel_quick_match_table_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/dev_mineru_S-F-anylabel_tagstrip/result/S-F-anylabel_quick_match_table_per_table_TEDS.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/dev_mineru_S-F-anylabel_tagstrip/result/S-F-anylabel_quick_match_text_block_per_page_edit.json",
    "kind": "json_keys"
   },
   {
@@ -1076,6 +1428,30 @@
   },
   {
    "path": "results/runs/dev_mineru_S-F-anylabel_v3/result/S-F-anylabel_quick_match_text_block_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/dev_mineru_S-F_tagstrip/result/S-F_quick_match_display_formula_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/dev_mineru_S-F_tagstrip/result/S-F_quick_match_display_formula_per_sample_CDM.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/dev_mineru_S-F_tagstrip/result/S-F_quick_match_reading_order_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/dev_mineru_S-F_tagstrip/result/S-F_quick_match_table_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/dev_mineru_S-F_tagstrip/result/S-F_quick_match_table_per_table_TEDS.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/dev_mineru_S-F_tagstrip/result/S-F_quick_match_text_block_per_page_edit.json",
    "kind": "json_keys"
   },
   {
@@ -1127,27 +1503,75 @@
    "kind": "json_keys"
   },
   {
-   "path": "results/runs/dev_mineru_S-T_fz/result/S-T_quick_match_display_formula_per_page_edit.json",
+   "path": "results/runs/dev_mineru_S-T_mz/result/S-T_quick_match_display_formula_per_page_edit.json",
    "kind": "json_keys"
   },
   {
-   "path": "results/runs/dev_mineru_S-T_fz/result/S-T_quick_match_display_formula_per_sample_CDM.json",
+   "path": "results/runs/dev_mineru_S-T_mz/result/S-T_quick_match_display_formula_per_sample_CDM.json",
    "kind": "json_keys"
   },
   {
-   "path": "results/runs/dev_mineru_S-T_fz/result/S-T_quick_match_reading_order_per_page_edit.json",
+   "path": "results/runs/dev_mineru_S-T_mz/result/S-T_quick_match_reading_order_per_page_edit.json",
    "kind": "json_keys"
   },
   {
-   "path": "results/runs/dev_mineru_S-T_fz/result/S-T_quick_match_table_per_page_edit.json",
+   "path": "results/runs/dev_mineru_S-T_mz/result/S-T_quick_match_table_per_page_edit.json",
    "kind": "json_keys"
   },
   {
-   "path": "results/runs/dev_mineru_S-T_fz/result/S-T_quick_match_table_per_table_TEDS.json",
+   "path": "results/runs/dev_mineru_S-T_mz/result/S-T_quick_match_table_per_table_TEDS.json",
    "kind": "json_keys"
   },
   {
-   "path": "results/runs/dev_mineru_S-T_fz/result/S-T_quick_match_text_block_per_page_edit.json",
+   "path": "results/runs/dev_mineru_S-T_mz/result/S-T_quick_match_text_block_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/dev_mineru_S-T_tcov03/result/S-T_quick_match_display_formula_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/dev_mineru_S-T_tcov03/result/S-T_quick_match_display_formula_per_sample_CDM.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/dev_mineru_S-T_tcov03/result/S-T_quick_match_reading_order_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/dev_mineru_S-T_tcov03/result/S-T_quick_match_table_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/dev_mineru_S-T_tcov03/result/S-T_quick_match_table_per_table_TEDS.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/dev_mineru_S-T_tcov03/result/S-T_quick_match_text_block_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/dev_mineru_S-T_tcov07/result/S-T_quick_match_display_formula_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/dev_mineru_S-T_tcov07/result/S-T_quick_match_display_formula_per_sample_CDM.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/dev_mineru_S-T_tcov07/result/S-T_quick_match_reading_order_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/dev_mineru_S-T_tcov07/result/S-T_quick_match_table_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/dev_mineru_S-T_tcov07/result/S-T_quick_match_table_per_table_TEDS.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/dev_mineru_S-T_tcov07/result/S-T_quick_match_text_block_per_page_edit.json",
    "kind": "json_keys"
   },
   {
@@ -1175,27 +1599,51 @@
    "kind": "json_keys"
   },
   {
-   "path": "results/runs/dev_mineru_all_fz/result/all_quick_match_display_formula_per_page_edit.json",
+   "path": "results/runs/dev_mineru_all_mz/result/all_quick_match_display_formula_per_page_edit.json",
    "kind": "json_keys"
   },
   {
-   "path": "results/runs/dev_mineru_all_fz/result/all_quick_match_display_formula_per_sample_CDM.json",
+   "path": "results/runs/dev_mineru_all_mz/result/all_quick_match_display_formula_per_sample_CDM.json",
    "kind": "json_keys"
   },
   {
-   "path": "results/runs/dev_mineru_all_fz/result/all_quick_match_reading_order_per_page_edit.json",
+   "path": "results/runs/dev_mineru_all_mz/result/all_quick_match_reading_order_per_page_edit.json",
    "kind": "json_keys"
   },
   {
-   "path": "results/runs/dev_mineru_all_fz/result/all_quick_match_table_per_page_edit.json",
+   "path": "results/runs/dev_mineru_all_mz/result/all_quick_match_table_per_page_edit.json",
    "kind": "json_keys"
   },
   {
-   "path": "results/runs/dev_mineru_all_fz/result/all_quick_match_table_per_table_TEDS.json",
+   "path": "results/runs/dev_mineru_all_mz/result/all_quick_match_table_per_table_TEDS.json",
    "kind": "json_keys"
   },
   {
-   "path": "results/runs/dev_mineru_all_fz/result/all_quick_match_text_block_per_page_edit.json",
+   "path": "results/runs/dev_mineru_all_mz/result/all_quick_match_text_block_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/dev_mineru_all_tagstrip/result/all_quick_match_display_formula_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/dev_mineru_all_tagstrip/result/all_quick_match_display_formula_per_sample_CDM.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/dev_mineru_all_tagstrip/result/all_quick_match_reading_order_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/dev_mineru_all_tagstrip/result/all_quick_match_table_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/dev_mineru_all_tagstrip/result/all_quick_match_table_per_table_TEDS.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/dev_mineru_all_tagstrip/result/all_quick_match_text_block_per_page_edit.json",
    "kind": "json_keys"
   },
   {
@@ -1580,6 +2028,78 @@
   },
   {
    "path": "results/runs/test_docling_S-T/result/S-T_quick_match_text_block_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_docling_S-T_tcov03/result/S-T_quick_match_display_formula_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_docling_S-T_tcov03/result/S-T_quick_match_display_formula_per_sample_CDM.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_docling_S-T_tcov03/result/S-T_quick_match_reading_order_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_docling_S-T_tcov03/result/S-T_quick_match_table_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_docling_S-T_tcov03/result/S-T_quick_match_table_per_table_TEDS.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_docling_S-T_tcov03/result/S-T_quick_match_text_block_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_docling_S-T_tcov05/result/S-T_quick_match_display_formula_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_docling_S-T_tcov05/result/S-T_quick_match_display_formula_per_sample_CDM.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_docling_S-T_tcov05/result/S-T_quick_match_reading_order_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_docling_S-T_tcov05/result/S-T_quick_match_table_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_docling_S-T_tcov05/result/S-T_quick_match_table_per_table_TEDS.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_docling_S-T_tcov05/result/S-T_quick_match_text_block_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_docling_S-T_tcov07/result/S-T_quick_match_display_formula_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_docling_S-T_tcov07/result/S-T_quick_match_display_formula_per_sample_CDM.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_docling_S-T_tcov07/result/S-T_quick_match_reading_order_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_docling_S-T_tcov07/result/S-T_quick_match_table_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_docling_S-T_tcov07/result/S-T_quick_match_table_per_table_TEDS.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_docling_S-T_tcov07/result/S-T_quick_match_text_block_per_page_edit.json",
    "kind": "json_keys"
   },
   {
@@ -2039,6 +2559,78 @@
    "kind": "json_keys"
   },
   {
+   "path": "results/runs/test_marker_S-T_tcov03/result/S-T_quick_match_display_formula_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_marker_S-T_tcov03/result/S-T_quick_match_display_formula_per_sample_CDM.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_marker_S-T_tcov03/result/S-T_quick_match_reading_order_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_marker_S-T_tcov03/result/S-T_quick_match_table_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_marker_S-T_tcov03/result/S-T_quick_match_table_per_table_TEDS.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_marker_S-T_tcov03/result/S-T_quick_match_text_block_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_marker_S-T_tcov05/result/S-T_quick_match_display_formula_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_marker_S-T_tcov05/result/S-T_quick_match_display_formula_per_sample_CDM.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_marker_S-T_tcov05/result/S-T_quick_match_reading_order_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_marker_S-T_tcov05/result/S-T_quick_match_table_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_marker_S-T_tcov05/result/S-T_quick_match_table_per_table_TEDS.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_marker_S-T_tcov05/result/S-T_quick_match_text_block_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_marker_S-T_tcov07/result/S-T_quick_match_display_formula_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_marker_S-T_tcov07/result/S-T_quick_match_display_formula_per_sample_CDM.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_marker_S-T_tcov07/result/S-T_quick_match_reading_order_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_marker_S-T_tcov07/result/S-T_quick_match_table_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_marker_S-T_tcov07/result/S-T_quick_match_table_per_table_TEDS.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_marker_S-T_tcov07/result/S-T_quick_match_text_block_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
    "path": "results/runs/test_marker_S-Tab/result/S-Tab_quick_match_display_formula_per_page_edit.json",
    "kind": "json_keys"
   },
@@ -2279,51 +2871,75 @@
    "kind": "json_keys"
   },
   {
-   "path": "results/runs/test_mineru_LOO-F_v6/result/LOO-F_quick_match_display_formula_per_page_edit.json",
+   "path": "results/runs/test_mineru_LOO-F_mz/result/LOO-F_quick_match_display_formula_per_page_edit.json",
    "kind": "json_keys"
   },
   {
-   "path": "results/runs/test_mineru_LOO-F_v6/result/LOO-F_quick_match_display_formula_per_sample_CDM.json",
+   "path": "results/runs/test_mineru_LOO-F_mz/result/LOO-F_quick_match_display_formula_per_sample_CDM.json",
    "kind": "json_keys"
   },
   {
-   "path": "results/runs/test_mineru_LOO-F_v6/result/LOO-F_quick_match_reading_order_per_page_edit.json",
+   "path": "results/runs/test_mineru_LOO-F_mz/result/LOO-F_quick_match_reading_order_per_page_edit.json",
    "kind": "json_keys"
   },
   {
-   "path": "results/runs/test_mineru_LOO-F_v6/result/LOO-F_quick_match_table_per_page_edit.json",
+   "path": "results/runs/test_mineru_LOO-F_mz/result/LOO-F_quick_match_table_per_page_edit.json",
    "kind": "json_keys"
   },
   {
-   "path": "results/runs/test_mineru_LOO-F_v6/result/LOO-F_quick_match_table_per_table_TEDS.json",
+   "path": "results/runs/test_mineru_LOO-F_mz/result/LOO-F_quick_match_table_per_table_TEDS.json",
    "kind": "json_keys"
   },
   {
-   "path": "results/runs/test_mineru_LOO-F_v6/result/LOO-F_quick_match_text_block_per_page_edit.json",
+   "path": "results/runs/test_mineru_LOO-F_mz/result/LOO-F_quick_match_text_block_per_page_edit.json",
    "kind": "json_keys"
   },
   {
-   "path": "results/runs/test_mineru_LOO-LRO_v6/result/LOO-LRO_quick_match_display_formula_per_page_edit.json",
+   "path": "results/runs/test_mineru_LOO-LRO_mz/result/LOO-LRO_quick_match_display_formula_per_page_edit.json",
    "kind": "json_keys"
   },
   {
-   "path": "results/runs/test_mineru_LOO-LRO_v6/result/LOO-LRO_quick_match_display_formula_per_sample_CDM.json",
+   "path": "results/runs/test_mineru_LOO-LRO_mz/result/LOO-LRO_quick_match_display_formula_per_sample_CDM.json",
    "kind": "json_keys"
   },
   {
-   "path": "results/runs/test_mineru_LOO-LRO_v6/result/LOO-LRO_quick_match_reading_order_per_page_edit.json",
+   "path": "results/runs/test_mineru_LOO-LRO_mz/result/LOO-LRO_quick_match_reading_order_per_page_edit.json",
    "kind": "json_keys"
   },
   {
-   "path": "results/runs/test_mineru_LOO-LRO_v6/result/LOO-LRO_quick_match_table_per_page_edit.json",
+   "path": "results/runs/test_mineru_LOO-LRO_mz/result/LOO-LRO_quick_match_table_per_page_edit.json",
    "kind": "json_keys"
   },
   {
-   "path": "results/runs/test_mineru_LOO-LRO_v6/result/LOO-LRO_quick_match_table_per_table_TEDS.json",
+   "path": "results/runs/test_mineru_LOO-LRO_mz/result/LOO-LRO_quick_match_table_per_table_TEDS.json",
    "kind": "json_keys"
   },
   {
-   "path": "results/runs/test_mineru_LOO-LRO_v6/result/LOO-LRO_quick_match_text_block_per_page_edit.json",
+   "path": "results/runs/test_mineru_LOO-LRO_mz/result/LOO-LRO_quick_match_text_block_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_mineru_LOO-LRO_tagstrip/result/LOO-LRO_quick_match_display_formula_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_mineru_LOO-LRO_tagstrip/result/LOO-LRO_quick_match_display_formula_per_sample_CDM.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_mineru_LOO-LRO_tagstrip/result/LOO-LRO_quick_match_reading_order_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_mineru_LOO-LRO_tagstrip/result/LOO-LRO_quick_match_table_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_mineru_LOO-LRO_tagstrip/result/LOO-LRO_quick_match_table_per_table_TEDS.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_mineru_LOO-LRO_tagstrip/result/LOO-LRO_quick_match_text_block_per_page_edit.json",
    "kind": "json_keys"
   },
   {
@@ -2351,27 +2967,75 @@
    "kind": "json_keys"
   },
   {
-   "path": "results/runs/test_mineru_LOO-Tab_v6/result/LOO-Tab_quick_match_display_formula_per_page_edit.json",
+   "path": "results/runs/test_mineru_LOO-T_tagstrip/result/LOO-T_quick_match_display_formula_per_page_edit.json",
    "kind": "json_keys"
   },
   {
-   "path": "results/runs/test_mineru_LOO-Tab_v6/result/LOO-Tab_quick_match_display_formula_per_sample_CDM.json",
+   "path": "results/runs/test_mineru_LOO-T_tagstrip/result/LOO-T_quick_match_display_formula_per_sample_CDM.json",
    "kind": "json_keys"
   },
   {
-   "path": "results/runs/test_mineru_LOO-Tab_v6/result/LOO-Tab_quick_match_reading_order_per_page_edit.json",
+   "path": "results/runs/test_mineru_LOO-T_tagstrip/result/LOO-T_quick_match_reading_order_per_page_edit.json",
    "kind": "json_keys"
   },
   {
-   "path": "results/runs/test_mineru_LOO-Tab_v6/result/LOO-Tab_quick_match_table_per_page_edit.json",
+   "path": "results/runs/test_mineru_LOO-T_tagstrip/result/LOO-T_quick_match_table_per_page_edit.json",
    "kind": "json_keys"
   },
   {
-   "path": "results/runs/test_mineru_LOO-Tab_v6/result/LOO-Tab_quick_match_table_per_table_TEDS.json",
+   "path": "results/runs/test_mineru_LOO-T_tagstrip/result/LOO-T_quick_match_table_per_table_TEDS.json",
    "kind": "json_keys"
   },
   {
-   "path": "results/runs/test_mineru_LOO-Tab_v6/result/LOO-Tab_quick_match_text_block_per_page_edit.json",
+   "path": "results/runs/test_mineru_LOO-T_tagstrip/result/LOO-T_quick_match_text_block_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_mineru_LOO-Tab_mz/result/LOO-Tab_quick_match_display_formula_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_mineru_LOO-Tab_mz/result/LOO-Tab_quick_match_display_formula_per_sample_CDM.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_mineru_LOO-Tab_mz/result/LOO-Tab_quick_match_reading_order_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_mineru_LOO-Tab_mz/result/LOO-Tab_quick_match_table_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_mineru_LOO-Tab_mz/result/LOO-Tab_quick_match_table_per_table_TEDS.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_mineru_LOO-Tab_mz/result/LOO-Tab_quick_match_text_block_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_mineru_LOO-Tab_tagstrip/result/LOO-Tab_quick_match_display_formula_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_mineru_LOO-Tab_tagstrip/result/LOO-Tab_quick_match_display_formula_per_sample_CDM.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_mineru_LOO-Tab_tagstrip/result/LOO-Tab_quick_match_reading_order_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_mineru_LOO-Tab_tagstrip/result/LOO-Tab_quick_match_table_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_mineru_LOO-Tab_tagstrip/result/LOO-Tab_quick_match_table_per_table_TEDS.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_mineru_LOO-Tab_tagstrip/result/LOO-Tab_quick_match_text_block_per_page_edit.json",
    "kind": "json_keys"
   },
   {
@@ -2396,6 +3060,30 @@
   },
   {
    "path": "results/runs/test_mineru_S-F-anylabel/result/S-F-anylabel_quick_match_text_block_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_mineru_S-F-anylabel_tagstrip/result/S-F-anylabel_quick_match_display_formula_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_mineru_S-F-anylabel_tagstrip/result/S-F-anylabel_quick_match_display_formula_per_sample_CDM.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_mineru_S-F-anylabel_tagstrip/result/S-F-anylabel_quick_match_reading_order_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_mineru_S-F-anylabel_tagstrip/result/S-F-anylabel_quick_match_table_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_mineru_S-F-anylabel_tagstrip/result/S-F-anylabel_quick_match_table_per_table_TEDS.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_mineru_S-F-anylabel_tagstrip/result/S-F-anylabel_quick_match_text_block_per_page_edit.json",
    "kind": "json_keys"
   },
   {
@@ -2471,6 +3159,30 @@
    "kind": "json_keys"
   },
   {
+   "path": "results/runs/test_mineru_S-F_tagstrip/result/S-F_quick_match_display_formula_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_mineru_S-F_tagstrip/result/S-F_quick_match_display_formula_per_sample_CDM.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_mineru_S-F_tagstrip/result/S-F_quick_match_reading_order_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_mineru_S-F_tagstrip/result/S-F_quick_match_table_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_mineru_S-F_tagstrip/result/S-F_quick_match_table_per_table_TEDS.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_mineru_S-F_tagstrip/result/S-F_quick_match_text_block_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
    "path": "results/runs/test_mineru_S-LRO/result/S-LRO_quick_match_display_formula_per_page_edit.json",
    "kind": "json_keys"
   },
@@ -2495,27 +3207,99 @@
    "kind": "json_keys"
   },
   {
-   "path": "results/runs/test_mineru_S-T_v6/result/S-T_quick_match_display_formula_per_page_edit.json",
+   "path": "results/runs/test_mineru_S-T_mz/result/S-T_quick_match_display_formula_per_page_edit.json",
    "kind": "json_keys"
   },
   {
-   "path": "results/runs/test_mineru_S-T_v6/result/S-T_quick_match_display_formula_per_sample_CDM.json",
+   "path": "results/runs/test_mineru_S-T_mz/result/S-T_quick_match_display_formula_per_sample_CDM.json",
    "kind": "json_keys"
   },
   {
-   "path": "results/runs/test_mineru_S-T_v6/result/S-T_quick_match_reading_order_per_page_edit.json",
+   "path": "results/runs/test_mineru_S-T_mz/result/S-T_quick_match_reading_order_per_page_edit.json",
    "kind": "json_keys"
   },
   {
-   "path": "results/runs/test_mineru_S-T_v6/result/S-T_quick_match_table_per_page_edit.json",
+   "path": "results/runs/test_mineru_S-T_mz/result/S-T_quick_match_table_per_page_edit.json",
    "kind": "json_keys"
   },
   {
-   "path": "results/runs/test_mineru_S-T_v6/result/S-T_quick_match_table_per_table_TEDS.json",
+   "path": "results/runs/test_mineru_S-T_mz/result/S-T_quick_match_table_per_table_TEDS.json",
    "kind": "json_keys"
   },
   {
-   "path": "results/runs/test_mineru_S-T_v6/result/S-T_quick_match_text_block_per_page_edit.json",
+   "path": "results/runs/test_mineru_S-T_mz/result/S-T_quick_match_text_block_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_mineru_S-T_tcov03/result/S-T_quick_match_display_formula_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_mineru_S-T_tcov03/result/S-T_quick_match_display_formula_per_sample_CDM.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_mineru_S-T_tcov03/result/S-T_quick_match_reading_order_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_mineru_S-T_tcov03/result/S-T_quick_match_table_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_mineru_S-T_tcov03/result/S-T_quick_match_table_per_table_TEDS.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_mineru_S-T_tcov03/result/S-T_quick_match_text_block_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_mineru_S-T_tcov05/result/S-T_quick_match_display_formula_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_mineru_S-T_tcov05/result/S-T_quick_match_display_formula_per_sample_CDM.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_mineru_S-T_tcov05/result/S-T_quick_match_reading_order_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_mineru_S-T_tcov05/result/S-T_quick_match_table_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_mineru_S-T_tcov05/result/S-T_quick_match_table_per_table_TEDS.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_mineru_S-T_tcov05/result/S-T_quick_match_text_block_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_mineru_S-T_tcov07/result/S-T_quick_match_display_formula_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_mineru_S-T_tcov07/result/S-T_quick_match_display_formula_per_sample_CDM.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_mineru_S-T_tcov07/result/S-T_quick_match_reading_order_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_mineru_S-T_tcov07/result/S-T_quick_match_table_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_mineru_S-T_tcov07/result/S-T_quick_match_table_per_table_TEDS.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_mineru_S-T_tcov07/result/S-T_quick_match_text_block_per_page_edit.json",
    "kind": "json_keys"
   },
   {
@@ -2591,27 +3375,51 @@
    "kind": "json_keys"
   },
   {
-   "path": "results/runs/test_mineru_all_v6/result/all_quick_match_display_formula_per_page_edit.json",
+   "path": "results/runs/test_mineru_all_mz/result/all_quick_match_display_formula_per_page_edit.json",
    "kind": "json_keys"
   },
   {
-   "path": "results/runs/test_mineru_all_v6/result/all_quick_match_display_formula_per_sample_CDM.json",
+   "path": "results/runs/test_mineru_all_mz/result/all_quick_match_display_formula_per_sample_CDM.json",
    "kind": "json_keys"
   },
   {
-   "path": "results/runs/test_mineru_all_v6/result/all_quick_match_reading_order_per_page_edit.json",
+   "path": "results/runs/test_mineru_all_mz/result/all_quick_match_reading_order_per_page_edit.json",
    "kind": "json_keys"
   },
   {
-   "path": "results/runs/test_mineru_all_v6/result/all_quick_match_table_per_page_edit.json",
+   "path": "results/runs/test_mineru_all_mz/result/all_quick_match_table_per_page_edit.json",
    "kind": "json_keys"
   },
   {
-   "path": "results/runs/test_mineru_all_v6/result/all_quick_match_table_per_table_TEDS.json",
+   "path": "results/runs/test_mineru_all_mz/result/all_quick_match_table_per_table_TEDS.json",
    "kind": "json_keys"
   },
   {
-   "path": "results/runs/test_mineru_all_v6/result/all_quick_match_text_block_per_page_edit.json",
+   "path": "results/runs/test_mineru_all_mz/result/all_quick_match_text_block_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_mineru_all_tagstrip/result/all_quick_match_display_formula_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_mineru_all_tagstrip/result/all_quick_match_display_formula_per_sample_CDM.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_mineru_all_tagstrip/result/all_quick_match_reading_order_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_mineru_all_tagstrip/result/all_quick_match_table_per_page_edit.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_mineru_all_tagstrip/result/all_quick_match_table_per_table_TEDS.json",
+   "kind": "json_keys"
+  },
+  {
+   "path": "results/runs/test_mineru_all_tagstrip/result/all_quick_match_text_block_per_page_edit.json",
    "kind": "json_keys"
   },
   {

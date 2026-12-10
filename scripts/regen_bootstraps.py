@@ -6,7 +6,7 @@ Outputs overwrite results/bootstrap_<name>.csv; the previous file is kept as <na
 import argparse, csv, filecmp, os, shutil, subprocess, sys
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
-SETS = {"test_mineru_v6": ("test", "test_mineru_baseline"), "test_docling": ("test", "test_docling_baseline"),
+SETS = {"test_mineru_mz": ("test", "test_mineru_baseline"), "dev_mineru_mz": ("dev", "dev_mineru_baseline"), "test_docling": ("test", "test_docling_baseline"),
         "test_marker": ("test", "test_marker_baseline"), "dev_mineru_fz": ("dev", "dev_mineru_baseline"),
         "dev_docling_B": ("dev", "dev_docling_baseline"), "dev_doclingF": ("dev", "dev_doclingF_baseline")}
 ap = argparse.ArgumentParser(); ap.add_argument("--B", type=int, required=True); ap.add_argument("--check-b1000", action="store_true")

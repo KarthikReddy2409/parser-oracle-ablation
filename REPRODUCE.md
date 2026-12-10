@@ -49,8 +49,8 @@ chain; earlier drivers also contain steps that were superseded. No consolidated
 single-command driver is provided (it would be untested code). Every driver stops before scoring if a gate is non-zero.
 | Tool / split | Chain (in order, `scripts/phase2/`) | Bootstrap CSV of record |
 |---|---|---|
-| MinerU test | `run_mineru_test_oracle.sh` → `run_mineru_test_oracle_v5.sh` → `run_mineru_test_oracle_v6.sh` | `bootstrap_test_mineru_v6.csv` |
-| MinerU dev | `run_mineru_equiv.sh` → `run_mineru_dev_oracle.sh` → `_v2` → `run_injection_check.sh` (re-run after each fix) → `_v3` → `_v4` → `run_mineru_dev_freeze.sh` | `bootstrap_dev_mineru_fz.csv` |
+| MinerU test | `run_mineru_test_oracle.sh` → `run_mineru_test_oracle_v5.sh` → `run_mineru_test_oracle_v6.sh` → `run_mineru_test_oracle_v7.sh` (paragraph-merge freeze; fresh LOO-LRO) | `bootstrap_test_mineru_mz.csv` |
+| MinerU dev | `run_mineru_equiv.sh` → `run_mineru_dev_oracle.sh` → `_v2` → `run_injection_check.sh` (re-run after each fix) → `_v3` → `_v4` → `run_mineru_dev_freeze.sh` → `run_mineru_dev_mergefreeze.sh` | `bootstrap_dev_mineru_mz.csv` |
 | Docling test (default) | `run_docling_test_oracle.sh` → `run_docling_test_oracle_B.sh` (`_v2` was never run) | `bootstrap_test_docling.csv` |
 | Docling dev (default) | steps A–E: `run_docling_dev_equiv.sh` (A) → `run_docling_dev_equiv_B.sh` (B) → `run_docling_dev_C.sh` → `run_docling_dev_D.sh` → `run_docling_dev_oracle.sh` (E); then `run_docling_dev_fix_d1.sh` → `run_docling_dev_optionB.sh` → `run_docling_layout_items_recheck.sh` | `bootstrap_dev_docling_B.csv` |
 | Docling dev (formula on) | `run_docling_dev_formula.sh` / `run_docling_dev_formula_v2.sh`; the `all` arm is the formula-off `all` output (identical by construction: formulas are GT-injected after conversion) | `bootstrap_dev_doclingF.csv` |
@@ -60,6 +60,7 @@ Layout-invariant checks across tools: `run_layout_invariant.sh`. Checker mutatio
 Scoring: `scripts/eval_run.py --cdm --docker --cdm-cache <dir>` (CDM result cache; verified byte-identical to fresh scoring).
 Bootstrap: `scripts/bootstrap_gains.py` (paired page bootstrap, seed 20261111; the reported CIs use `--B 10000`, see `scripts/regen_bootstraps.py`); page status is exported with `scripts/export_page_status.py`. Document-clustered bootstrap, interaction CIs and stage-ranking differences: `scripts/robust_bootstrap.py`; interaction / document-disjoint / text-share analyses: `scripts/round9_analyses.py`.
 Transplants of MinerU components into Marker and Docling: `run_transplant_dev.sh` (dev) and `run_transplant_test.sh` (test; Marker's layout transplant model run: `run_transplant_test_marker_xlro.sh`), analysed with `scripts/transplant_analysis.py`. IoU-threshold sensitivity: `run_iou_sensitivity.sh` → `run_iou_sensitivity_score.sh`. Docling formula-on baseline and formula oracle (dev and test): `run_docling_formula_c.sh`.
+Revision analyses (`scripts/ijdar/`): text-oracle gains on pages without paragraph-merge differences `para_merge_subset.py`; MinerU's appended `\tag` removed from injected formulas `strip_native_tags.py` → `run_tagstrip_score.sh` (`ijdar_tagstrip_{dev,test}.csv`); text-matching threshold sensitivity at coverage 0.3 / 0.5 / 0.7, assembly only, `ORACLE_TCOV_THR` in all three harnesses: `run_tcov_sensitivity.sh` (`SPLIT=dev|test`) → `run_tcov_test_score.sh` (test scoring with the gate exclusion, `--exclude-pages`) (`ijdar_tcov_{dev,test}_<tool>.csv`, reachable shares `ijdar_tcov_reachable.csv`).
 
 ## 7. Known limits of this reproduction path
 - Timings are CPU-only and were not measured under controlled conditions; no speed claims are made from them.

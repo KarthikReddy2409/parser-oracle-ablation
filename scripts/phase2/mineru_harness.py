@@ -67,6 +67,9 @@ class GT:
 # F/Tab matching threshold on predicted layout (all three harnesses import greedy_iou). Main setting 0.5, fixed a priori; ORACLE_IOU_THR is
 # used ONLY for the threshold-sensitivity arms. Unset -> 0.5 (output-neutral).
 IOU_THR = float(os.environ.get("ORACLE_IOU_THR", "0.5"))
+# T-oracle coverage threshold on predicted layout (GT text item -> block covering >= TCOV_THR of the GT box). Main setting 0.5, fixed a priori;
+# ORACLE_TCOV_THR is used ONLY for the text-matching sensitivity arms (IJDAR, 2026-12-08). Unset -> 0.5 (output-neutral).
+TCOV_THR = float(os.environ.get("ORACLE_TCOV_THR", "0.5"))
 
 def greedy_iou(gts, preds, thr=None):
     """one-to-one, IoU-descending; returns {id(pred): gt}"""
@@ -97,7 +100,7 @@ class Oracle:
             if self.base == "G": b = [r for r in blocks if r.get("_gt_id") == g["_i"]]
             else:
                 sc = [(inter(g["_box"], r["bbox"]) / max(area(g["_box"]), 1e-9), k) for k, r in enumerate(blocks)]
-                b = [blocks[max(sc)[1]]] if sc and max(sc)[0] >= 0.5 else []
+                b = [blocks[max(sc)[1]]] if sc and max(sc)[0] >= TCOV_THR else []
             if b: out.append((g, b[0]))
             else: drop += 1
         return out, drop
@@ -173,11 +176,14 @@ def install_verbatim_patches():
     with an empty registry (baseline, S-LRO, S-Tab) every wrapper delegates to MinerU unchanged.
       - _render_span: injected TEXT span -> raw content (no full-to-half normalisation, no markdown escaping).
       - merge_para_with_text: TEXT paragraph whose first text span is injected -> no leading-marker escape.
-      - build_tagged_formula_content: injected latex that already has \\tag -> keep it, do not append a second tag."""
+      - build_tagged_formula_content: injected latex that already has \\tag -> keep it, do not append a second tag.
+      - _join_rendered_span: an injected TEXT span ending in a hyphen keeps its hyphen at a line join (MinerU removes it when the next line in
+        the same paragraph starts lowercase); the separator is MinerU's own. Added 2026-12-08: with paragraph merges frozen, an injected GT
+        block that ends mid-word ("for-") can be merged with the next block, and the dehyphenation altered injected content (rule a)."""
     import mineru.backend.pipeline.pipeline_middle_json_mkcontent as mk
     import mineru.backend.utils.formula_number as fn
     from mineru.utils.enum_class import BlockType, ContentType
-    orig_render, orig_merge, orig_tag = mk._render_span, mk.merge_para_with_text, fn.build_tagged_formula_content
+    orig_render, orig_merge, orig_tag, orig_join = mk._render_span, mk.merge_para_with_text, fn.build_tagged_formula_content, mk._join_rendered_span
     def render(span, escape_markdown=True):
         if _is_injected_text_span(span):
             c = (span.get("content") or "").strip(); INJ.setdefault("rendered_verbatim", 0); INJ["rendered_verbatim"] += 1
@@ -193,7 +199,12 @@ def install_verbatim_patches():
         if fc in INJ["latex"] and "\\tag" in fc:
             INJ.setdefault("tag_suppressed", 0); INJ["tag_suppressed"] += 1; return fc
         return orig_tag(formula_content, formula_number_block)
-    mk._render_span, mk.merge_para_with_text, fn.build_tagged_formula_content = render, merge, tag
+    def join(para_block, block_lang, line, line_idx, span_idx, span_type, content):
+        c2, suffix = orig_join(para_block, block_lang, line, line_idx, span_idx, span_type, content)
+        if c2 != content and _is_injected_text_span(line["spans"][span_idx]):
+            INJ.setdefault("dehyphenation_suppressed", 0); INJ["dehyphenation_suppressed"] += 1; return content, suffix
+        return c2, suffix
+    mk._render_span, mk.merge_para_with_text, fn.build_tagged_formula_content, mk._join_rendered_span = render, merge, tag, join
 
 # --- LAYOUT FREEZE: every MinerU label/survival heuristic downstream of the layout model that can react to
 # oracle content is FROZEN to the reference run without oracles of the same base (Pass P arms -> baseline; Pass G arms -> S-LRO); the oracle only
@@ -205,10 +216,15 @@ def install_verbatim_patches():
 #   fnum      : optimize_formula_number_blocks: formula_number merged into the adjacent equation (\tag) vs downgraded to TEXT (depends on latex)
 #   listtype  : para_split __is_list_or_index_block (TEXT -> LIST / INDEX from line count + text)
 #   listgroup : para_split __is_list_group (decides whether consecutive TEXT blocks may be merged)
-# NOT frozen (assembly, content-driven): para_split cross-block paragraph merges (recorded in the sidecar as para_merged, reported, not gated).
+#   merge     : para_split cross-block paragraph merges of TEXT / VERTICAL_TEXT block pairs (__merge_2_text_blocks /
+#               __merge_2_vertical_text_blocks; the decision reads line geometry AND text: last span ending in a stop mark, next block
+#               starting with a digit or capital, line counts). Key "<current index>><previous index>". A reference merge is re-applied with
+#               MinerU's own merge action (lines appended, LINES_DELETED set); a reference non-merge is kept. Added 2026-12-08 (IJDAR bug fix:
+#               before, these merges were NOT frozen and reacted to injected GT text on 217 test / 44 dev pages). LIST/INDEX merges need no
+#               freeze: they are unconditional once the (frozen) list/index types are set.
 # Counters per page in _stats.json pages[p]["freeze"]: FZ_override_<kind> (live decision differed and was replaced), FZ_ref_missing_<kind>,
 # FZ_unenforceable_fnum (reference merged, merge impossible now: empty equation content).
-DEC_KINDS = ("vertical", "code", "fallback", "fnum", "listtype", "listgroup")
+DEC_KINDS = ("vertical", "code", "fallback", "fnum", "listtype", "listgroup", "merge")
 def install_freeze_patches(st, CUR, DEC, ref_dir):
     import collections, copy as _copy
     import mineru.backend.pipeline.pipeline_magic_model as pmm
@@ -310,6 +326,31 @@ def install_freeze_patches(st, CUR, DEC, ref_dir):
                 out = rv
         dec(p)["listgroup"][k] = out; return out
     setattr(ps, "__is_list_or_index_block", lt); setattr(ps, "__is_list_group", lg)
+    # F: cross-block paragraph merges (text and vertical text). MinerU's merge action, applied when the reference merged.
+    from mineru.utils.enum_class import SplitFlag as _SF
+    def do_merge(b1, b2):
+        if b1["page_num"] != b2["page_num"]:
+            for line in b1["lines"]:
+                for span in line["spans"]: span[_SF.CROSS_PAGE] = True
+        b2["lines"].extend(b1["lines"]); b1["lines"] = []; b1[_SF.LINES_DELETED] = True
+    def mk_merge(orig):
+        def f(block1, block2):
+            p = CUR.get("page"); k = f"{block1.get('index')}>{block2.get('index')}"; r = ref(p)
+            c1, c2 = _copy.deepcopy(block1), _copy.deepcopy(block2); orig(c1, c2)
+            live = bool(c1.get(_SF.LINES_DELETED)) and not block1.get(_SF.LINES_DELETED)
+            rv = None if r is None else r.get("merge", {}).get(k)
+            if r is not None and rv is None: bump(p, "FZ_ref_missing_merge")
+            if rv is None: out = live; orig(block1, block2)
+            else:
+                if rv != live: bump(p, "FZ_override_merge")
+                if rv and not (block1["lines"] and block2["lines"]): bump(p, "FZ_unenforceable_merge"); out = False
+                else:
+                    if rv: do_merge(block1, block2)
+                    out = rv
+            dec(p)["merge"][k] = out; return block1, block2
+        return f
+    setattr(ps, "__merge_2_text_blocks", mk_merge(getattr(ps, "__merge_2_text_blocks")))
+    setattr(ps, "__merge_2_vertical_text_blocks", mk_merge(getattr(ps, "__merge_2_vertical_text_blocks")))
 
 def jsonable(res, page):
     import numpy as np
@@ -447,7 +488,8 @@ def main():
         pipeline_analyze.batch_image_analyze = bia
 
     out = Path(a.out); out.mkdir(parents=True, exist_ok=True); names = read_list(a.split); sp = out / "_stats.json"; done = set()
-    CNT = (("verbatim_rendered_text_spans", "rendered_verbatim"), ("tag_suppressed", "tag_suppressed"), ("verbatim_collisions", "collisions"))
+    CNT = (("verbatim_rendered_text_spans", "rendered_verbatim"), ("tag_suppressed", "tag_suppressed"), ("verbatim_collisions", "collisions"),
+           ("dehyphenation_suppressed", "dehyphenation_suppressed"))
     def save():
         for p, cnt in orc.counts.items(): st["pages"].setdefault(p, {})["oracle"] = cnt
         for ks, ki in CNT: st[ks] = INJ.get(ki, 0)

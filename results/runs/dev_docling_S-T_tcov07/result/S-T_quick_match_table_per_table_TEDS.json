@@ -1,0 +1,386 @@
+{
+    "pg_1186f236adf7a3ce.png_[0]": {
+        "TEDS": 0.4698769310944413,
+        "TEDS_structure_only": 0.6595744680851063
+    },
+    "pg_1186f236adf7a3ce.png_[1]": {
+        "TEDS": 0.66875,
+        "TEDS_structure_only": 1.0
+    },
+    "pg_5c4df791622269d6.png_[0]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "pg_b51dd0f6e61898dc.png_[0]": {
+        "TEDS": 0.584375,
+        "TEDS_structure_only": 0.6
+    },
+    "pg_b51dd0f6e61898dc.png_[1]": {
+        "TEDS": 0.2403505558157475,
+        "TEDS_structure_only": 0.4545454545454546
+    },
+    "pg_e25d46d09c06f7c9.png_[0]": {
+        "TEDS": 0.8592568575594208,
+        "TEDS_structure_only": 1.0
+    },
+    "pg_e25d46d09c06f7c9.png_[1]": {
+        "TEDS": 0.6608569654652312,
+        "TEDS_structure_only": 0.8076923076923077
+    },
+    "pg_d2019e65b02ed4b3.png_[0]": {
+        "TEDS": 0.5764705882352941,
+        "TEDS_structure_only": 0.5764705882352941
+    },
+    "pg_7c22774b7f630b85.png_[0]": {
+        "TEDS": 0.7515827276856688,
+        "TEDS_structure_only": 0.8918918918918919
+    },
+    "pg_7c22774b7f630b85.png_[1]": {
+        "TEDS": 0.836150552174893,
+        "TEDS_structure_only": 0.9425287356321839
+    },
+    "pg_7c22774b7f630b85.png_[2]": {
+        "TEDS": 0.8245614035087719,
+        "TEDS_structure_only": 0.8717948717948718
+    },
+    "pg_8355d6c31dbc604f.png_[0]": {
+        "TEDS": 0.7185369900754516,
+        "TEDS_structure_only": 0.8923076923076922
+    },
+    "pg_8355d6c31dbc604f.png_[1]": {
+        "TEDS": 0.5411036978894121,
+        "TEDS_structure_only": 0.8142857142857143
+    },
+    "pg_bf1ea2de0c817e5f.png_[0]": {
+        "TEDS": 0.6767541791788503,
+        "TEDS_structure_only": 0.7669902912621359
+    },
+    "pg_9b6229e303b3653e.png_[0]": {
+        "TEDS": 0.9780534202966069,
+        "TEDS_structure_only": 1.0
+    },
+    "pg_e05a9aec8175e45e.png_[0]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "pg_f9663a285cba7f82.png_[0]": {
+        "TEDS": 0.9371645066767018,
+        "TEDS_structure_only": 1.0
+    },
+    "pg_985418639aaad457.png_[0]": {
+        "TEDS": 0.9947413558507289,
+        "TEDS_structure_only": 1.0
+    },
+    "pg_92783f3226afdf83.png_[0]": {
+        "TEDS": 0.8989928803978391,
+        "TEDS_structure_only": 0.9669421487603306
+    },
+    "pg_92783f3226afdf83.png_[1]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "pg_14c6a4472f5f5620.png_[0]": {
+        "TEDS": 0.697952991042647,
+        "TEDS_structure_only": 1.0
+    },
+    "pg_503f855dbd55a989.png_[0]": {
+        "TEDS": 0.29465635383814714,
+        "TEDS_structure_only": 0.472
+    },
+    "pg_7ad6b70586c552d1.png_[0]": {
+        "TEDS": 0.9555174584124013,
+        "TEDS_structure_only": 0.9583333333333334
+    },
+    "pg_d5ac9e5139231633.png_[0]": {
+        "TEDS": 0.1945420993644209,
+        "TEDS_structure_only": 0.5901639344262295
+    },
+    "pg_b2dbf2b054e6a637.png_[0]": {
+        "TEDS": 0.9566637676050671,
+        "TEDS_structure_only": 0.9821073558648111
+    },
+    "pg_2f2c983ef2afc7d4.jpg_[0]": {
+        "TEDS": 0.2949137605438751,
+        "TEDS_structure_only": 0.46153846153846156
+    },
+    "pg_c038b9021571eb12.jpg_[0]": {
+        "TEDS": 0.9751229209360553,
+        "TEDS_structure_only": 1.0
+    },
+    "pg_3e40a9b3f8000a01.jpg_[0]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "pg_13de248aecc89045.jpg_[0]": {
+        "TEDS": 0.3723544973544973,
+        "TEDS_structure_only": 0.5555555555555556
+    },
+    "pg_46d5419a6d6eb252.jpg_[0]": {
+        "TEDS": 0.9166666666666666,
+        "TEDS_structure_only": 0.9166666666666666
+    },
+    "pg_46d5419a6d6eb252.jpg_[1]": {
+        "TEDS": 0.9736842105263158,
+        "TEDS_structure_only": 1.0
+    },
+    "pg_012dbf5846c7d24a.jpg_[0]": {
+        "TEDS": 0.7053459119496855,
+        "TEDS_structure_only": 0.8301886792452831
+    },
+    "pg_27f817c10f5e48ad.jpg_[0]": {
+        "TEDS": 0.5827309038093351,
+        "TEDS_structure_only": 0.6388888888888888
+    },
+    "pg_07d9a6320b5f05e7.jpg_[0]": {
+        "TEDS": 0.9635338345864661,
+        "TEDS_structure_only": 0.987468671679198
+    },
+    "pg_07d9a6320b5f05e7.jpg_[1]": {
+        "TEDS": 0.8817073170731707,
+        "TEDS_structure_only": 0.959349593495935
+    },
+    "pg_14e3ead973c3b8d0.jpg_[0]": {
+        "TEDS": 0.5871453223415826,
+        "TEDS_structure_only": 0.8333333333333334
+    },
+    "pg_14e3ead973c3b8d0.jpg_[1]": {
+        "TEDS": 0.905413877310429,
+        "TEDS_structure_only": 0.9871794871794872
+    },
+    "pg_563f9fae4b5e1f71.jpg_[0]": {
+        "TEDS": 0.9714285714285714,
+        "TEDS_structure_only": 0.9714285714285714
+    },
+    "pg_f93c57e48c2de13e.jpg_[0]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "pg_4e5ca4ad6e399614.jpg_[0]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "pg_bcd0f9783887448c.jpg_[0]": {
+        "TEDS": 0.6958232689210949,
+        "TEDS_structure_only": 0.7717391304347826
+    },
+    "pg_4d2b868545dacc4f.jpg_[0]": {
+        "TEDS": 0.678908188585608,
+        "TEDS_structure_only": 0.7692307692307692
+    },
+    "pg_4d2b868545dacc4f.jpg_[1]": {
+        "TEDS": 0.9963369963369964,
+        "TEDS_structure_only": 1.0
+    },
+    "pg_4d2b868545dacc4f.jpg_[2]": {
+        "TEDS": 0.7333333333333334,
+        "TEDS_structure_only": 0.8125
+    },
+    "pg_c5d40b100dda800b.jpg_[0]": {
+        "TEDS": 0.9886363636363636,
+        "TEDS_structure_only": 1.0
+    },
+    "pg_f4c2a356464f9652.jpg_[0]": {
+        "TEDS": 0.8177696078431372,
+        "TEDS_structure_only": 0.8823529411764706
+    },
+    "pg_2b434eedf0be36cc.jpg_[0]": {
+        "TEDS": 0.9983606557377049,
+        "TEDS_structure_only": 1.0
+    },
+    "pg_48f6bc6ff80dfde5.jpg_[0]": {
+        "TEDS": 0.9837011169241238,
+        "TEDS_structure_only": 1.0
+    },
+    "pg_e2d59ca4ff902c46.jpg_[0]": {
+        "TEDS": 0.8839125457875457,
+        "TEDS_structure_only": 0.95
+    },
+    "pg_aa610a2541912cc8.jpg_[0]": {
+        "TEDS": 0.24390243902439024,
+        "TEDS_structure_only": 0.24390243902439024
+    },
+    "pg_c7847cca4e5470b9.jpg_[0]": {
+        "TEDS": 0.692,
+        "TEDS_structure_only": 0.7
+    },
+    "pg_8d7b0c2c8e7c6c88.jpg_[0]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "pg_4148ec9caa97d26e.jpg_[0]": {
+        "TEDS": 0.7916666666666666,
+        "TEDS_structure_only": 0.7916666666666666
+    },
+    "pg_341eec46c1a552a4.jpg_[0]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "pg_e0eb21c31a4dd8be.jpg_[0]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "pg_9b82258a588d06f3.jpg_[0]": {
+        "TEDS": 0.9230769230769231,
+        "TEDS_structure_only": 0.9230769230769231
+    },
+    "pg_024de550c4453d69.jpg_[0]": {
+        "TEDS": 0.9924242424242424,
+        "TEDS_structure_only": 1.0
+    },
+    "pg_024de550c4453d69.jpg_[1]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "pg_024de550c4453d69.jpg_[2]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "pg_5855e1660f6988c7.jpg_[0]": {
+        "TEDS": 0.9821428571428571,
+        "TEDS_structure_only": 1.0
+    },
+    "pg_8ccff05a1581a93e.jpg_[0]": {
+        "TEDS": 0.9375,
+        "TEDS_structure_only": 1.0
+    },
+    "pg_936439dd5e4a8d25.jpg_[0]": {
+        "TEDS": 0.6311011904761905,
+        "TEDS_structure_only": 0.75
+    },
+    "pg_3d655db17921ce95.jpg_[0]": {
+        "TEDS": 0.30593795093795084,
+        "TEDS_structure_only": 0.3666666666666667
+    },
+    "pg_3d655db17921ce95.jpg_[1]": {
+        "TEDS": 0.646875,
+        "TEDS_structure_only": 0.65
+    },
+    "pg_972af42c409f8767.jpg_[0]": {
+        "TEDS": 0.5645751231527093,
+        "TEDS_structure_only": 0.65
+    },
+    "pg_0eec47a80c032549.jpg_[0]": {
+        "TEDS": 0.5542165840695252,
+        "TEDS_structure_only": 0.75
+    },
+    "pg_8360f15ffbe5645a.jpg_[0]": {
+        "TEDS": 0.9910714285714286,
+        "TEDS_structure_only": 1.0
+    },
+    "pg_8360f15ffbe5645a.jpg_[1]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "pg_8360f15ffbe5645a.jpg_[2]": {
+        "TEDS": 0.9632936507936508,
+        "TEDS_structure_only": 0.9722222222222222
+    },
+    "pg_f8adac787d182aa7.jpg_[0]": {
+        "TEDS": 0.9083941685870436,
+        "TEDS_structure_only": 0.9666666666666667
+    },
+    "pg_0eaffab62e6a3b51.jpg_[0]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "pg_0eaffab62e6a3b51.jpg_[1]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "pg_0eaffab62e6a3b51.jpg_[2]": {
+        "TEDS": 0.41325918525918526,
+        "TEDS_structure_only": 0.48
+    },
+    "pg_ca91712627a302b2.jpg_[0]": {
+        "TEDS": 0.3362255965292842,
+        "TEDS_structure_only": 0.3362255965292842
+    },
+    "pg_ca91712627a302b2.jpg_[1]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "pg_ca91712627a302b2.jpg_[2]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "pg_ca91712627a302b2.jpg_[3]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "pg_dce0a232a58ecb40.jpg_[0]": {
+        "TEDS": 0.8626373626373627,
+        "TEDS_structure_only": 0.8626373626373627
+    },
+    "pg_c0f25d6976f2527f.jpg_[0]": {
+        "TEDS": 0.865162037037037,
+        "TEDS_structure_only": 0.875
+    },
+    "pg_c0f25d6976f2527f.jpg_[1]": {
+        "TEDS": 0.983003108003108,
+        "TEDS_structure_only": 1.0
+    },
+    "pg_fd8b43fcaecf4dd7.jpg_[0]": {
+        "TEDS": 0.7601304739913611,
+        "TEDS_structure_only": 0.7777777777777778
+    },
+    "pg_d4d517a34c4d9031.jpg_[0]": {
+        "TEDS": 0.4516861499975946,
+        "TEDS_structure_only": 0.4671669793621013
+    },
+    "pg_d4d517a34c4d9031.jpg_[1]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "pg_2d6e74169b7a1e87.jpg_[0]": {
+        "TEDS": 0.84,
+        "TEDS_structure_only": 0.84
+    },
+    "pg_2d6e74169b7a1e87.jpg_[1]": {
+        "TEDS": 0.5793133381226054,
+        "TEDS_structure_only": 0.625
+    },
+    "pg_6cd29674eac6d2c4.jpg_[0]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "pg_49ae2241e930486e.jpg_[0]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "pg_7f27bded8036248e.jpg_[0]": {
+        "TEDS": 0.621475625823452,
+        "TEDS_structure_only": 0.8695652173913043
+    },
+    "pg_4e2390fec1cba6c4.jpg_[0]": {
+        "TEDS": 0.9933333333333333,
+        "TEDS_structure_only": 1.0
+    },
+    "pg_4e2390fec1cba6c4.jpg_[1]": {
+        "TEDS": 0.6100387348852705,
+        "TEDS_structure_only": 0.7307692307692308
+    },
+    "pg_3e1ddd962b737032.jpg_[0]": {
+        "TEDS": 0.9973958333333334,
+        "TEDS_structure_only": 1.0
+    },
+    "pg_3e1ddd962b737032.jpg_[1]": {
+        "TEDS": 0.9986111111111111,
+        "TEDS_structure_only": 1.0
+    },
+    "pg_3400febb508a094d.jpg_[0]": {
+        "TEDS": 0.054292922038020386,
+        "TEDS_structure_only": 0.7070707070707071
+    },
+    "pg_da8395d70ce26fce.png_[0]": {
+        "TEDS": 0.8666666666666667,
+        "TEDS_structure_only": 1.0
+    },
+    "pg_ea45d7e0a98a57a7.png_[0]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "pg_70432a5dd746dce0.png_[0]": {
+        "TEDS": 0.3881944444444444,
+        "TEDS_structure_only": 0.5
+    }
+}

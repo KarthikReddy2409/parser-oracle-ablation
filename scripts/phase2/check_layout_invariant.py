@@ -10,7 +10,8 @@ Input = per-page sidecars <dir>/_layout/<stem>.json written by the harnesses (me
            FINAL DoclingDocument item tree AFTER injection (type = label|content_layer, prov bboxes, parent label; gated)
   MinerU : {"preproc": [...], "discarded": [...], "exempt": [], "para": [...], "para_merged": [...]} (MagicModel preproc_blocks incl. nested
            sub-blocks + discarded_blocks; also "para" = para_blocks after formula-number handling + para_split (gated) and
-           "para_merged" = indices of blocks emptied by cross-block paragraph merges (assembly; reported as para_merge_diff_pages, NOT gated))
+           "para_merged" = indices of blocks emptied by cross-block paragraph merges (reported as para_merge_diff_pages; GATED with
+           --gate-para-merge, used from 2026-12-08 when the MinerU harness also freezes these merges: PARA_MERGE_MISMATCH))
   Marker : to be written by the Marker harness in the same format (built in from the start).
 Pages non-ok in either run are skipped and counted (page status from _stats.json: Docling 'status', MinerU 'md'). A page ok in both but
 without a sidecar counts as LAYOUT_SIDECAR_MISSING (gating).
@@ -35,7 +36,7 @@ def entries(d, skip=()):
     return out
 
 ap = argparse.ArgumentParser(); ap.add_argument("split"); ap.add_argument("arm"); ap.add_argument("arm_dir"); ap.add_argument("--base", required=True)
-ap.add_argument("--show", type=int, default=3); ap.add_argument("--exempt-section", action="append", default=[]); ap.add_argument("--exempt-reason", default="")
+ap.add_argument("--show", type=int, default=3); ap.add_argument("--gate-para-merge", action="store_true"); ap.add_argument("--exempt-section", action="append", default=[]); ap.add_argument("--exempt-reason", default="")
 a = ap.parse_args(); assert not a.exempt_section or a.exempt_reason, "--exempt-reason required"; SK = tuple(a.exempt_section)
 names = [l.strip() for l in open(ROOT / f"splits/{a.split}.txt") if l.strip()]
 A, B = Path(a.arm_dir), Path(a.base)
@@ -47,7 +48,9 @@ for n in names:
     if not (fa.exists() and fb.exists()): cnt["LAYOUT_SIDECAR_MISSING"] += 1; bad["LAYOUT_SIDECAR_MISSING"].append(n); continue
     ja, jb = json.load(open(fa)), json.load(open(fb))
     if ("para" in ja) != ("para" in jb) or ("items" in ja) != ("items" in jb): cnt["LAYOUT_SECTION_MISMATCH"] += 1; bad["LAYOUT_SECTION_MISMATCH"].append(n); continue
-    if ja.get("para_merged") != jb.get("para_merged"): cnt["para_merge_diff_pages"] += 1
+    if ja.get("para_merged") != jb.get("para_merged"):
+        cnt["para_merge_diff_pages"] += 1
+        if a.gate_para_merge: cnt["PARA_MERGE_MISMATCH"] += 1; bad["PARA_MERGE_MISMATCH"].append(n)
     for sec in SK:
         xa = collections.Counter(json.dumps(e, sort_keys=True) for e in ja.get(sec, [])); xb = collections.Counter(json.dumps(e, sort_keys=True) for e in jb.get(sec, []))
         dd = sum(((xa - xb) + (xb - xa)).values())
@@ -64,7 +67,7 @@ for n in names:
         for k, v in x.items(): extra_t[f"{k[0]}:{k[1]}"] += v
     elif ka != kb: cnt["order_diff_pages"] += 1
     if any(e[4] for e in ea): cnt["pages_with_exempt"] += 1
-tot = cnt["LAYOUT_MISSING_IN_ARM"] + cnt["LAYOUT_EXTRA_IN_ARM"] + cnt["LAYOUT_SIDECAR_MISSING"] + cnt["LAYOUT_SECTION_MISMATCH"]
+tot = cnt["LAYOUT_MISSING_IN_ARM"] + cnt["LAYOUT_EXTRA_IN_ARM"] + cnt["LAYOUT_SIDECAR_MISSING"] + cnt["LAYOUT_SECTION_MISMATCH"] + cnt["PARA_MERGE_MISMATCH"]
 print(f"[{a.arm}] {a.arm_dir}  pages={len(names)}  LAYOUT_MISMATCH_TOTAL={tot}  " + "  ".join(f"{k}={v}" for k, v in sorted(cnt.items()))
       + f"  exempt_by_rule={dict(ex_rule)}" + (f"  EXEMPT_SECTIONS={list(SK)} reason={a.exempt_reason!r}" if SK else ""))
 if miss_t: print(f"   missing in arm by type: {dict(miss_t)}")

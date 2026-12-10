@@ -30,6 +30,9 @@ import mineru_harness as MH   # shared GT / geometry / ownership helpers only (d
 os.environ.clear(); os.environ.update(_env)
 from mineru_harness import GT, greedy_iou, gt_latex, inter, area, center_in, TEXT_GT, PROTECT_FROM_T
 from oracle_common import split_gt_tables
+# T-oracle coverage threshold on predicted layout (GT text item -> block covering >= TCOV_THR of the GT box). Main setting 0.5,
+# fixed a priori; ORACLE_TCOV_THR is used ONLY for the text-matching sensitivity arms (IJDAR, 2026-12-08). Unset -> 0.5 (output-neutral).
+TCOV_THR = float(os.environ.get("ORACLE_TCOV_THR", "0.5"))
 sys.path.insert(0, str(HERE.parent / "infer")); from common import ROOT, staged, read_list, md_name, capture_warnings
 os.environ.update({"TORCH_DEVICE": "cpu", "HF_HUB_OFFLINE": "1", "TRANSFORMERS_OFFLINE": "1", "MODEL_CACHE_DIR": str(ROOT / "models/marker")})   # = run_marker.py
 
@@ -215,7 +218,7 @@ def main():
         b2g = CUR.get("blk2gt", {}); gtx = {str(b.id): b2g[str(b.id)] for b, _ in L if str(b.id) in b2g}   # live GT blocks (G base)
         def tgt_P(g, cands):
             sc = [(inter(g["_box"], bb) / max(area(g["_box"]), 1e-9), k) for k, (_, _, bb) in enumerate(cands)]
-            return cands[max(sc)[1]][0] if sc and max(sc)[0] >= 0.5 else None
+            return cands[max(sc)[1]][0] if sc and max(sc)[0] >= TCOV_THR else None
         if "T" in stages:
             cand = [(str(b.id), b, tuple(b.polygon.bbox)) for b, _ in L if b.block_type.name in TLAB]
             raw_cand = [(bid, None, bb) for bid, t, bb in CUR["raw"] if t in TLAB]

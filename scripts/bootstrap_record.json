@@ -1,9 +1,18 @@
-{"_doc": "Bootstrap CSVs of record and how they were produced (B=1000, seed 20261111 defaults). Used by export_page_status.py and rederive_bootstrap.py.",
+{"_doc": "Bootstrap CSVs of record and how they were produced (B=1000, seed 20261111 defaults). Used by export_page_status.py and rederive_bootstrap.py. Optional 'exclude' = gate-exclusion page list passed as --exclude-pages (IJDAR text-threshold check).",
  "runs": [
-  {"csv": "results/bootstrap_test_mineru_v6.csv", "split": "test", "baseline": "test_mineru_baseline"},
-  {"csv": "results/bootstrap_test_docling.csv",   "split": "test", "baseline": "test_docling_baseline"},
-  {"csv": "results/bootstrap_test_marker.csv",    "split": "test", "baseline": "test_marker_baseline"},
-  {"csv": "results/bootstrap_dev_mineru_fz.csv",  "split": "dev",  "baseline": "dev_mineru_baseline"},
-  {"csv": "results/bootstrap_dev_docling_B.csv",  "split": "dev",  "baseline": "dev_docling_baseline"},
-  {"csv": "results/bootstrap_dev_doclingF.csv",   "split": "dev",  "baseline": "dev_doclingF2_baseline"},
-  {"csv": "results/bootstrap_test_doclingF.csv",  "split": "test", "baseline": "test_doclingF_baseline"}]}
+  {"csv": "results/bootstrap_test_mineru_mz.csv", "split": "test", "baseline": "test_mineru_baseline"},
+  {"csv": "results/bootstrap_test_docling.csv", "split": "test", "baseline": "test_docling_baseline"},
+  {"csv": "results/bootstrap_test_marker.csv", "split": "test", "baseline": "test_marker_baseline"},
+  {"csv": "results/bootstrap_dev_mineru_mz.csv", "split": "dev", "baseline": "dev_mineru_baseline"},
+  {"csv": "results/bootstrap_dev_docling_B.csv", "split": "dev", "baseline": "dev_docling_baseline"},
+  {"csv": "results/bootstrap_dev_doclingF.csv", "split": "dev", "baseline": "dev_doclingF2_baseline"},
+  {"csv": "results/bootstrap_test_doclingF.csv", "split": "test", "baseline": "test_doclingF_baseline"},
+  {"csv": "results/ijdar_tagstrip_test.csv", "split": "test", "baseline": "test_mineru_baseline"},
+  {"csv": "results/ijdar_tagstrip_dev.csv", "split": "dev", "baseline": "dev_mineru_baseline"},
+  {"csv": "results/ijdar_tcov_dev_mineru.csv", "split": "dev", "baseline": "dev_mineru_baseline"},
+  {"csv": "results/ijdar_tcov_dev_docling.csv", "split": "dev", "baseline": "dev_docling_baseline"},
+  {"csv": "results/ijdar_tcov_dev_marker.csv", "split": "dev", "baseline": "dev_marker_baseline"},
+  {"csv": "results/ijdar_tcov_test_mineru.csv", "split": "test", "baseline": "test_mineru_baseline", "exclude": "results/page_status/gate_excl_test_mineru_tcov.txt"},
+  {"csv": "results/ijdar_tcov_test_docling.csv", "split": "test", "baseline": "test_docling_baseline"},
+  {"csv": "results/ijdar_tcov_test_marker.csv", "split": "test", "baseline": "test_marker_baseline"}
+ ]}

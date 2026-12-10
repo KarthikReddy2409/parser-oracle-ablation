@@ -1,0 +1,18 @@
+# Changelog
+
+## 1.1.0 (2026-12-10)
+Matches the revised paper version (MinerU harness v7).
+- **MinerU harness v7 (bug fix):** MinerU's cross-block paragraph merges are now frozen to the no-oracle reference, like its other
+  text-dependent layout decisions; injected ground-truth text is exempt from MinerU's dehyphenation at line joins. The layout-invariant gate
+  covers paragraph merges (`check_layout_invariant.py --gate-para-merge`) and the mutation tests gained a flipped-merge fault. The MinerU arms
+  with text ground truth (S-T, LOO-LRO, all, LOO-F, LOO-Tab) were re-assembled (LOO-LRO re-run) and re-scored: new score files
+  `results/runs/{test,dev}_mineru_<arm>_mz/`, bootstrap CSVs `results/bootstrap_{test,dev}_mineru_mz.csv`. These supersede the v6 files
+  (`bootstrap_*_mineru_v6.csv` / `_fz.csv`, `*_v6` / `*_fz` runs), which are no longer shipped. Other MinerU arms are unchanged.
+- **New sensitivity checks:** text-matching threshold (coverage 0.3 / 0.7, all three tools, dev and test; `results/ijdar_tcov_*.csv`) and
+  removal of MinerU's appended `\tag` (`results/ijdar_tagstrip_*.csv`), with their score files, page status and drivers (`scripts/ijdar/`).
+- Regenerated derived tables from the v7 MinerU results: interaction CIs, document-cluster bootstrap, stage-ranking differences, and the
+  interaction / document-disjoint / text-share analyses (`results/round9_*.csv`). Added `results/ijdar_para_merge_subset_{dev,test}.csv`.
+- `scripts/bootstrap_record.json` lists every bootstrap CSV of record (now 15); `rederive_bootstrap.py` passes gate exclusions (`exclude`).
+
+## 1.0.0 (2026-11-27)
+First public release.

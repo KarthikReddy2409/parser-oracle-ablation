@@ -27,6 +27,9 @@ import mineru_harness as MH   # shared GT / geometry / ownership helpers only (m
 os.environ.clear(); os.environ.update(_env)
 from mineru_harness import GT, greedy_iou, gt_latex, inter, area, iou, center_in, TEXT_GT, PROTECT_FROM_T
 from oracle_common import split_gt_tables
+# T-oracle coverage threshold on predicted layout (GT text item -> block covering >= TCOV_THR of the GT box). Main setting 0.5,
+# fixed a priori; ORACLE_TCOV_THR is used ONLY for the text-matching sensitivity arms (IJDAR, 2026-12-08). Unset -> 0.5 (output-neutral).
+TCOV_THR = float(os.environ.get("ORACLE_TCOV_THR", "0.5"))
 sys.path.insert(0, str(HERE.parent / "infer")); from common import ROOT, staged, read_list, md_name, capture_warnings
 os.environ.setdefault("HF_HUB_OFFLINE", "1")
 
@@ -158,7 +161,7 @@ def main():
                 if g["_i"] in gid: m[g["_i"]] = g["_i"]
             else:
                 sc = [(inter(g["_box"], rb(x)) / max(area(g["_box"]), 1e-9), x["id"]) for x in raw]
-                if sc and max(sc)[0] >= 0.5: m[g["_i"]] = max(sc)[1]
+                if sc and max(sc)[0] >= TCOV_THR: m[g["_i"]] = max(sc)[1]
         CUR["t_tgt"] = m; return m
     # Two documented deviations from Docling's LayoutPostprocessor, both on cluster REMOVAL only (everything else runs unchanged):
     #  (D1, no longer used, see below) predicted-layout T-oracle arms: empty-filter exemption for clusters that will receive GT text.
@@ -320,7 +323,7 @@ def main():
                 if base == "G": b = next((x for x in tcl if x.id == g["_i"]), None)
                 else:
                     sc = [(inter(g["_box"], tl(x.bbox)) / max(area(g["_box"]), 1e-9), k) for k, x in enumerate(tcl)]
-                    b = tcl[max(sc)[1]] if sc and max(sc)[0] >= 0.5 else None
+                    b = tcl[max(sc)[1]] if sc and max(sc)[0] >= TCOV_THR else None
                 if b is None:   # option B accounting: target cluster existed in the RAW layout but did not survive Docling's cleanup
                     if base != "G" and g["_i"] in t_target_map():
                         tg = t_target_map()[g["_i"]]; inc("lost_to_layout_cleanup")

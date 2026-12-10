@@ -82,7 +82,9 @@ def resample(n, B, seed): rng = np.random.default_rng(seed); return np.stack([np
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--split", required=True); ap.add_argument("--baseline", required=True)
     ap.add_argument("--arms", nargs="+", required=True); ap.add_argument("--B", type=int, default=1000); ap.add_argument("--seed", type=int, default=20261111)
+    ap.add_argument("--exclude-pages", help="file of page names removed from the paired common set (gate exclusions; counted in n_excl_gate, never printed)")
     ap.add_argument("--out"); a = ap.parse_args()
+    EXCL = {l.strip() for l in open(a.exclude_pages) if l.strip()} if a.exclude_pages else set()
     pages = [l.strip() for l in open(ROOT / f"splits/{a.split}.txt") if l.strip()]; N = len(pages)
     base = load(a.baseline)
     for m, d in base.items(): assert set(d) <= set(pages), (m, len(set(d) - set(pages)))
@@ -96,12 +98,14 @@ def main():
             g_pt = sign * (a_pt[m][0] - bp[m][0]) * s; g_bs = sign * (a_bs[m] - bb[m]) * s; lo, hi = np.percentile(g_bs, [2.5, 97.5])
             rows.append(dict(arm=name, label=label, pageset=pageset, metric=m, value=round(float(a_pt[m][0]), 6), base_value=round(float(bp[m][0]), 6),
                              gain=round(float(g_pt), 4), ci_lo=round(float(lo), 4), ci_hi=round(float(hi), 4),
-                             n_pages=len(pg) if m == "overall" else sum(p in arm[m] for p in pg), n_split=N, n_excl_base=nb, n_excl_arm=na))
+                             n_pages=len(pg) if m == "overall" else sum(p in arm[m] for p in pg), n_split=N, n_excl_base=nb, n_excl_arm=na,
+                             **({"n_excl_gate": len(EXCL & set(pages))} if EXCL else {})))
     for spec in a.arms:
         name, label = spec.split("=", 1); arm = load(label)
         for m in base: assert set(arm[m]) == set(base[m]), f"{name}: page set of {m} differs from baseline ({len(arm[m])} vs {len(base[m])})"
         ast = page_status(label, pages); a_ok = {p for p in pages if ast[p] == "ok"}
-        common = [p for p in pages if p in b_ok and p in a_ok]; nb, na = N - len(b_ok), N - len(a_ok)
+        common = [p for p in pages if p in b_ok and p in a_ok and p not in EXCL]; nb, na = N - len(b_ok), N - len(a_ok)
+        if EXCL: print(f"{name}: gate exclusions removed from common set: {len([p for p in pages if p in EXCL and p in b_ok and p in a_ok])}")
         print(f"{name}: arm non-ok {na} {dict(collections.Counter(s for s in ast.values() if s != 'ok'))}; common set {len(common)}/{N} "
               f"(excluded {N - len(common)}: non-ok in baseline {nb}, in arm {na}; ok in arm but not baseline {len(a_ok - b_ok)})")
         # PRIMARY: paired common set (own resample over the common pages; seed fixed so reruns are reproducible)

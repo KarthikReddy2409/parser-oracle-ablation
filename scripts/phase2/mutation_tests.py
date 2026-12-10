@@ -15,6 +15,8 @@ unmutated gives 0 (control). Faults:
   dropped_block    : one top-level entry removed
   changed_label    : type of one entry changed
   shifted_box      : bbox of one entry shifted by +5 px in x
+  para_merge_flip  : (MinerU only, from 2026-12-08) one cross-block paragraph merge flipped in the sidecar's para_merged (a recorded merge
+                     removed, or a sentinel merge added on pages without merges); the checker runs with --gate-para-merge for MinerU
 Usage: mutation_tests.py --tool mineru|docling|marker [--n 5] --out <scratch dir>"""
 import argparse, json, random, re, shutil, subprocess, sys
 from pathlib import Path
@@ -34,7 +36,7 @@ CFG = {
   "marker": dict(dirs="preds/phase2/marker/dev/cached_v3", ref={"S-F": "baseline", "S-T": "baseline", "S-Tab": "baseline"},
                  inj=lambda arm, d, ref, sp: [E, "scripts/phase2/check_injection_marker.py", sp, arm, d, "--ref", ref, "--show", "0"], main="clusters"),
 }[a.tool]
-INV = lambda arm, d, base, sp: [E, "scripts/phase2/check_layout_invariant.py", sp, arm, d, "--base", base, "--show", "0"]
+INV = lambda arm, d, base, sp: [E, "scripts/phase2/check_layout_invariant.py", sp, arm, d, "--base", base, "--show", "0"] + (["--gate-para-merge"] if a.tool == "mineru" else [])
 D = ROOT / (a.dirs or CFG["dirs"]); OUT = Path(a.out) / a.tool; OUT.mkdir(parents=True, exist_ok=True); SP = "_tmp_mut"
 gt = {p["page_info"]["image_path"].split("/")[-1]: p["layout_dets"] for p in json.load(open(__import__("oracle_common").source_json(ROOT), encoding="utf-8"))}
 dev = [l.strip() for l in open(ROOT / "splits/dev.txt") if l.strip()]
@@ -115,7 +117,14 @@ def s_shift(j):
     c = [(s, i) for s, i in ents(j) if s == CFG["main"]]
     if not c: return None
     s, i = c[0]; b = list(j[s][i]["bbox"]); b[0] += 5; b[2] += 5; j[s][i]["bbox"] = b; return j
+def s_merge(j):
+    if "para_merged" not in j: return None
+    m = list(j["para_merged"])
+    if m: m.pop(0)          # a recorded merge removed
+    else: m = [-1]          # a merge added (sentinel index; the para section carries no block indices)
+    j["para_merged"] = sorted(m); return j
 SC = [("dropped_child", s_drop_child), ("dropped_block", s_drop_block), ("changed_label", s_label), ("shifted_box", s_shift)]
+if a.tool == "mineru": SC.append(("para_merge_flip", s_merge))
 
 def one_page(n): open(ROOT / f"splits/{SP}.txt", "w").write(n + "\n")
 def copy_arm(arm, tag):
