@@ -47,6 +47,10 @@
    "kind": "csv_col:image"
   },
   {
+   "path": "results/page_docs.csv",
+   "kind": "csv_col:image"
+  },
+  {
    "path": "results/page_status/dev_doclingF2_S-F.csv",
    "kind": "csv_col:image"
   },

@@ -10,8 +10,10 @@ Usage:
   page_ids.py restore --omnidocbench data/OmniDocBench/OmniDocBench.json   rewrite every file in release_ids_manifest.json back to real names
   page_ids.py check   --omnidocbench data/OmniDocBench/OmniDocBench.json   verify every pseudonym in the manifest files resolves (no write)
 Kinds (manifest 'kind'):  lines = one page name per line | json_keys = JSON object keys '<name>' or '<name>_[i]' | csv_col:<col> = CSV column |
-  stem_files = directory of '<stem>.json' files (renamed)."""
-import argparse, csv, hashlib, io, json, os, sys
+  stem_files = directory of '<stem>.json' files (renamed).
+Document pseudonyms: results/page_docs.csv maps every page to 'doc_<sha256(document stem)[:16]>' plus the stem's sorted rank, so the
+document-clustered analyses (robust_bootstrap.py, round9_analyses.py) reproduce on pseudonyms without restoring names."""
+import argparse, csv, hashlib, io, json, os, re, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MANIFEST = "release_ids_manifest.json"
@@ -20,6 +22,45 @@ MANIFEST = "release_ids_manifest.json"
 def pid(name):
     stem, ext = os.path.splitext(name)
     return "pg_" + hashlib.sha256(name.encode("utf-8")).hexdigest()[:16] + ext
+
+
+PID_RE = re.compile(r"^pg_[0-9a-f]{16}\.[A-Za-z]+$")
+DOCS_CSV = "results/page_docs.csv"
+
+
+def doc_stem(name):
+    """Source-document proxy of a page file name: image extension, a trailing page index ('_<n>' or '_page_<n>') and a '.pdf' suffix
+    removed (conservative: some OmniDocBench prefixes are collections, so distinct documents can share a stem)."""
+    s = re.sub(r"\.(jpg|jpeg|png)$", "", name, flags=re.I); s = re.sub(r"(_page)?_\d+$", "", s); return re.sub(r"\.pdf$", "", s)
+
+
+def did(name):
+    """Document pseudonym of a page: 'doc_<sha256(doc_stem)[:16]>' (same scheme as the page pseudonyms)."""
+    return "doc_" + hashlib.sha256(doc_stem(name).encode("utf-8")).hexdigest()[:16]
+
+
+def doc_table(names):
+    """Rows (image, doc_id, doc_rank) for every page; doc_rank = position of the page's document stem in the sorted list of all stems, so
+    that sorting document pseudonyms by rank reproduces the order of the real stems (the cluster bootstrap draws over sorted documents)."""
+    stems = sorted({doc_stem(n) for n in names}); rank = {d: i for i, d in enumerate(stems)}
+    ids = {d: "doc_" + hashlib.sha256(d.encode("utf-8")).hexdigest()[:16] for d in stems}
+    assert len(set(ids.values())) == len(ids), "document pseudonym collision"
+    return [(n, ids[doc_stem(n)], rank[doc_stem(n)]) for n in names]
+
+
+_DOCS = None
+
+
+def docs_of_pseudonyms(root=ROOT):
+    """{page pseudonym: doc_id} and {doc_id: doc_rank} from results/page_docs.csv (release files keyed by pseudonyms)."""
+    global _DOCS
+    if _DOCS is None:
+        path = os.path.join(root, DOCS_CSV)
+        if not os.path.exists(path): sys.exit(f"pseudonymized page names need {DOCS_CSV} (document pseudonyms); not found")
+        page, rank = {}, {}
+        for r in csv.DictReader(open(path, encoding="utf-8")): page[r["image"]] = r["doc_id"]; rank[r["doc_id"]] = int(r["doc_rank"])
+        _DOCS = (page, rank)
+    return _DOCS
 
 
 def names_from(omnidoc_json):

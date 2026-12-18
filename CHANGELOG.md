@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.1 (2026-12-18)
+- Added document pseudonyms (`results/page_docs.csv`, same hashing scheme as the page pseudonyms) so `robust_bootstrap.py` and
+  `round9_analyses.py` reproduce the paper's document-clustered CIs and document-overlap analyses directly on the pseudonymized files
+  (previously they needed `page_ids.py restore`). No results changed.
+
 ## 1.1.0 (2026-12-10)
 Matches the revised paper version (MinerU harness v7).
 - **MinerU harness v7 (bug fix):** MinerU's cross-block paragraph merges are now frozen to the no-oracle reference, like its other

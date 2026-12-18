@@ -17,6 +17,7 @@ import numpy as np
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from bootstrap_gains import load, page_status, aggregate, resample, ROOT   # noqa: E402
 from robust_bootstrap import TOOLS, STAGES, labels, gain, doc_of   # noqa: E402
+import page_ids as PI   # noqa: E402
 
 GM = ["text_edit", "formula_cdm", "table_teds", "read_order_edit"]
 
@@ -27,6 +28,7 @@ def main():
     dev = [l.strip() for l in open(ROOT / "splits/dev.txt") if l.strip()]
     lang = {p["page_info"]["image_path"].split("/")[-1]: p["page_info"]["page_attribute"]["language"]
             for p in json.load(open(ROOT / "data/OmniDocBench/OmniDocBench.json"))}
+    lang.update({PI.pid(k): v for k, v in list(lang.items())})   # page pseudonyms (release files) resolve too
     grid, share = [], []
     for tool, (csvp, base_label) in TOOLS.items():
         L = labels(csvp); base = load(base_label); bst = page_status(base_label, test)

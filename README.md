@@ -41,9 +41,12 @@ OmniDocBench images, annotations or ground-truth text; tool predictions (markdow
 ## Page identifiers
 Split files and score files list pseudonyms `pg_<sha256(page file name)[:16]><ext>` instead of OmniDocBench page file names
 (`release_ids_manifest.json` lists the affected files). After downloading the official dataset, `python scripts/page_ids.py restore --omnidocbench <path>/OmniDocBench.json` maps them back.
-The document-clustered bootstrap (`robust_bootstrap.py`) and the document-overlap analyses (`round9_analyses.py`) derive source documents
-from page names, so run them after `restore` (with pseudonyms every page is its own cluster and the cluster CIs differ). `rederive_bootstrap.py`
-gives identical results in both spaces.
+Source documents are pseudonymized the same way: `results/page_docs.csv` maps each page to `doc_<sha256(document stem)[:16]>`, where the
+document stem is the page file name without its extension, trailing page index and `.pdf` suffix. The file also gives the stem's sorted
+rank, which keeps the cluster bootstrap's resampling order. The document-clustered bootstrap (`robust_bootstrap.py`) and the document-overlap
+analyses (`round9_analyses.py`) use it when page names are pseudonyms, so they reproduce the paper's cluster CIs without `restore`.
+(`round9_analyses.py` also reads page languages from the official `data/OmniDocBench/OmniDocBench.json`.) `rederive_bootstrap.py` and both
+scripts give identical results with pseudonyms and with restored names.
 
 ## Reproduction
 `REPRODUCE.md`: evaluator and CDM image, dataset, environments, weights, baselines, oracle arms, transplants, scoring and bootstrap.

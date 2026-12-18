@@ -7,7 +7,8 @@ No model runs, no new scoring.
        I_X = (all - LOO-X) - (S-X - baseline)      on Overall (and on each stage's own metric),
    on the pages that are ok in baseline, S-X, all and LOO-X. I_X > 0: X is worth more when added last.
 2. cluster: the single-stage, all-oracle and LOO gains re-bootstrapped by SOURCE DOCUMENT instead of by page. Cluster = page file
-   name with the image extension, a trailing page index ('_<n>' or '_page_<n>') and a '.pdf' suffix removed. This is a conservative proxy:
+   name with the image extension, a trailing page index ('_<n>' or '_page_<n>') and a '.pdf' suffix removed (page_ids.doc_stem; on
+   pseudonymized release files the document pseudonym from results/page_docs.csv, identical results). This is a conservative proxy:
    some OmniDocBench file-name prefixes are collections, so distinct documents can share a cluster (larger clusters -> wider CIs).
    Page set = the paired common set (baseline ok and arm ok), as in the primary results.
 3. ranking: paired difference of Overall gains between each tool's largest single-stage arm and its runner-up
@@ -19,6 +20,7 @@ from pathlib import Path
 import numpy as np
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from bootstrap_gains import load, page_status, aggregate, resample, ROOT, METRICS   # noqa: E402
+import page_ids as PI   # noqa: E402
 
 TOOLS = {"MinerU": ("results/bootstrap_test_mineru_mz.csv", "test_mineru_baseline"),
          "Docling": ("results/bootstrap_test_docling.csv", "test_docling_baseline"),
@@ -30,7 +32,14 @@ CLUSTER_ARMS = ["S-LRO", "S-T", "S-F", "S-Tab", "all", "LOO-LRO", "LOO-T", "LOO-
 
 
 def doc_of(n):
-    s = re.sub(r"\.(jpg|jpeg|png)$", "", n, flags=re.I); s = re.sub(r"(_page)?_\d+$", "", s); return re.sub(r"\.pdf$", "", s)
+    """Source document of a page: the file-name stem rule (page_ids.doc_stem) for real names; for page pseudonyms (release files) the
+    document pseudonym from results/page_docs.csv."""
+    if PI.PID_RE.match(n): return PI.docs_of_pseudonyms()[0][n]
+    return PI.doc_stem(n)
+
+
+def doc_sort(d):   # document pseudonyms sort by the rank of their real stem, so resampling draws match the real-name run exactly
+    return PI._DOCS[1][d] if PI._DOCS is not None and d in PI._DOCS[1] else d   # _DOCS is loaded only when pseudonyms were seen
 
 
 def labels(csvp):
@@ -44,7 +53,7 @@ def gain(m, a, b):   # positive = better; edit metrics in points
 
 
 def cluster_W(pages, B, seed):
-    docs = sorted({doc_of(p) for p in pages}); di = {d: i for i, d in enumerate(docs)}
+    docs = sorted({doc_of(p) for p in pages}, key=doc_sort); di = {d: i for i, d in enumerate(docs)}
     M = np.zeros((len(docs), len(pages))); [M.__setitem__((di[doc_of(p)], j), 1.0) for j, p in enumerate(pages)]
     rng = np.random.default_rng(seed); C = np.stack([np.bincount(rng.integers(0, len(docs), len(docs)), minlength=len(docs)) for _ in range(B)]).astype(float)
     return C @ M, len(docs)
