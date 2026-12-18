@@ -7,7 +7,7 @@ License: GPL-3.0-or-later (`LICENSE`); third-party components: `THIRD_PARTY.md`;
 
 ## Key findings
 For three open-source parsers (MinerU, Docling, Marker), one stage at a time is replaced with OmniDocBench ground truth and 1,400 held-out pages are scored with paired bootstrap confidence intervals:
-- Each tool fails at a different stage: tables for MinerU; layout and reading order for Marker (narrowly ahead of tables, not robust to document clustering, on a baseline below its published score); and formulas for Docling, whose default configuration has no formula recognition.
+- The largest single-stage gain lies in a different stage for each tool: tables for MinerU; layout and reading order for Marker (narrowly ahead of tables, not robust to document clustering, on a baseline below its published score); and formulas for Docling, whose default configuration has no formula recognition.
 - Tables are a major cost for all three (+16.5 to +29.6 TEDS), while perfect text recognition improves text edit distance by at most 4.2 points alone and 7.3 with every other stage perfect.
 - Transplanted real components rank stages as the oracle does on 5 of 6 stage pairs; the one reversal coincides with stage-specific transfer rates.
 - OmniDocBench's evaluator couples or omits its metrics in five ways, which can credit the wrong stage; the paper recommends per-metric reporting.
