@@ -1,0 +1,202 @@
+run_id,status,superseded_by,current_record,used_in,confidence,reason,review_note,caveat
+smoke3_marker,smoke,,,,high,"R4 smoke run (n=3), not a result","3-page smoke test of the pipeline; not a result, never reported.",
+smoke3_mineru,smoke,,,,high,"R4 smoke run (n=3), not a result","3-page smoke test of the pipeline; not a result, never reported.",
+smoke3_paddle,smoke,,,,high,"R4 smoke run (n=3), not a result","3-page smoke test of the pipeline; not a result, never reported.",
+smoke3_docling,smoke,,,,high,"R4 smoke run (n=3), not a result","3-page smoke test of the pipeline; not a result, never reported.",
+smoke3_docling_formula,smoke,,,,high,"R4 smoke run (n=3), not a result","3-page smoke test of the pipeline; not a result, never reported.",
+full_mineru_noCDM,superseded,full_mineru_CDM,full_mineru_CDM,,high,R7 Mac-env noCDM replication; Docker CDM row is of record (user rule 2026-11-10),Mac-environment score without CDM; replaced by the Docker CDM run full_mineru_CDM (all final scoring in Docker).,
+full_marker_noCDM,superseded,full_marker_CDM,full_marker_CDM,,high,R7 Mac-env noCDM replication; Docker CDM row is of record (user rule 2026-11-10),Mac-environment score without CDM; replaced by the Docker CDM run full_marker_CDM (all final scoring in Docker).,
+smoke3_mineru_CDM,smoke,,,,high,"R4 smoke run (n=3), not a result","3-page smoke test of the pipeline; not a result, never reported.",
+full_mineru_CDM,replication,,,,high,"R7 MinerU replication gate, ORIGINAL run (reported alongside the re-run)","Original MinerU replication (15 non-ok pages, long file names); the merged re-run full_mineru_rerun15_CDM is of record.",
+full_marker_CDM,record,,,,high,R9 cited in the paper (Table 2 / S7); relabelled record by the user 2026-12-08,,
+dev_marker_img_CDM,record,,,,high,"R9 cited in the paper (§4, Marker input test); relabelled record by the user 2026-12-08",,
+dev_marker_pdf_CDM,record,,,,high,"R9 cited in the paper (§4, Marker input test); relabelled record by the user 2026-12-08",,
+full_mineru_rerun15_CDM,record,,,,high,R9 cited in the paper (Table 2 / S7); relabelled record by the user 2026-12-08,,
+full_docling_CDM,record,,,,high,R9 cited in the paper (Table 2 / S7); relabelled record by the user 2026-12-08,,
+cv_mineru_fresh,check,,,,high,R6 verification / sanity check (not an oracle result),CDM-cache verification on 100 dev pages (cached == fresh); not a result.,
+cv_mineru_cold,check,,,,high,R6 verification / sanity check (not an oracle result),CDM-cache verification on 100 dev pages (cached == fresh); not a result.,
+cv_mineru_warm,check,,,,high,R6 verification / sanity check (not an oracle result),CDM-cache verification on 100 dev pages (cached == fresh); not a result.,
+cv_marker_fresh,invalid,cv2_marker_fresh,cv2_marker_fresh,,high,R1 notes: INVALID,Wrong prediction path (all 100 pages missing); repeated correctly as cv2_marker_fresh.,
+cv_marker_seeded,invalid,cv2_marker_seeded,cv2_marker_seeded,,high,R1 notes: INVALID,Wrong prediction path (all 100 pages missing); repeated correctly as cv2_marker_seeded.,
+cv2_marker_fresh,check,,,,high,R6 verification / sanity check (not an oracle result),CDM-cache verification on 100 dev pages (cached == fresh); not a result.,
+cv2_marker_seeded,check,,,,high,R6 verification / sanity check (not an oracle result),CDM-cache verification on 100 dev pages (cached == fresh); not a result.,
+cv2_marker_warm,check,,,,high,R6 verification / sanity check (not an oracle result),CDM-cache verification on 100 dev pages (cached == fresh); not a result.,
+p2eq_baseline_seed,record,,,§3.4 batching noise (0.004 Overall),high,R10 cited in the paper (§3.4 batching noise (0.004 Overall)); relabelled record by the user 2026-12-27,,failures/wall_seconds columns not reliable for harness prediction dirs before the 2026-11-13 eval_run fix; use bootstrap n_excl_*
+p2eq_SF_cached,check,,,,high,R6 verification / sanity check (not an oracle result),Equivalence check (cached vs fresh / CLI vs in-process); scores deliberately not reported.,failures/wall_seconds columns not reliable for harness prediction dirs before the 2026-11-13 eval_run fix; use bootstrap n_excl_*
+p2eq_SF_fresh,check,,,,high,R6 verification / sanity check (not an oracle result),Equivalence check (cached vs fresh / CLI vs in-process); scores deliberately not reported.,failures/wall_seconds columns not reliable for harness prediction dirs before the 2026-11-13 eval_run fix; use bootstrap n_excl_*
+p2_noise_fullrun_v2_dev32,record,,,§3.4 batching noise (0.004 Overall),high,R10 cited in the paper (§3.4 batching noise (0.004 Overall)); relabelled record by the user 2026-12-27,,failures/wall_seconds columns not reliable for harness prediction dirs before the 2026-11-13 eval_run fix; use bootstrap n_excl_*
+dev_mineru_baseline,record,,,bootstrap_dev_mineru_mz.csv (baseline); ijdar_tagstrip_dev.csv (baseline); ijdar_tcov_dev_mineru.csv (baseline); transplant_dev_docling.csv (MinerU standalone); transplant_dev_marker.csv (MinerU standalone),high,R5 used by a bootstrap CSV of record / figure,,failures/wall_seconds columns not reliable for harness prediction dirs before the 2026-11-13 eval_run fix; use bootstrap n_excl_*
+dev_mineru_S-LRO,record,,,bootstrap_dev_mineru_mz.csv,high,R5 used by a bootstrap CSV of record / figure,,failures/wall_seconds columns not reliable for harness prediction dirs before the 2026-11-13 eval_run fix; use bootstrap n_excl_*
+dev_mineru_S-T,invalid,dev_mineru_S-T_v4,dev_mineru_S-T_mz,,high,R1 notes: INVALID,"Text-oracle bugs ($ escaped, collateral span deletion); replaced by dev_mineru_S-T_v4.",failures/wall_seconds columns not reliable for harness prediction dirs before the 2026-11-13 eval_run fix; use bootstrap n_excl_*
+dev_mineru_LOO-LRO,invalid,dev_mineru_LOO-LRO_v2,dev_mineru_LOO-LRO_fz,,high,R1 notes: INVALID,Injection bug: GT formulas wrapped in $$ twice (fixed 2026-11-11); replaced by dev_mineru_LOO-LRO_v2.,failures/wall_seconds columns not reliable for harness prediction dirs before the 2026-11-13 eval_run fix; use bootstrap n_excl_*
+dev_mineru_S-LRO_doctitle,check,,,,medium,R6 title-mapping sensitivity check (doc_title vs paragraph_title; identical metrics),Title-mapping sensitivity check (doc_title vs paragraph_title): identical metrics; not reported.,failures/wall_seconds columns not reliable for harness prediction dirs before the 2026-11-13 eval_run fix; use bootstrap n_excl_*
+dev_mineru_S-F,invalid,dev_mineru_S-F_v2,dev_mineru_S-F_v3,,high,R1 notes: INVALID,Injection bug: GT formulas wrapped in $$ twice (fixed 2026-11-11); replaced by dev_mineru_S-F_v2.,failures/wall_seconds columns not reliable for harness prediction dirs before the 2026-11-13 eval_run fix; use bootstrap n_excl_*
+dev_mineru_S-F-anylabel,invalid,dev_mineru_S-F-anylabel_v2,dev_mineru_S-F-anylabel_v3,,high,R1 notes: INVALID,Injection bug: GT formulas wrapped in $$ twice (fixed 2026-11-11); replaced by dev_mineru_S-F-anylabel_v2.,failures/wall_seconds columns not reliable for harness prediction dirs before the 2026-11-13 eval_run fix; use bootstrap n_excl_*
+dev_mineru_S-Tab,record,,,bootstrap_dev_mineru_mz.csv,high,R5 used by a bootstrap CSV of record / figure,,failures/wall_seconds columns not reliable for harness prediction dirs before the 2026-11-13 eval_run fix; use bootstrap n_excl_*
+dev_mineru_all,invalid,dev_mineru_all_v2,dev_mineru_all_fz,,high,R1 notes: INVALID,Injection bug: GT formulas wrapped in $$ twice (fixed 2026-11-11); replaced by dev_mineru_all_v2.,failures/wall_seconds columns not reliable for harness prediction dirs before the 2026-11-13 eval_run fix; use bootstrap n_excl_*
+dev_mineru_LOO-T,invalid,dev_mineru_LOO-T_v2,dev_mineru_LOO-T_v3,,high,R1 notes: INVALID,Injection bug: GT formulas wrapped in $$ twice (fixed 2026-11-11); replaced by dev_mineru_LOO-T_v2.,failures/wall_seconds columns not reliable for harness prediction dirs before the 2026-11-13 eval_run fix; use bootstrap n_excl_*
+dev_mineru_LOO-F,invalid,dev_mineru_LOO-F_v4,dev_mineru_LOO-F_mz,,high,R1 notes: INVALID,"Text-oracle bugs ($ escaped, collateral span deletion); replaced by dev_mineru_LOO-F_v4.",failures/wall_seconds columns not reliable for harness prediction dirs before the 2026-11-13 eval_run fix; use bootstrap n_excl_*
+dev_mineru_LOO-Tab,invalid,dev_mineru_LOO-Tab_v2,dev_mineru_LOO-Tab_fz,,high,R1 notes: INVALID,Injection bug: GT formulas wrapped in $$ twice (fixed 2026-11-11); replaced by dev_mineru_LOO-Tab_v2.,failures/wall_seconds columns not reliable for harness prediction dirs before the 2026-11-13 eval_run fix; use bootstrap n_excl_*
+dev_mineru_S-F_v2,superseded,dev_mineru_S-F_v3,dev_mineru_S-F_v3,,high,R2 notes: SUPERSEDED,Double \tag on injected formulas (fixed in v3); replaced by dev_mineru_S-F_v3.,failures/wall_seconds columns not reliable for harness prediction dirs before the 2026-11-13 eval_run fix; use bootstrap n_excl_*
+dev_mineru_S-F-anylabel_v2,superseded,dev_mineru_S-F-anylabel_v3,dev_mineru_S-F-anylabel_v3,,high,R2 notes: SUPERSEDED,Double \tag on injected formulas (fixed in v3); replaced by dev_mineru_S-F-anylabel_v3.,failures/wall_seconds columns not reliable for harness prediction dirs before the 2026-11-13 eval_run fix; use bootstrap n_excl_*
+dev_mineru_all_v2,invalid,dev_mineru_all_v4,dev_mineru_all_fz,,high,R1 notes: INVALID,"Text-oracle bugs ($ escaped, collateral span deletion); replaced by dev_mineru_all_v4.",failures/wall_seconds columns not reliable for harness prediction dirs before the 2026-11-13 eval_run fix; use bootstrap n_excl_*
+dev_mineru_LOO-T_v2,superseded,dev_mineru_LOO-T_v3,dev_mineru_LOO-T_v3,,high,R2 notes: SUPERSEDED,Double \tag on injected formulas (fixed in v3); replaced by dev_mineru_LOO-T_v3.,failures/wall_seconds columns not reliable for harness prediction dirs before the 2026-11-13 eval_run fix; use bootstrap n_excl_*
+dev_mineru_LOO-Tab_v2,invalid,dev_mineru_LOO-Tab_v4,dev_mineru_LOO-Tab_fz,,high,R1 notes: INVALID,"Text-oracle bugs ($ escaped, collateral span deletion); replaced by dev_mineru_LOO-Tab_v4.",failures/wall_seconds columns not reliable for harness prediction dirs before the 2026-11-13 eval_run fix; use bootstrap n_excl_*
+dev_mineru_LOO-LRO_v2,invalid,dev_mineru_LOO-LRO_v4,dev_mineru_LOO-LRO_fz,,high,R1 notes: INVALID,"Text-oracle bugs ($ escaped, collateral span deletion); replaced by dev_mineru_LOO-LRO_v4.",failures/wall_seconds columns not reliable for harness prediction dirs before the 2026-11-13 eval_run fix; use bootstrap n_excl_*
+dev_mineru_S-T_v3,superseded,dev_mineru_S-T_v4,dev_mineru_S-T_mz,,high,R2 notes: SUPERSEDED,Text-oracle protection rule too broad (2 collateral deletions on dev; fixed in v4); replaced by dev_mineru_S-T_v4.,failures/wall_seconds columns not reliable for harness prediction dirs before the 2026-11-13 eval_run fix; use bootstrap n_excl_*
+dev_mineru_LOO-LRO_v3,superseded,dev_mineru_LOO-LRO_v4,dev_mineru_LOO-LRO_fz,,high,R2 notes: SUPERSEDED,Text-oracle protection rule too broad (2 collateral deletions on dev; fixed in v4); replaced by dev_mineru_LOO-LRO_v4.,failures/wall_seconds columns not reliable for harness prediction dirs before the 2026-11-13 eval_run fix; use bootstrap n_excl_*
+dev_mineru_S-F_v3,record,,,bootstrap_dev_mineru_mz.csv; ijdar_tagstrip_dev.csv (comparison base),high,R5 used by a bootstrap CSV of record / figure,,failures/wall_seconds columns not reliable for harness prediction dirs before the 2026-11-13 eval_run fix; use bootstrap n_excl_*
+dev_mineru_S-F-anylabel_v3,record,,,bootstrap_dev_mineru_mz.csv; ijdar_tagstrip_dev.csv (comparison base),high,R5 used by a bootstrap CSV of record / figure,,failures/wall_seconds columns not reliable for harness prediction dirs before the 2026-11-13 eval_run fix; use bootstrap n_excl_*
+dev_mineru_all_v3,superseded,dev_mineru_all_v4,dev_mineru_all_fz,,high,R2 notes: SUPERSEDED,Text-oracle protection rule too broad (2 collateral deletions on dev; fixed in v4); replaced by dev_mineru_all_v4.,failures/wall_seconds columns not reliable for harness prediction dirs before the 2026-11-13 eval_run fix; use bootstrap n_excl_*
+dev_mineru_LOO-T_v3,record,,,bootstrap_dev_mineru_mz.csv; ijdar_tagstrip_dev.csv (comparison base),high,R5 used by a bootstrap CSV of record / figure,,failures/wall_seconds columns not reliable for harness prediction dirs before the 2026-11-13 eval_run fix; use bootstrap n_excl_*
+dev_mineru_LOO-F_v3,superseded,dev_mineru_LOO-F_v4,dev_mineru_LOO-F_mz,,high,R2 notes: SUPERSEDED,Text-oracle protection rule too broad (2 collateral deletions on dev; fixed in v4); replaced by dev_mineru_LOO-F_v4.,failures/wall_seconds columns not reliable for harness prediction dirs before the 2026-11-13 eval_run fix; use bootstrap n_excl_*
+dev_mineru_LOO-Tab_v3,superseded,dev_mineru_LOO-Tab_v4,dev_mineru_LOO-Tab_fz,,high,R2 notes: SUPERSEDED,Text-oracle protection rule too broad (2 collateral deletions on dev; fixed in v4); replaced by dev_mineru_LOO-Tab_v4.,failures/wall_seconds columns not reliable for harness prediction dirs before the 2026-11-13 eval_run fix; use bootstrap n_excl_*
+dev_mineru_S-T_v4,superseded,dev_mineru_S-T_fz,dev_mineru_S-T_mz,,high,R3 superseded per notes of dev_mineru_S-T_fz,Before the MinerU layout freeze (v6); replaced by dev_mineru_S-T_fz.,failures/wall_seconds columns not reliable for harness prediction dirs before the 2026-11-13 eval_run fix; use bootstrap n_excl_*
+dev_mineru_LOO-LRO_v4,superseded,dev_mineru_LOO-LRO_fz,dev_mineru_LOO-LRO_fz,,high,R3 superseded per notes of dev_mineru_LOO-LRO_fz,Before the MinerU layout freeze (v6); replaced by dev_mineru_LOO-LRO_fz.,failures/wall_seconds columns not reliable for harness prediction dirs before the 2026-11-13 eval_run fix; use bootstrap n_excl_*
+dev_mineru_all_v4,superseded,dev_mineru_all_fz,dev_mineru_all_fz,,high,R3 superseded per notes of dev_mineru_all_fz,Before the MinerU layout freeze (v6); replaced by dev_mineru_all_fz.,failures/wall_seconds columns not reliable for harness prediction dirs before the 2026-11-13 eval_run fix; use bootstrap n_excl_*
+dev_mineru_LOO-F_v4,superseded,dev_mineru_LOO-F_fz,dev_mineru_LOO-F_mz,,high,R3 superseded per notes of dev_mineru_LOO-F_fz,Before the MinerU layout freeze (v6); replaced by dev_mineru_LOO-F_fz.,failures/wall_seconds columns not reliable for harness prediction dirs before the 2026-11-13 eval_run fix; use bootstrap n_excl_*
+dev_mineru_LOO-Tab_v4,superseded,dev_mineru_LOO-Tab_fz,dev_mineru_LOO-Tab_fz,,high,R3 superseded per notes of dev_mineru_LOO-Tab_fz,Before the MinerU layout freeze (v6); replaced by dev_mineru_LOO-Tab_fz.,failures/wall_seconds columns not reliable for harness prediction dirs before the 2026-11-13 eval_run fix; use bootstrap n_excl_*
+test_mineru_baseline,record,,,bootstrap_test_iou_mineru.csv (baseline); bootstrap_test_mineru_mz.csv (baseline); ijdar_tagstrip_test.csv (baseline); ijdar_tcov_test_mineru.csv (baseline); transplant_test_docling.csv (MinerU standalone); transplant_test_marker.csv (MinerU standalone),high,R5 used by a bootstrap CSV of record / figure,,failures/wall_seconds columns not reliable for harness prediction dirs before the 2026-11-13 eval_run fix; use bootstrap n_excl_*
+test_mineru_S-LRO,record,,,bootstrap_test_mineru_mz.csv,high,R5 used by a bootstrap CSV of record / figure,,failures/wall_seconds columns not reliable for harness prediction dirs before the 2026-11-13 eval_run fix; use bootstrap n_excl_*
+test_mineru_S-T,superseded,test_mineru_S-T_v6,test_mineru_S-T_mz,,high,R3 superseded per notes of test_mineru_S-T_v6,"MinerU test text-oracle arm before the layout freeze (tag v5.1); replaced by test_mineru_S-T_v6 (v6), itself replaced by the v7 run.",failures/wall_seconds columns not reliable for harness prediction dirs before the 2026-11-13 eval_run fix; use bootstrap n_excl_*
+test_mineru_LOO-LRO,superseded,test_mineru_LOO-LRO_v6,test_mineru_LOO-LRO_v6,,high,R3 superseded per notes of test_mineru_LOO-LRO_v6,"MinerU test text-oracle arm before the layout freeze (tag v5.1); replaced by test_mineru_LOO-LRO_v6 (v6), itself replaced by the v7 run.",failures/wall_seconds columns not reliable for harness prediction dirs before the 2026-11-13 eval_run fix; use bootstrap n_excl_*
+test_mineru_S-F,record,,,bootstrap_test_mineru_mz.csv; ijdar_tagstrip_test.csv (comparison base),high,R5 used by a bootstrap CSV of record / figure,,failures/wall_seconds columns not reliable for harness prediction dirs before the 2026-11-13 eval_run fix; use bootstrap n_excl_*
+test_mineru_S-F-anylabel,record,,,bootstrap_test_mineru_mz.csv; ijdar_tagstrip_test.csv (comparison base),high,R5 used by a bootstrap CSV of record / figure,,failures/wall_seconds columns not reliable for harness prediction dirs before the 2026-11-13 eval_run fix; use bootstrap n_excl_*
+test_mineru_S-Tab,record,,,bootstrap_test_mineru_mz.csv,high,R5 used by a bootstrap CSV of record / figure,,failures/wall_seconds columns not reliable for harness prediction dirs before the 2026-11-13 eval_run fix; use bootstrap n_excl_*
+test_mineru_all,superseded,test_mineru_all_v6,test_mineru_all_v6,,high,R3 superseded per notes of test_mineru_all_v6,"MinerU test text-oracle arm before the layout freeze (tag v5.1); replaced by test_mineru_all_v6 (v6), itself replaced by the v7 run.",failures/wall_seconds columns not reliable for harness prediction dirs before the 2026-11-13 eval_run fix; use bootstrap n_excl_*
+test_mineru_LOO-T,record,,,bootstrap_test_mineru_mz.csv; ijdar_tagstrip_test.csv (comparison base),high,R5 used by a bootstrap CSV of record / figure,,failures/wall_seconds columns not reliable for harness prediction dirs before the 2026-11-13 eval_run fix; use bootstrap n_excl_*
+test_mineru_LOO-F,superseded,test_mineru_LOO-F_v6,test_mineru_LOO-F_mz,,high,R3 superseded per notes of test_mineru_LOO-F_v6,"MinerU test text-oracle arm before the layout freeze (tag v5.1); replaced by test_mineru_LOO-F_v6 (v6), itself replaced by the v7 run.",failures/wall_seconds columns not reliable for harness prediction dirs before the 2026-11-13 eval_run fix; use bootstrap n_excl_*
+test_mineru_LOO-Tab,superseded,test_mineru_LOO-Tab_v6,test_mineru_LOO-Tab_v6,,high,R3 superseded per notes of test_mineru_LOO-Tab_v6,"MinerU test text-oracle arm before the layout freeze (tag v5.1); replaced by test_mineru_LOO-Tab_v6 (v6), itself replaced by the v7 run.",failures/wall_seconds columns not reliable for harness prediction dirs before the 2026-11-13 eval_run fix; use bootstrap n_excl_*
+dev_docling_all_D2_CEILINGCHECK,check,,,,high,R6 verification / sanity check (not an oracle result),"Docling all-oracle ceiling check on dev; sanity check, not reported.",failures/wall_seconds columns not reliable for harness prediction dirs before the 2026-11-13 eval_run fix; use bootstrap n_excl_*
+dev_docling_baseline,record,,,"bootstrap_dev_docling_B.csv (baseline); ijdar_tcov_dev_docling.csv (baseline); paper §6 item 4 (S-RO text split, 75.5%; Fig. 2(c) until round 8); transplant_dev_docling.csv",high,R5 used by a bootstrap CSV of record / figure,,failures/wall_seconds columns not reliable for harness prediction dirs before the 2026-11-13 eval_run fix; use bootstrap n_excl_*
+dev_docling_S-LRO,record,,,bootstrap_dev_docling_B.csv; transplant_dev_docling.csv,high,R5 used by a bootstrap CSV of record / figure,,failures/wall_seconds columns not reliable for harness prediction dirs before the 2026-11-13 eval_run fix; use bootstrap n_excl_*
+dev_docling_S-T,superseded,dev_docling_S-T_B,dev_docling_S-T_B,,high,R3 superseded per notes of dev_docling_S-T_B,Docling text oracle under the dropped D1 exemption; replaced by the option-B run dev_docling_S-T_B.,failures/wall_seconds columns not reliable for harness prediction dirs before the 2026-11-13 eval_run fix; use bootstrap n_excl_*
+dev_docling_S-F,record,,,bootstrap_dev_docling_B.csv; transplant_dev_docling.csv,high,R5 used by a bootstrap CSV of record / figure,,failures/wall_seconds columns not reliable for harness prediction dirs before the 2026-11-13 eval_run fix; use bootstrap n_excl_*
+dev_docling_S-Tab,record,,,bootstrap_dev_docling_B.csv; transplant_dev_docling.csv,high,R5 used by a bootstrap CSV of record / figure,,failures/wall_seconds columns not reliable for harness prediction dirs before the 2026-11-13 eval_run fix; use bootstrap n_excl_*
+dev_docling_all,record,,,bootstrap_dev_docling_B.csv; paper/figures/fig_evaluator (a),high,R5 used by a bootstrap CSV of record / figure,,failures/wall_seconds columns not reliable for harness prediction dirs before the 2026-11-13 eval_run fix; use bootstrap n_excl_*
+dev_docling_LOO-LRO,superseded,dev_docling_LOO-LRO_B,dev_docling_LOO-LRO_B,,high,R3 superseded per notes of dev_docling_LOO-LRO_B,Docling text oracle under the dropped D1 exemption; replaced by the option-B run dev_docling_LOO-LRO_B.,failures/wall_seconds columns not reliable for harness prediction dirs before the 2026-11-13 eval_run fix; use bootstrap n_excl_*
+dev_docling_LOO-T,record,,,bootstrap_dev_docling_B.csv,high,R5 used by a bootstrap CSV of record / figure,,failures/wall_seconds columns not reliable for harness prediction dirs before the 2026-11-13 eval_run fix; use bootstrap n_excl_*
+dev_docling_LOO-F,record,,,bootstrap_dev_docling_B.csv,high,R5 used by a bootstrap CSV of record / figure,,failures/wall_seconds columns not reliable for harness prediction dirs before the 2026-11-13 eval_run fix; use bootstrap n_excl_*
+dev_docling_LOO-Tab,record,,,bootstrap_dev_docling_B.csv,high,R5 used by a bootstrap CSV of record / figure,,failures/wall_seconds columns not reliable for harness prediction dirs before the 2026-11-13 eval_run fix; use bootstrap n_excl_*
+dev_docling_S-L,record,,,bootstrap_dev_docling_B.csv,high,R5 used by a bootstrap CSV of record / figure,,failures/wall_seconds columns not reliable for harness prediction dirs before the 2026-11-13 eval_run fix; use bootstrap n_excl_*
+dev_docling_S-RO,record,,,"bootstrap_dev_docling_B.csv; paper §6 item 4 (S-RO text split, 75.5%; Fig. 2(c) until round 8)",high,R5 used by a bootstrap CSV of record / figure,,failures/wall_seconds columns not reliable for harness prediction dirs before the 2026-11-13 eval_run fix; use bootstrap n_excl_*
+dev_docling_Tab-serializer,record,,,bootstrap_dev_docling_B.csv; transplant_dev_docling.csv,high,R5 used by a bootstrap CSV of record / figure,,failures/wall_seconds columns not reliable for harness prediction dirs before the 2026-11-13 eval_run fix; use bootstrap n_excl_*
+dev_GT_json2md_ROFLOOR,record,,,paper/figures/fig_evaluator (a),high,"R9 cited in the paper (Fig. 2(a), dev reading-order floor); relabelled record by the user 2026-12-08",,failures/wall_seconds columns not reliable for harness prediction dirs before the 2026-11-13 eval_run fix; use bootstrap n_excl_*
+dev_mineru_S-T_fz,superseded,dev_mineru_S-T_mz,dev_mineru_S-T_mz,,high,R3 superseded per notes of dev_mineru_S-T_mz,"MinerU harness v6, before the paragraph-merge freeze (v7); replaced by dev_mineru_S-T_mz.",
+dev_mineru_LOO-LRO_fz,record,dev_mineru_LOO-LRO_mz,,ijdar_tagstrip_dev.csv (comparison base),high,R11 base of the \tag-removal check (§3.3); relabelled record by the user 2026-12-27,record for the \tag-removal check (§3.3) only; formula output identical in v7; superseded by the _mz runs for text arms.,
+dev_mineru_all_fz,record,dev_mineru_all_mz,,ijdar_tagstrip_dev.csv (comparison base),high,R11 base of the \tag-removal check (§3.3); relabelled record by the user 2026-12-27,record for the \tag-removal check (§3.3) only; formula output identical in v7; superseded by the _mz runs for text arms.,
+dev_mineru_LOO-F_fz,superseded,dev_mineru_LOO-F_mz,dev_mineru_LOO-F_mz,,high,R3 superseded per notes of dev_mineru_LOO-F_mz,"MinerU harness v6, before the paragraph-merge freeze (v7); replaced by dev_mineru_LOO-F_mz.",
+dev_mineru_LOO-Tab_fz,record,dev_mineru_LOO-Tab_mz,,ijdar_tagstrip_dev.csv (comparison base),high,R11 base of the \tag-removal check (§3.3); relabelled record by the user 2026-12-27,record for the \tag-removal check (§3.3) only; formula output identical in v7; superseded by the _mz runs for text arms.,
+dev_docling_S-T_B,record,,,bootstrap_dev_docling_B.csv,high,R5 used by a bootstrap CSV of record / figure,,
+dev_docling_LOO-LRO_B,record,,,bootstrap_dev_docling_B.csv,high,R5 used by a bootstrap CSV of record / figure,,
+test_docling_baseline,record,,,bootstrap_test_docling.csv (baseline); bootstrap_test_iou_docling.csv (baseline); ijdar_tcov_test_docling.csv (baseline); transplant_test_docling.csv,high,R5 used by a bootstrap CSV of record / figure,,
+test_docling_S-LRO,record,,,bootstrap_test_docling.csv; transplant_test_docling.csv,high,R5 used by a bootstrap CSV of record / figure,,
+test_docling_S-T,record,,,bootstrap_test_docling.csv,high,R5 used by a bootstrap CSV of record / figure,,
+test_docling_LOO-LRO,record,,,bootstrap_test_docling.csv,high,R5 used by a bootstrap CSV of record / figure,,
+test_docling_S-L,record,,,bootstrap_test_docling.csv,high,R5 used by a bootstrap CSV of record / figure,,
+test_docling_S-RO,record,,,bootstrap_test_docling.csv,high,R5 used by a bootstrap CSV of record / figure,,
+test_docling_S-F,record,,,bootstrap_test_docling.csv; transplant_test_docling.csv,high,R5 used by a bootstrap CSV of record / figure,,
+test_docling_S-Tab,record,,,bootstrap_test_docling.csv; transplant_test_docling.csv,high,R5 used by a bootstrap CSV of record / figure,,
+test_docling_all,record,,,bootstrap_test_docling.csv; bootstrap_test_doclingF.csv,high,R5 used by a bootstrap CSV of record / figure,,
+test_docling_LOO-T,record,,,bootstrap_test_docling.csv,high,R5 used by a bootstrap CSV of record / figure,,
+test_docling_LOO-F,record,,,bootstrap_test_docling.csv,high,R5 used by a bootstrap CSV of record / figure,,
+test_docling_LOO-Tab,record,,,bootstrap_test_docling.csv,high,R5 used by a bootstrap CSV of record / figure,,
+test_docling_Tab-serializer,record,,,bootstrap_test_docling.csv; transplant_test_docling.csv,high,R5 used by a bootstrap CSV of record / figure,,
+test_mineru_S-T_v6,superseded,test_mineru_S-T_mz,test_mineru_S-T_mz,,high,R3 superseded per notes of test_mineru_S-T_mz,"MinerU test arm, harness v6 (tag mineru-test-v5.2), before the paragraph-merge freeze (v7); replaced by test_mineru_S-T_mz.",
+test_mineru_LOO-LRO_v6,record,test_mineru_LOO-LRO_mz,,ijdar_tagstrip_test.csv (comparison base),high,R11 base of the \tag-removal check (§3.3); relabelled record by the user 2026-12-27,record for the \tag-removal check (§3.3) only; formula output identical in v7; superseded by the _mz runs for text arms.,
+test_mineru_all_v6,record,test_mineru_all_mz,,ijdar_tagstrip_test.csv (comparison base),high,R11 base of the \tag-removal check (§3.3); relabelled record by the user 2026-12-27,record for the \tag-removal check (§3.3) only; formula output identical in v7; superseded by the _mz runs for text arms.,
+test_mineru_LOO-F_v6,superseded,test_mineru_LOO-F_mz,test_mineru_LOO-F_mz,,high,R3 superseded per notes of test_mineru_LOO-F_mz,"MinerU test arm, harness v6 (tag mineru-test-v5.2), before the paragraph-merge freeze (v7); replaced by test_mineru_LOO-F_mz.",
+test_mineru_LOO-Tab_v6,record,test_mineru_LOO-Tab_mz,,ijdar_tagstrip_test.csv (comparison base),high,R11 base of the \tag-removal check (§3.3); relabelled record by the user 2026-12-27,record for the \tag-removal check (§3.3) only; formula output identical in v7; superseded by the _mz runs for text arms.,
+dev_doclingF_baseline,superseded,dev_doclingF2_baseline,dev_doclingF2_baseline,,high,R3 superseded per notes of dev_doclingF2_baseline,Formula-on dev run without the item-tree layout check; re-run dev_doclingF2_baseline gave byte-identical outputs and scores.,
+dev_doclingF_S-F,superseded,dev_doclingF2_S-F,dev_doclingF2_S-F,,high,R3 superseded per notes of dev_doclingF2_S-F,Formula-on dev run without the item-tree layout check; re-run dev_doclingF2_S-F gave byte-identical outputs and scores.,
+dev_doclingF_all,record,,,bootstrap_dev_doclingF.csv,high,R5 used by a bootstrap CSV of record / figure,,
+dev_marker_all_CEILINGCHECK,record,,,paper/figures/fig_evaluator (a),high,"R9 cited in the paper (Fig. 2(a), Marker all-oracle ceiling); relabelled record by the user 2026-12-08",,
+test_marker_baseline,record,,,bootstrap_test_iou_marker.csv (baseline); bootstrap_test_marker.csv (baseline); ijdar_tcov_test_marker.csv (baseline); transplant_test_marker.csv,high,R5 used by a bootstrap CSV of record / figure,,
+test_marker_S-LRO,record,,,bootstrap_test_marker.csv; transplant_test_marker.csv,high,R5 used by a bootstrap CSV of record / figure,,
+test_marker_S-T,record,,,bootstrap_test_marker.csv,high,R5 used by a bootstrap CSV of record / figure,,
+test_marker_S-F,record,,,bootstrap_test_marker.csv; transplant_test_marker.csv,high,R5 used by a bootstrap CSV of record / figure,,
+test_marker_S-Tab,record,,,bootstrap_test_marker.csv; transplant_test_marker.csv,high,R5 used by a bootstrap CSV of record / figure,,
+test_marker_all,record,,,bootstrap_test_marker.csv,high,R5 used by a bootstrap CSV of record / figure,,
+test_marker_LOO-LRO,record,,,bootstrap_test_marker.csv,high,R5 used by a bootstrap CSV of record / figure,,
+test_marker_LOO-T,record,,,bootstrap_test_marker.csv,high,R5 used by a bootstrap CSV of record / figure,,
+test_marker_LOO-F,record,,,bootstrap_test_marker.csv,high,R5 used by a bootstrap CSV of record / figure,,
+test_marker_LOO-Tab,record,,,bootstrap_test_marker.csv,high,R5 used by a bootstrap CSV of record / figure,,
+test_marker_Tab-serializer,record,,,bootstrap_test_marker.csv; transplant_test_marker.csv,high,R5 used by a bootstrap CSV of record / figure,,
+test_GT_json2md_ROFLOOR,record,,,results/ro_floor_test.json (test RO floor; paper RO shares),high,R5 used by a bootstrap CSV of record / figure,,
+test_mineru_S-F_iou03,record,,,bootstrap_test_iou_mineru.csv,high,R5 used by a bootstrap CSV of record / figure,,
+test_mineru_S-Tab_iou03,record,,,bootstrap_test_iou_mineru.csv,high,R5 used by a bootstrap CSV of record / figure,,
+test_mineru_S-F_iou07,record,,,bootstrap_test_iou_mineru.csv,high,R5 used by a bootstrap CSV of record / figure,,
+test_mineru_S-Tab_iou07,record,,,bootstrap_test_iou_mineru.csv,high,R5 used by a bootstrap CSV of record / figure,,
+test_docling_S-F_iou03,record,,,bootstrap_test_iou_docling.csv,high,R5 used by a bootstrap CSV of record / figure,,
+test_docling_S-Tab_iou03,record,,,bootstrap_test_iou_docling.csv,high,R5 used by a bootstrap CSV of record / figure,,
+test_docling_S-F_iou07,record,,,bootstrap_test_iou_docling.csv,high,R5 used by a bootstrap CSV of record / figure,,
+test_docling_S-Tab_iou07,record,,,bootstrap_test_iou_docling.csv,high,R5 used by a bootstrap CSV of record / figure,,
+test_marker_S-F_iou03,record,,,bootstrap_test_iou_marker.csv,high,R5 used by a bootstrap CSV of record / figure,,
+test_marker_S-Tab_iou03,record,,,bootstrap_test_iou_marker.csv,high,R5 used by a bootstrap CSV of record / figure,,
+test_marker_S-F_iou07,record,,,bootstrap_test_iou_marker.csv,high,R5 used by a bootstrap CSV of record / figure,,
+test_marker_S-Tab_iou07,record,,,bootstrap_test_iou_marker.csv,high,R5 used by a bootstrap CSV of record / figure,,
+dev_doclingF2_baseline,record,,,bootstrap_dev_doclingF.csv (baseline); transplant_dev_doclingF.csv,high,R5 used by a bootstrap CSV of record / figure,,
+dev_doclingF2_S-F,record,,,bootstrap_dev_doclingF.csv; transplant_dev_doclingF.csv,high,R5 used by a bootstrap CSV of record / figure,,
+test_doclingF_baseline,record,,,bootstrap_test_doclingF.csv (baseline); transplant_test_doclingF.csv,high,R5 used by a bootstrap CSV of record / figure,,
+test_doclingF_S-F,record,,,bootstrap_test_doclingF.csv; transplant_test_doclingF.csv,high,R5 used by a bootstrap CSV of record / figure,,
+dev_marker_baseline,record,,,ijdar_tcov_dev_marker.csv (baseline); transplant_dev_marker.csv,high,R5 used by a bootstrap CSV of record / figure,,
+dev_marker_S-LRO,record,,,transplant_dev_marker.csv,high,R5 used by a bootstrap CSV of record / figure,,
+dev_marker_S-F,record,,,transplant_dev_marker.csv,high,R5 used by a bootstrap CSV of record / figure,,
+dev_marker_S-Tab,record,,,transplant_dev_marker.csv,high,R5 used by a bootstrap CSV of record / figure,,
+dev_marker_Tab-serializer,record,,,transplant_dev_marker.csv,high,R5 used by a bootstrap CSV of record / figure,,
+dev_marker_X-Tab,record,,,transplant_dev_marker.csv,high,R5 used by a bootstrap CSV of record / figure,,
+dev_marker_X-F,record,,,transplant_dev_marker.csv,high,R5 used by a bootstrap CSV of record / figure,,
+dev_marker_X-LRO,record,,,transplant_dev_marker.csv,high,R5 used by a bootstrap CSV of record / figure,,
+dev_marker_X-LROFTab,record,,,transplant_dev_marker.csv,high,R5 used by a bootstrap CSV of record / figure,,
+dev_docling_X-Tab,record,,,transplant_dev_docling.csv,high,R5 used by a bootstrap CSV of record / figure,,
+dev_docling_X-F,record,,,transplant_dev_docling.csv,high,R5 used by a bootstrap CSV of record / figure,,
+dev_docling_X-LRO,record,,,transplant_dev_docling.csv,high,R5 used by a bootstrap CSV of record / figure,,
+dev_docling_X-LROFTab,record,,,transplant_dev_docling.csv,high,R5 used by a bootstrap CSV of record / figure,,
+dev_doclingF_X-F,record,,,transplant_dev_doclingF.csv,high,R5 used by a bootstrap CSV of record / figure,,
+test_marker_X-Tab,record,,,transplant_test_marker.csv,high,R5 used by a bootstrap CSV of record / figure,,
+test_marker_X-F,record,,,transplant_test_marker.csv,high,R5 used by a bootstrap CSV of record / figure,,
+test_marker_X-LRO,record,,,transplant_test_marker.csv,high,R5 used by a bootstrap CSV of record / figure,,
+test_marker_X-LROFTab,record,,,transplant_test_marker.csv,high,R5 used by a bootstrap CSV of record / figure,,
+test_docling_X-Tab,record,,,transplant_test_docling.csv,high,R5 used by a bootstrap CSV of record / figure,,
+test_docling_X-F,record,,,transplant_test_docling.csv,high,R5 used by a bootstrap CSV of record / figure,,
+test_docling_X-LRO,record,,,transplant_test_docling.csv,high,R5 used by a bootstrap CSV of record / figure,,
+test_docling_X-LROFTab,record,,,transplant_test_docling.csv,high,R5 used by a bootstrap CSV of record / figure,,
+test_doclingF_X-F,record,,,transplant_test_doclingF.csv,high,R5 used by a bootstrap CSV of record / figure,,
+dev_mineru_S-T_mz,record,,,bootstrap_dev_mineru_mz.csv,high,R5 used by a bootstrap CSV of record / figure,,
+dev_mineru_LOO-LRO_mz,record,,,bootstrap_dev_mineru_mz.csv,high,R5 used by a bootstrap CSV of record / figure,,
+dev_mineru_all_mz,record,,,bootstrap_dev_mineru_mz.csv; paper/figures/fig_evaluator (a),high,R5 used by a bootstrap CSV of record / figure,,
+dev_mineru_LOO-F_mz,record,,,bootstrap_dev_mineru_mz.csv,high,R5 used by a bootstrap CSV of record / figure,,
+dev_mineru_LOO-Tab_mz,record,,,bootstrap_dev_mineru_mz.csv,high,R5 used by a bootstrap CSV of record / figure,,
+dev_mineru_S-F_tagstrip,record,,,ijdar_tagstrip_dev.csv,high,R5 used by a bootstrap CSV of record / figure,,
+dev_mineru_S-F-anylabel_tagstrip,record,,,ijdar_tagstrip_dev.csv,high,R5 used by a bootstrap CSV of record / figure,,
+dev_mineru_all_tagstrip,record,,,ijdar_tagstrip_dev.csv,high,R5 used by a bootstrap CSV of record / figure,,
+dev_mineru_LOO-T_tagstrip,record,,,ijdar_tagstrip_dev.csv,high,R5 used by a bootstrap CSV of record / figure,,
+dev_mineru_LOO-Tab_tagstrip,record,,,ijdar_tagstrip_dev.csv,high,R5 used by a bootstrap CSV of record / figure,,
+dev_mineru_LOO-LRO_tagstrip,record,,,ijdar_tagstrip_dev.csv,high,R5 used by a bootstrap CSV of record / figure,,
+test_mineru_S-F_tagstrip,record,,,ijdar_tagstrip_test.csv,high,R5 used by a bootstrap CSV of record / figure,,
+test_mineru_S-F-anylabel_tagstrip,record,,,ijdar_tagstrip_test.csv,high,R5 used by a bootstrap CSV of record / figure,,
+test_mineru_all_tagstrip,record,,,ijdar_tagstrip_test.csv,high,R5 used by a bootstrap CSV of record / figure,,
+test_mineru_LOO-T_tagstrip,record,,,ijdar_tagstrip_test.csv,high,R5 used by a bootstrap CSV of record / figure,,
+test_mineru_LOO-Tab_tagstrip,record,,,ijdar_tagstrip_test.csv,high,R5 used by a bootstrap CSV of record / figure,,
+test_mineru_LOO-LRO_tagstrip,record,,,ijdar_tagstrip_test.csv,high,R5 used by a bootstrap CSV of record / figure,,
+dev_mineru_S-T_tcov03,record,,,ijdar_tcov_dev_mineru.csv,high,R5 used by a bootstrap CSV of record / figure,,
+dev_mineru_S-T_tcov07,record,,,ijdar_tcov_dev_mineru.csv,high,R5 used by a bootstrap CSV of record / figure,,
+dev_docling_S-T_tcov03,record,,,ijdar_tcov_dev_docling.csv,high,R5 used by a bootstrap CSV of record / figure,,
+dev_docling_S-T_tcov07,record,,,ijdar_tcov_dev_docling.csv,high,R5 used by a bootstrap CSV of record / figure,,
+dev_marker_S-T_tcov03,record,,,ijdar_tcov_dev_marker.csv,high,R5 used by a bootstrap CSV of record / figure,,
+dev_marker_S-T_tcov07,record,,,ijdar_tcov_dev_marker.csv,high,R5 used by a bootstrap CSV of record / figure,,
+dev_marker_S-T_tcov05,record,,,ijdar_tcov_dev_marker.csv,high,R5 used by a bootstrap CSV of record / figure,,
+test_mineru_S-T_mz,record,,,bootstrap_test_mineru_mz.csv,high,R5 used by a bootstrap CSV of record / figure,,
+test_mineru_LOO-LRO_mz,record,,,bootstrap_test_mineru_mz.csv,high,R5 used by a bootstrap CSV of record / figure,,
+test_mineru_all_mz,record,,,bootstrap_test_mineru_mz.csv,high,R5 used by a bootstrap CSV of record / figure,,
+test_mineru_LOO-F_mz,record,,,bootstrap_test_mineru_mz.csv,high,R5 used by a bootstrap CSV of record / figure,,
+test_mineru_LOO-Tab_mz,record,,,bootstrap_test_mineru_mz.csv,high,R5 used by a bootstrap CSV of record / figure,,
+test_mineru_S-T_tcov03,record,,,ijdar_tcov_test_mineru.csv,high,R5 used by a bootstrap CSV of record / figure,,
+test_mineru_S-T_tcov05,record,,,ijdar_tcov_test_mineru.csv,high,R5 used by a bootstrap CSV of record / figure,,
+test_mineru_S-T_tcov07,record,,,ijdar_tcov_test_mineru.csv,high,R5 used by a bootstrap CSV of record / figure,,
+test_docling_S-T_tcov03,record,,,ijdar_tcov_test_docling.csv,high,R5 used by a bootstrap CSV of record / figure,,
+test_docling_S-T_tcov05,record,,,ijdar_tcov_test_docling.csv,high,R5 used by a bootstrap CSV of record / figure,,
+test_docling_S-T_tcov07,record,,,ijdar_tcov_test_docling.csv,high,R5 used by a bootstrap CSV of record / figure,,
+test_marker_S-T_tcov03,record,,,ijdar_tcov_test_marker.csv,high,R5 used by a bootstrap CSV of record / figure,,
+test_marker_S-T_tcov05,record,,,ijdar_tcov_test_marker.csv,high,R5 used by a bootstrap CSV of record / figure,,
+test_marker_S-T_tcov07,record,,,ijdar_tcov_test_marker.csv,high,R5 used by a bootstrap CSV of record / figure,,

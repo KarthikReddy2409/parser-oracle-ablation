@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.1.4 (2026-12-27)
+- Added `results/runs_flags.csv`: the status of every run in `results/runs.csv` (record, superseded, invalid, check, smoke, replication), with the replacing run, where it is used and a note for non-record rows. No code or results changed.
+
 ## 1.1.3 (2026-12-27)
 - Added the run log (`results/runs.csv`, including per-arm dropped and lost ground-truth counts) and the gate logs of record (`logs/`: test-arm injection, layout-invariant, nested-duplicate and equivalence checks for all three tools, transplants and the text-matching threshold runs; checker mutation tests). Aggregate counts only; the release builder refuses any log that names a page or carries an absolute path. No code or results changed.
 

@@ -38,6 +38,11 @@ For three open-source parsers (MinerU, Docling, Marker), one stage at a time is 
   dropped ground-truth items (`dropped_gt_items`) and items lost to the tool's layout labels or clean-up (`lost_to_layout_label`) per arm).
   It also lists smoke, invalid and superseded runs, not all of them marked in `notes`: the arms of record are the labels in
   `scripts/bootstrap_record.json`.
+- `results/runs_flags.csv`: one status per row of `results/runs.csv`, with the rule that assigned it (`reason`), the replacing run
+  (`superseded_by`), what uses it (`used_in`) and a plain-language note for non-record rows (`review_note`). Statuses: `record` (a run behind a
+  reported number), `superseded` (replaced by a later run, named in `superseded_by`), `invalid` (a known bug; replaced), `check` (a
+  verification or sanity run, not a result), `smoke` (3-page pipeline test), `replication` (the original MinerU replication run; its re-run is
+  of record). Every run the paper cites is `record`.
 - `logs/`: the gate logs of record (aggregate counts only): injection-correctness, layout-invariant, nested-duplicate and fresh-vs-cached
   checks of the test arms for each tool (`logs/phase2/test_v7/` MinerU, `logs/phase2/docling/test_B/` and `.../items_recheck/` Docling,
   `logs/phase2/marker/test_v3b/` Marker), the transplant arms (`logs/phase2/transplant/test/`) and the text-matching threshold runs
