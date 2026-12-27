@@ -3,7 +3,7 @@
 Code release for the paper "Which Stage Breaks? Oracle Ablation of Modular Document Parsing Pipelines" (Karthik Lokendhar Reddy Abba).
 License: GPL-3.0-or-later (`LICENSE`); third-party components: `THIRD_PARTY.md`; changes between releases: `CHANGELOG.md`.
 
-**Paper:** [arXiv:XXXX.XXXXX](https://arxiv.org/abs/XXXX.XXXXX) (link to be updated once the arXiv identifier is assigned).
+**Paper:** "Which Stage Breaks? Oracle Ablation of Modular Document Parsing Pipelines", Karthik Lokendhar Reddy Abba. Manuscript under review.
 
 ## Key findings
 For three open-source parsers (MinerU, Docling, Marker), one stage at a time is replaced with OmniDocBench ground truth and 1,400 held-out pages are scored with paired bootstrap confidence intervals:
@@ -55,14 +55,11 @@ Regenerating all test arms took about 90 hours of wall-clock time on one 10-core
 ## How to cite
 If you use this code or these scores, please cite the paper:
 ```bibtex
-@misc{abba2026whichstage,
-  title         = {Which Stage Breaks? Oracle Ablation of Modular Document Parsing Pipelines},
-  author        = {Abba, Karthik Lokendhar Reddy},
-  year          = {2026},
-  eprint        = {XXXX.XXXXX},
-  archivePrefix = {arXiv},
-  primaryClass  = {cs.CV},
-  url           = {https://arxiv.org/abs/XXXX.XXXXX}
+@unpublished{abba2026whichstage,
+  title  = {Which Stage Breaks? Oracle Ablation of Modular Document Parsing Pipelines},
+  author = {Abba, Karthik Lokendhar Reddy},
+  year   = {2026},
+  note   = {Manuscript under review}
 }
 ```
 GitHub's "Cite this repository" button uses `CITATION.cff`.

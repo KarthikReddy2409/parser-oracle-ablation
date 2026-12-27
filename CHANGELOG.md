@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.1.2 (2026-12-27)
+- README: removed the arXiv placeholders; the paper is cited as a manuscript under review (title and author). CITATION.cff: version bump and a preferred citation for the paper (manuscript under review). No code or results changed.
+
 ## 1.1.1 (2026-12-18)
 - Added document pseudonyms (`results/page_docs.csv`, same hashing scheme as the page pseudonyms) so `robust_bootstrap.py` and
   `round9_analyses.py` reproduce the paper's document-clustered CIs and document-overlap analyses directly on the pseudonymized files
