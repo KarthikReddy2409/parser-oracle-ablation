@@ -1,0 +1,3 @@
+preds/phase2/marker_test/cached_v3/all: injected_text_inside_figure=12  nested_pairs=7  | pages: inside_fig_tab=6  nested_pairs=5
+preds/phase2/marker_test/cached_v3/LOO-F: injected_text_inside_figure=12  nested_pairs=7  | pages: inside_fig_tab=6  nested_pairs=5
+preds/phase2/marker_test/cached_v3/LOO-Tab: injected_text_inside_figure=12  nested_pairs=7  | pages: inside_fig_tab=6  nested_pairs=5

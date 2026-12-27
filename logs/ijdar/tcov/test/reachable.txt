@@ -1,0 +1,9 @@
+mineru t03 T_assigned=22078 T_dropped=1078 reachable_share=0.9534
+mineru t05 T_assigned=21748 T_dropped=1408 reachable_share=0.9392
+mineru t07 T_assigned=21357 T_dropped=1799 reachable_share=0.9223
+docling t03 T_assigned=20535 T_dropped=1281 reachable_share=0.9413
+docling t05 T_assigned=19969 T_dropped=1758 reachable_share=0.9191
+docling t07 T_assigned=19438 T_dropped=2207 reachable_share=0.8980
+marker t03 T_assigned=18577 T_dropped=4566 reachable_share=0.8027
+marker t05 T_assigned=18123 T_dropped=5020 reachable_share=0.7831
+marker t07 T_assigned=17411 T_dropped=5732 reachable_share=0.7523

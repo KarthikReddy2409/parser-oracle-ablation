@@ -1,0 +1,14 @@
+== mineru
+  injection neighbour_word     arm=S-F  detected 5/5
+  injection doubled_$$         arm=S-F  detected 5/5
+  injection deleted_paragraph  arm=S-F  detected 5/5
+  injection injected_formula   arm=S-F  detected 5/5
+  injection injected_text      arm=S-T  detected 5/5
+  injection mixed_image_line   arm=S-T  detected 5/5
+  injection mixed_table_html   arm=S-T  detected 5/5
+  injection mixed_caption      arm=S-Tab detected 5/5
+  layout    dropped_child      arm=S-F  detected 5/5
+  layout    dropped_block      arm=S-F  detected 5/5
+  layout    changed_label      arm=S-F  detected 5/5
+  layout    shifted_box        arm=S-F  detected 5/5
+  layout    para_merge_flip    arm=S-F  detected 5/5

@@ -1,0 +1,17 @@
+fresh-vs-cached baseline: preds/phase2/docling_test/fresh/baseline  vs  preds/phase2/docling_test/cached_B/baseline: identical 1397/1400 (99.8%), differ 0, missing 3
+fresh-vs-cached S-LRO: preds/phase2/docling_test/fresh/S-LRO  vs  preds/phase2/docling_test/cached_B/S-LRO: identical 1399/1400 (99.9%), differ 0, missing 1
+fresh-vs-cached S-T: preds/phase2/docling_test/fresh_B/S-T  vs  preds/phase2/docling_test/cached_B/S-T: identical 1397/1400 (99.8%), differ 0, missing 3
+fresh-vs-cached LOO-LRO: preds/phase2/docling_test/fresh_B/LOO-LRO  vs  preds/phase2/docling_test/cached_B/LOO-LRO: identical 1397/1400 (99.8%), differ 0, missing 3
+v1-vs-B cached baseline: preds/phase2/docling_test/cached/baseline  vs  preds/phase2/docling_test/cached_B/baseline: identical 1397/1400 (99.8%), differ 0, missing 3
+v1-vs-B cached S-LRO: preds/phase2/docling_test/cached/S-LRO  vs  preds/phase2/docling_test/cached_B/S-LRO: identical 1399/1400 (99.9%), differ 0, missing 1
+v1-vs-B cached S-L: preds/phase2/docling_test/cached/S-L  vs  preds/phase2/docling_test/cached_B/S-L: identical 1399/1400 (99.9%), differ 0, missing 1
+v1-vs-B cached S-RO: preds/phase2/docling_test/cached/S-RO  vs  preds/phase2/docling_test/cached_B/S-RO: identical 1397/1400 (99.8%), differ 0, missing 3
+v1-vs-B cached S-T: preds/phase2/docling_test/cached/S-T  vs  preds/phase2/docling_test/cached_B/S-T: identical 1306/1400 (93.3%), differ 91, missing 3
+v1-vs-B cached S-F: preds/phase2/docling_test/cached/S-F  vs  preds/phase2/docling_test/cached_B/S-F: identical 1397/1400 (99.8%), differ 0, missing 3
+v1-vs-B cached S-Tab: preds/phase2/docling_test/cached/S-Tab  vs  preds/phase2/docling_test/cached_B/S-Tab: identical 1396/1400 (99.7%), differ 1, missing 3
+v1-vs-B cached all: preds/phase2/docling_test/cached/all  vs  preds/phase2/docling_test/cached_B/all: identical 1397/1400 (99.8%), differ 2, missing 1
+v1-vs-B cached LOO-LRO: preds/phase2/docling_test/cached/LOO-LRO  vs  preds/phase2/docling_test/cached_B/LOO-LRO: identical 1305/1400 (93.2%), differ 92, missing 3
+v1-vs-B cached LOO-T: preds/phase2/docling_test/cached/LOO-T  vs  preds/phase2/docling_test/cached_B/LOO-T: identical 1397/1400 (99.8%), differ 2, missing 1
+v1-vs-B cached LOO-F: preds/phase2/docling_test/cached/LOO-F  vs  preds/phase2/docling_test/cached_B/LOO-F: identical 1397/1400 (99.8%), differ 2, missing 1
+v1-vs-B cached LOO-Tab: preds/phase2/docling_test/cached/LOO-Tab  vs  preds/phase2/docling_test/cached_B/LOO-Tab: identical 1399/1400 (99.9%), differ 0, missing 1
+v1-vs-B cached Tab-serializer: preds/phase2/docling_test/cached/Tab-serializer  vs  preds/phase2/docling_test/cached_B/Tab-serializer: identical 1397/1400 (99.8%), differ 0, missing 3

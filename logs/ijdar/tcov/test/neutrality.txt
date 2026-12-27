@@ -1,0 +1,6 @@
+neutral mineru S-T: preds/phase2/ijdar_tcov/test/mineru/t05/S-T  vs  preds/phase2/mineru_test/cached_v7/S-T: identical 1400/1400 (100.0%), differ 0, missing 0
+neutral mineru S-T: record failed (no md) pages=0
+neutral docling S-T: preds/phase2/ijdar_tcov/test/docling/t05/S-T  vs  preds/phase2/docling_test/cached_C/S-T: identical 1397/1400 (99.8%), differ 0, missing 3
+neutral docling S-T: record failed (no md) pages=3
+neutral marker S-T: preds/phase2/ijdar_tcov/test/marker/t05/S-T  vs  preds/phase2/marker_test/cached_v3/S-T: identical 1400/1400 (100.0%), differ 0, missing 0
+neutral marker S-T: record failed (no md) pages=0

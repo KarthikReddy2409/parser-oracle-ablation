@@ -1,0 +1,4 @@
+== docling X-LROFTab
+preds/phase2/transplant/docling/test/LOO-T: pages_ok=1396  examined_T=0  examined_F=1252  examined_Tab=657  nested_pairs=0  nested_text_contained=0  md_duplicated=0  injected_text_inside_figure=0  injected_text_inside_table=0  F_nested_pairs=0  F_latex_contained=0  F_md_duplicated=0  Tab_nested_pairs=0  | pages: nested_pairs=0  md_duplicated=0  inside_fig_tab=0  F_nested_pairs=0  F_md_duplicated=0
+== marker X-LROFTab
+preds/phase2/transplant/marker/test/LOO-T: pages_ok=1400  examined_T=0  examined_F=1252  examined_Tab=657  nested_pairs=0  nested_text_contained=0  md_duplicated=0  injected_text_inside_figure=0  injected_text_inside_table=0  F_nested_pairs=0  F_latex_contained=0  F_md_duplicated=0  Tab_nested_pairs=0  | pages: nested_pairs=0  md_duplicated=0  inside_fig_tab=0  F_nested_pairs=0  F_md_duplicated=0

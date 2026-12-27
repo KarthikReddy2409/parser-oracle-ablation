@@ -1,0 +1,4 @@
+[S-RO] preds/phase2/docling/dev/cached7/S-RO  pages=251  LAYOUT_MISMATCH_TOTAL=0  EXEMPT_items_diff_entries=72  EXEMPT_items_diff_pages=19  entries_baseline=12912  pages_checked=251  exempt_by_rule={}  EXEMPT_SECTIONS=['items'] reason='Docling RO stage computes captions/footnotes/merges/list groups from the order (user option A 2026-11-15)'
+[S-T] preds/phase2/docling/dev/cached7/S-T  pages=251  LAYOUT_MISMATCH_TOTAL=0  entries_baseline=19017  pages_checked=25
+[S-RO] preds/phase2/docling_test/cached_C/S-RO  pages=1400  LAYOUT_MISMATCH_TOTAL=0  EXEMPT_items_diff_entries=561  EXEMPT_items_diff_pages=103  entries_baseline=82683  pages_checked=1396  pages_skipped_nonok=4  exempt_by_rule={}  EXEMPT_SECTIONS=['items'] reason='Docling RO stage computes captions/footnotes/merges/list groups from the order (user option A 2026-11-15)'
+[S-T] preds/phase2/docling_test/cached_C/S-T  pages=1400  LAYOUT_MISMATCH_TOTAL=0  entries_baseline=118140  pages_checke

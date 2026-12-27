@@ -1,0 +1,26 @@
+md vs record baseline: preds/phase2/docling_test/cached_B/baseline  vs  preds/phase2/docling_test/cached_C/baseline: identical 1397/1400 (99.8%), differ 0, missing 3
+md vs record S-LRO: preds/phase2/docling_test/cached_B/S-LRO  vs  preds/phase2/docling_test/cached_C/S-LRO: identical 1399/1400 (99.9%), differ 0, missing 1
+md vs record S-L: preds/phase2/docling_test/cached_B/S-L  vs  preds/phase2/docling_test/cached_C/S-L: identical 1399/1400 (99.9%), differ 0, missing 1
+md vs record S-RO: preds/phase2/docling_test/cached_B/S-RO  vs  preds/phase2/docling_test/cached_C/S-RO: identical 1397/1400 (99.8%), differ 0, missing 3
+md vs record S-T: preds/phase2/docling_test/cached_B/S-T  vs  preds/phase2/docling_test/cached_C/S-T: identical 1397/1400 (99.8%), differ 0, missing 3
+md vs record S-F: preds/phase2/docling_test/cached_B/S-F  vs  preds/phase2/docling_test/cached_C/S-F: identical 1397/1400 (99.8%), differ 0, missing 3
+md vs record S-Tab: preds/phase2/docling_test/cached_B/S-Tab  vs  preds/phase2/docling_test/cached_C/S-Tab: identical 1397/1400 (99.8%), differ 0, missing 3
+md vs record all: preds/phase2/docling_test/cached_B/all  vs  preds/phase2/docling_test/cached_C/all: identical 1399/1400 (99.9%), differ 0, missing 1
+md vs record LOO-LRO: preds/phase2/docling_test/cached_B/LOO-LRO  vs  preds/phase2/docling_test/cached_C/LOO-LRO: identical 1397/1400 (99.8%), differ 0, missing 3
+md vs record LOO-T: preds/phase2/docling_test/cached_B/LOO-T  vs  preds/phase2/docling_test/cached_C/LOO-T: identical 1399/1400 (99.9%), differ 0, missing 1
+md vs record LOO-F: preds/phase2/docling_test/cached_B/LOO-F  vs  preds/phase2/docling_test/cached_C/LOO-F: identical 1399/1400 (99.9%), differ 0, missing 1
+md vs record LOO-Tab: preds/phase2/docling_test/cached_B/LOO-Tab  vs  preds/phase2/docling_test/cached_C/LOO-Tab: identical 1399/1400 (99.9%), differ 0, missing 1
+md vs record Tab-serializer: preds/phase2/docling_test/cached_B/Tab-serializer  vs  preds/phase2/docling_test/cached_C/Tab-serializer: identical 1397/1400 (99.8%), differ 0, missing 3
+[S-RO] preds/phase2/docling_test/cached_C/S-RO  pages=1400  LAYOUT_MISMATCH_TOTAL=561  LAYOUT_EXTRA_IN_ARM=258  LAYOUT_MISSING_IN_ARM=303  entries_baseline=118140  order_diff_pages=385  pages_checked=1396  pages_mismatch=103  pages_skipped_nonok=4  exempt_by_rule={}
+   missing in arm by type: {'items:text|body': 243, 'items:list|body': 13, 'items:caption|body': 43, 'items:footnote|body': 4}
+   extra in arm by type: {'items:text|body': 185, 'items:list|body': 25, 'items:caption|body': 43, 'items:footnote|body': 5}
+   mismatch: 103 pages; e.g. []
+[S-T] preds/phase2/docling_test/cached_C/S-T  pages=1400  LAYOUT_MISMATCH_TOTAL=0  entries_baseline=118140  pages_checked=1396  pages_skipped_nonok=4  exempt_by_rule={}
+[S-F] preds/phase2/docling_test/cached_C/S-F  pages=1400  LAYOUT_MISMATCH_TOTAL=0  entries_baseline=118140  pages_checked=1396  pages_skipped_nonok=4  exempt_by_rule={}
+[S-Tab] preds/phase2/docling_test/cached_C/S-Tab  pages=1400  LAYOUT_MISMATCH_TOTAL=0  entries_baseline=118140  pages_checked=1396  pages_skipped_nonok=4  exempt_by_rule={}
+[LOO-LRO] preds/phase2/docling_test/cached_C/LOO-LRO  pages=1400  LAYOUT_MISMATCH_TOTAL=0  entries_baseline=118140  pages_checked=1396  pages_skipped_nonok=4  exempt_by_rule={}
+[Tab-serializer] preds/phase2/docling_test/cached_C/Tab-serializer  pages=1400  LAYOUT_MISMATCH_TOTAL=0  entries_baseline=118140  pages_checked=1396  pages_skipped_nonok=4  exempt_by_rule={}
+[all] preds/phase2/docling_test/cached_C/all  pages=1400  LAYOUT_MISMATCH_TOTAL=0  entries_baseline=102713  pages_checked=1398  pages_skipped_nonok=2  exempt_by_rule={}
+[LOO-T] preds/phase2/docling_test/cached_C/LOO-T  pages=1400  LAYOUT_MISMATCH_TOTAL=0  entries_baseline=102713  pages_checked=1398  pages_skipped_nonok=2  exempt_by_rule={}
+[LOO-F] preds/phase2/docling_test/cached_C/LOO-F  pages=1400  LAYOUT_MISMATCH_TOTAL=0  entries_baseline=102713  pages_checked=1398  pages_skipped_nonok=2  exempt_by_rule={}
+[LOO-Tab] preds/phase2/docling_test/cached_C/LOO-Tab  pages=1400  LAYOUT_MISMATCH_TOTAL=0  entries_baseline=102713  pages_checked=1398  pages_skipped_nonok=2  exempt_by_rule={}

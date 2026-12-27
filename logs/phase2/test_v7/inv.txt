@@ -1,0 +1,9 @@
+[S-T] preds/phase2/mineru_test/cached_v7/S-T  pages=1400  LAYOUT_MISMATCH_TOTAL=0  entries_baseline=59112  pages_checked=1400  exempt_by_rule={}
+[LOO-LRO] preds/phase2/mineru_test/fresh_v7/LOO-LRO  pages=1400  LAYOUT_MISMATCH_TOTAL=0  entries_baseline=59112  pages_checked=1400  exempt_by_rule={}
+[S-F] preds/phase2/mineru_test/cached_v7/S-F  pages=1400  LAYOUT_MISMATCH_TOTAL=0  entries_baseline=59112  pages_checked=1400  exempt_by_rule={}
+[S-F-anylabel] preds/phase2/mineru_test/cached_v7/S-F-anylabel  pages=1400  LAYOUT_MISMATCH_TOTAL=0  entries_baseline=59112  pages_checked=1400  exempt_by_rule={}
+[S-Tab] preds/phase2/mineru_test/cached_v7/S-Tab  pages=1400  LAYOUT_MISMATCH_TOTAL=0  entries_baseline=59112  pages_checked=1400  exempt_by_rule={}
+[all] preds/phase2/mineru_test/cached_v7/all  pages=1400  LAYOUT_MISMATCH_TOTAL=0  entries_baseline=52975  pages_checked=1400  exempt_by_rule={}
+[LOO-T] preds/phase2/mineru_test/cached_v7/LOO-T  pages=1400  LAYOUT_MISMATCH_TOTAL=0  entries_baseline=52975  pages_checked=1400  exempt_by_rule={}
+[LOO-F] preds/phase2/mineru_test/cached_v7/LOO-F  pages=1400  LAYOUT_MISMATCH_TOTAL=0  entries_baseline=52975  pages_checked=1400  exempt_by_rule={}
+[LOO-Tab] preds/phase2/mineru_test/cached_v7/LOO-Tab  pages=1400  LAYOUT_MISMATCH_TOTAL=0  entries_baseline=52975  pages_checked=1400  exempt_by_rule={}

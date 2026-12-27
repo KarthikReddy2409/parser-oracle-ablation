@@ -1,0 +1,4 @@
+docling fresh X-LRO vs assembled X-LRO: preds/phase2/transplant/docling/test/fresh_S-LRO  vs  preds/phase2/transplant/docling/test/S-LRO: identical 1399/1400 (99.9%), differ 0, missing 1
+docling fresh vs assembled sidecars/counters: sidecars identical 1399 differ 0 missing 1 | counters+status identical 1400 differ 0 missing 0
+marker fresh X-LRO vs assembled X-LRO: preds/phase2/transplant/marker/test/fresh_S-LRO  vs  preds/phase2/transplant/marker/test/S-LRO: identical 1400/1400 (100.0%), differ 0, missing 0
+marker fresh vs assembled sidecars/counters: sidecars identical 1400 differ 0 missing 0 | counters+status identical 1400 differ 0 missing 0

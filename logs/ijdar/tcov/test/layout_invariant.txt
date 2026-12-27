@@ -1,0 +1,6 @@
+[mineru t03] [S-T] preds/phase2/ijdar_tcov/test/mineru/t03/S-T  pages=1400  LAYOUT_MISMATCH_TOTAL=0  entries_baseline=59112  pages_checked=1400  exempt_by_rule={}
+[mineru t07] [S-T] preds/phase2/ijdar_tcov/test/mineru/t07/S-T  pages=1400  LAYOUT_MISMATCH_TOTAL=0  entries_baseline=59112  pages_checked=1400  exempt_by_rule={}
+[docling t03] [S-T] preds/phase2/ijdar_tcov/test/docling/t03/S-T  pages=1400  LAYOUT_MISMATCH_TOTAL=0  entries_baseline=118140  pages_checked=1396  pages_skipped_nonok=4  exempt_by_rule={}
+[docling t07] [S-T] preds/phase2/ijdar_tcov/test/docling/t07/S-T  pages=1400  LAYOUT_MISMATCH_TOTAL=0  entries_baseline=118140  pages_checked=1396  pages_skipped_nonok=4  exempt_by_rule={}
+[marker t03] [S-T] preds/phase2/ijdar_tcov/test/marker/t03/S-T  pages=1400  LAYOUT_MISMATCH_TOTAL=0  entries_baseline=25259  order_diff_pages=2  pages_checked=1400  exempt_by_rule={}
+[marker t07] [S-T] preds/phase2/ijdar_tcov/test/marker/t07/S-T  pages=1400  LAYOUT_MISMATCH_TOTAL=0  entries_baseline=25259  order_diff_pages=2  pages_checked=1400  exempt_by_rule={}

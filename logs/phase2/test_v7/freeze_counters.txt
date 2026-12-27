@@ -1,0 +1,9 @@
+S-T pages_with_merge_override=217 dehyphenation_suppressed=66 {'FZ_override_code': 7, 'FZ_override_fallback': 12, 'FZ_override_listgroup': 1608, 'FZ_override_listtype': 192, 'FZ_override_merge': 729, 'FZ_override_vertical': 65}
+LOO-LRO pages_with_merge_override=217 dehyphenation_suppressed=66 {'FZ_override_code': 7, 'FZ_override_fallback': 12, 'FZ_override_listgroup': 1608, 'FZ_override_listtype': 192, 'FZ_override_merge': 729, 'FZ_override_vertical': 65}
+S-F pages_with_merge_override=0 dehyphenation_suppressed=0 {}
+S-F-anylabel pages_with_merge_override=0 dehyphenation_suppressed=0 {}
+S-Tab pages_with_merge_override=0 dehyphenation_suppressed=0 {}
+all pages_with_merge_override=221 dehyphenation_suppressed=60 {'FZ_override_fallback': 5, 'FZ_override_listgroup': 1773, 'FZ_override_listtype': 588, 'FZ_override_merge': 761, 'FZ_override_vertical': 128}
+LOO-T pages_with_merge_override=0 dehyphenation_suppressed=0 {}
+LOO-F pages_with_merge_override=221 dehyphenation_suppressed=60 {'FZ_override_fallback': 5, 'FZ_override_listgroup': 1773, 'FZ_override_listtype': 588, 'FZ_override_merge': 761, 'FZ_override_vertical': 128}
+LOO-Tab pages_with_merge_override=221 dehyphenation_suppressed=60 {'FZ_override_fallback': 5, 'FZ_override_listgroup': 1773, 'FZ_override_listtype': 588, 'FZ_override_merge': 761, 'FZ_override_vertical': 128}

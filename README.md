@@ -34,6 +34,14 @@ For three open-source parsers (MinerU, Docling, Marker), one stage at a time is 
   `python scripts/rederive_bootstrap.py <dir>` recomputes every bootstrap CSV of record (`scripts/bootstrap_record.json`) from these files
   and byte-compares it with the released CSV. `results/page_status/gate_excl_test_mineru_tcov.txt` lists the one MinerU test page excluded
   from the text-threshold comparison (it failed the injection gate at coverage 0.3).
+- `results/runs.csv`: the complete run log (tool, version, settings, split, scores, wall time, failures; for oracle arms the
+  dropped ground-truth items (`dropped_gt_items`) and items lost to the tool's layout labels or clean-up (`lost_to_layout_label`) per arm).
+  It also lists smoke, invalid and superseded runs, not all of them marked in `notes`: the arms of record are the labels in
+  `scripts/bootstrap_record.json`.
+- `logs/`: the gate logs of record (aggregate counts only): injection-correctness, layout-invariant, nested-duplicate and fresh-vs-cached
+  checks of the test arms for each tool (`logs/phase2/test_v7/` MinerU, `logs/phase2/docling/test_B/` and `.../items_recheck/` Docling,
+  `logs/phase2/marker/test_v3b/` Marker), the transplant arms (`logs/phase2/transplant/test/`) and the text-matching threshold runs
+  (`logs/ijdar/tcov/test/`), plus the checker mutation tests on dev copies (`logs/phase2/mineru_mz/dev/mutation.log`, `logs/phase2/mutation/`).
 
 ## What it does NOT contain
 OmniDocBench images, annotations or ground-truth text; tool predictions (markdown); caches; model weights; any parsing tool. Download the official dataset and install the tools from PyPI with the hash-pinned locks (`REPRODUCE.md`).

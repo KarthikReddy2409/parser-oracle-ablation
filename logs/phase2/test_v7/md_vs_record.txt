@@ -1,0 +1,13 @@
+baseline: preds/phase2/mineru_test/cached_v6/baseline  vs  preds/phase2/mineru_test/cached_v7/baseline: identical 1400/1400 (100.0%), differ 0, missing 0
+S-LRO: preds/phase2/mineru_test/cached_v6/S-LRO  vs  preds/phase2/mineru_test/cached_v7/S-LRO: identical 1400/1400 (100.0%), differ 0, missing 0
+fresh-vs-cached LOO-LRO: preds/phase2/mineru_test/fresh_v7/LOO-LRO  vs  preds/phase2/mineru_test/cached_v7/LOO-LRO: identical 1393/1400 (99.5%), differ 7, missing 0
+fresh-vs-cached S-T (v6 fresh vs v6 cached, record): preds/phase2/mineru_test/fresh_v6/S-T  vs  preds/phase2/mineru_test/cached_v6/S-T: identical 1400/1400 (100.0%), differ 0, missing 0
+S-T: preds/phase2/mineru_test/fresh_v6/S-T  vs  preds/phase2/mineru_test/cached_v7/S-T: identical 1183/1400 (84.5%), differ 217, missing 0
+LOO-LRO: preds/phase2/mineru_test/fresh_v6/LOO-LRO  vs  preds/phase2/mineru_test/fresh_v7/LOO-LRO: identical 1183/1400 (84.5%), differ 217, missing 0
+S-F: preds/phase2/mineru_test/cached_v6/S-F  vs  preds/phase2/mineru_test/cached_v7/S-F: identical 1400/1400 (100.0%), differ 0, missing 0
+S-F-anylabel: preds/phase2/mineru_test/cached_v6/S-F-anylabel  vs  preds/phase2/mineru_test/cached_v7/S-F-anylabel: identical 1400/1400 (100.0%), differ 0, missing 0
+S-Tab: preds/phase2/mineru_test/cached_v6/S-Tab  vs  preds/phase2/mineru_test/cached_v7/S-Tab: identical 1400/1400 (100.0%), differ 0, missing 0
+all: preds/phase2/mineru_test/cached_v6/all  vs  preds/phase2/mineru_test/cached_v7/all: identical 1179/1400 (84.2%), differ 221, missing 0
+LOO-T: preds/phase2/mineru_test/cached_v6/LOO-T  vs  preds/phase2/mineru_test/cached_v7/LOO-T: identical 1400/1400 (100.0%), differ 0, missing 0
+LOO-F: preds/phase2/mineru_test/cached_v6/LOO-F  vs  preds/phase2/mineru_test/cached_v7/LOO-F: identical 1179/1400 (84.2%), differ 221, missing 0
+LOO-Tab: preds/phase2/mineru_test/cached_v6/LOO-Tab  vs  preds/phase2/mineru_test/cached_v7/LOO-Tab: identical 1179/1400 (84.2%), differ 221, missing 0

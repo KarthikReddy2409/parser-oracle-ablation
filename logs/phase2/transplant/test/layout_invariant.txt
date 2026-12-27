@@ -1,0 +1,7 @@
+[S-Tab] preds/phase2/transplant/docling/test/S-Tab  pages=1400  LAYOUT_MISMATCH_TOTAL=0  entries_baseline=118140  pages_checked=1396  pages_skipped_nonok=4  exempt_by_rule={}
+[S-F] preds/phase2/transplant/docling/test/S-F  pages=1400  LAYOUT_MISMATCH_TOTAL=0  entries_baseline=118140  pages_checked=1396  pages_skipped_nonok=4  exempt_by_rule={}
+[LOO-T] preds/phase2/transplant/docling/test/LOO-T  pages=1400  LAYOUT_MISMATCH_TOTAL=0  entries_baseline=106813  pages_checked=1396  pages_skipped_nonok=4  exempt_by_rule={}
+[S-Tab] preds/phase2/transplant/marker/test/S-Tab  pages=1400  LAYOUT_MISMATCH_TOTAL=0  entries_baseline=25259  pages_checked=1400  exempt_by_rule={}
+[S-F] preds/phase2/transplant/marker/test/S-F  pages=1400  LAYOUT_MISMATCH_TOTAL=0  entries_baseline=25259  pages_checked=1400  exempt_by_rule={}
+[LOO-T] preds/phase2/transplant/marker/test/LOO-T  pages=1400  LAYOUT_MISMATCH_TOTAL=0  entries_baseline=31043  pages_checked=1400  exempt_by_rule={}
+[S-F] preds/phase2/transplant/doclingF/test/S-F  pages=1400  LAYOUT_MISMATCH_TOTAL=0  entries_baseline=118140  pages_checked=1396  pages_skipped_nonok=4  exempt_by_rule={}

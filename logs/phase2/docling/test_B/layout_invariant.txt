@@ -1,0 +1,10 @@
+[S-RO] preds/phase2/docling_test/cached_B/S-RO  pages=1400  LAYOUT_MISMATCH_TOTAL=0  entries_baseline=82683  pages_checked=1396  pages_skipped_nonok=4  exempt_by_rule={}
+[S-T] preds/phase2/docling_test/fresh_B/S-T  pages=1400  LAYOUT_MISMATCH_TOTAL=0  entries_baseline=82683  pages_checked=1396  pages_skipped_nonok=4  exempt_by_rule={}
+[S-F] preds/phase2/docling_test/cached_B/S-F  pages=1400  LAYOUT_MISMATCH_TOTAL=0  entries_baseline=82683  pages_checked=1396  pages_skipped_nonok=4  exempt_by_rule={}
+[S-Tab] preds/phase2/docling_test/cached_B/S-Tab  pages=1400  LAYOUT_MISMATCH_TOTAL=0  entries_baseline=82683  pages_checked=1396  pages_skipped_nonok=4  exempt_by_rule={}
+[LOO-LRO] preds/phase2/docling_test/fresh_B/LOO-LRO  pages=1400  LAYOUT_MISMATCH_TOTAL=0  entries_baseline=82683  pages_checked=1396  pages_skipped_nonok=4  exempt_by_rule={}
+[Tab-serializer] preds/phase2/docling_test/cached_B/Tab-serializer  pages=1400  LAYOUT_MISMATCH_TOTAL=0  entries_baseline=82683  pages_checked=1396  pages_skipped_nonok=4  exempt_by_rule={}
+[all] preds/phase2/docling_test/cached_B/all  pages=1400  LAYOUT_MISMATCH_TOTAL=0  entries_baseline=73356  pages_checked=1398  pages_skipped_nonok=2  exempt_by_rule={}
+[LOO-T] preds/phase2/docling_test/cached_B/LOO-T  pages=1400  LAYOUT_MISMATCH_TOTAL=0  entries_baseline=73356  pages_checked=1398  pages_skipped_nonok=2  exempt_by_rule={}
+[LOO-F] preds/phase2/docling_test/cached_B/LOO-F  pages=1400  LAYOUT_MISMATCH_TOTAL=0  entries_baseline=73356  pages_checked=1398  pages_skipped_nonok=2  exempt_by_rule={}
+[LOO-Tab] preds/phase2/docling_test/cached_B/LOO-Tab  pages=1400  LAYOUT_MISMATCH_TOTAL=0  entries_baseline=73356  pages_checked=1398  pages_skipped_nonok=2  exempt_by_rule={}

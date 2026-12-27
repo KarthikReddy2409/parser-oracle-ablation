@@ -1,0 +1,23 @@
+[S-Tab] preds/phase2/transplant/docling/test/S-Tab: pages 1400 status {'ok': 1396, 'fail': 3, 'empty': 1} | source items: table 657, equation_isolated 1252, all 29128
+   counters: Tab_matched=474, Tab_dropped=182, Tab_no_item=1
+   geometry: table_near_miss=26, table_pairs=475, table_partial_lt90=42
+[S-F] preds/phase2/transplant/docling/test/S-F: pages 1400 status {'ok': 1396, 'fail': 3, 'empty': 1} | source items: table 657, equation_isolated 1252, all 29128
+   counters: F_matched=878, F_dropped=371
+   geometry: equation_isolated_near_miss=153, equation_isolated_pairs=878, equation_isolated_partial_lt90=468
+[S-LRO] preds/phase2/transplant/docling/test/S-LRO: pages 1400 status {'ok': 1396, 'fail': 1, 'empty': 3} | source items: table 657, equation_isolated 1252, all 29128
+   counters: L_injected=29119, L_absorbed_as_child=4
+[LOO-T] preds/phase2/transplant/docling/test/LOO-T: pages 1400 status {'ok': 1396, 'fail': 1, 'empty': 3} | source items: table 657, equation_isolated 1252, all 29128
+   counters: Tab_matched=657, F_matched=1252, L_injected=29119, L_absorbed_as_child=4
+[S-F] preds/phase2/transplant/doclingF/test/S-F: pages 1400 status {'ok': 1396, 'fail': 3, 'empty': 1} | source items: table 657, equation_isolated 1252, all 29128
+   counters: F_matched=878, F_dropped=371
+   geometry: equation_isolated_near_miss=153, equation_isolated_pairs=878, equation_isolated_partial_lt90=468
+[S-Tab] preds/phase2/transplant/marker/test/S-Tab: pages 1400 status {'ok': 1400} | source items: table 657, equation_isolated 1252, all 29128
+   counters: Tab_matched=452, Tab_dropped=205
+   geometry: table_near_miss=38, table_pairs=452, table_partial_lt90=97
+[S-F] preds/phase2/transplant/marker/test/S-F: pages 1400 status {'ok': 1400} | source items: table 657, equation_isolated 1252, all 29128
+   counters: F_matched=802, F_dropped=450
+   geometry: equation_isolated_near_miss=125, equation_isolated_pairs=802, equation_isolated_partial_lt90=368
+[S-LRO] preds/phase2/transplant/marker/test/S-LRO: pages 1400 status {'ok': 1400} | source items: table 657, equation_isolated 1252, all 29128
+   counters: L_injected=29128, E_bypassed_GT_expand=1512
+[LOO-T] preds/phase2/transplant/marker/test/LOO-T: pages 1400 status {'ok': 1400} | source items: table 657, equation_isolated 1252, all 29128
+   counters: Tab_matched=657, F_matched=1252, L_injected=29128, E_bypassed_GT_expand=1512

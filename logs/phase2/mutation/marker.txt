@@ -1,0 +1,13 @@
+== marker
+  injection neighbour_word     arm=S-F  detected 5/5
+  injection doubled_$$         arm=S-F  detected 5/5
+  injection deleted_paragraph  arm=S-F  detected 5/5
+  injection injected_formula   arm=S-F  detected 5/5
+  injection injected_text      arm=S-T  detected 5/5
+  injection mixed_image_line   NOT TESTED (no applicable dev page)
+  injection mixed_table_html   NOT TESTED (no applicable dev page)
+  injection mixed_caption      NOT TESTED (no applicable dev page)
+  layout    dropped_child      arm=S-F  detected 5/5
+  layout    dropped_block      arm=S-F  detected 5/5
+  layout    changed_label      arm=S-F  detected 5/5
+  layout    shifted_box        arm=S-F  detected 5/5
