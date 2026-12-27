@@ -200,3 +200,4 @@ test_docling_S-T_tcov07,record,,,ijdar_tcov_test_docling.csv,high,R5 used by a b
 test_marker_S-T_tcov03,record,,,ijdar_tcov_test_marker.csv,high,R5 used by a bootstrap CSV of record / figure,,
 test_marker_S-T_tcov05,record,,,ijdar_tcov_test_marker.csv,high,R5 used by a bootstrap CSV of record / figure,,
 test_marker_S-T_tcov07,record,,,ijdar_tcov_test_marker.csv,high,R5 used by a bootstrap CSV of record / figure,,
+test_mineru_LOO-LRO_mz_cachedCHECK,record,,,§3.4 fresh-vs-cached score check (identical per-page scores),high,R12 cited in the paper (§3.4 fresh-vs-cached score check (identical per-page scores)); added in the review round 2026-12-27,,

@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.1.5 (2026-12-27)
+- Added `docs/round8_frozen.md` (frozen transplant protocol with the pre-registered claims) and the fresh-vs-cached score check of MinerU's LOO-LRO arm (cache-assembled arm scored; per-page scores identical to the fresh arm of record). `results/runs.csv` and `results/runs_flags.csv` gain that check run (status `record`, cited in the paper). No other code or results changed.
+
 ## 1.1.4 (2026-12-27)
 - Added `results/runs_flags.csv`: the status of every run in `results/runs.csv` (record, superseded, invalid, check, smoke, replication), with the replacing run, where it is used and a note for non-record rows. No code or results changed.
 

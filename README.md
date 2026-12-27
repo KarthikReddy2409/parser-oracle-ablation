@@ -7,10 +7,10 @@ License: GPL-3.0-or-later (`LICENSE`); third-party components: `THIRD_PARTY.md`;
 
 ## Key findings
 For three open-source parsers (MinerU, Docling, Marker), one stage at a time is replaced with OmniDocBench ground truth and 1,400 held-out pages are scored with paired bootstrap confidence intervals:
-- The largest single-stage gain lies in a different stage for each tool: tables for MinerU; layout and reading order for Marker (narrowly ahead of tables, not robust to document clustering, on a baseline below its published score); and formulas for Docling, whose default configuration has no formula recognition.
-- Tables are a major cost for all three (+16.5 to +29.6 TEDS), while perfect text recognition improves text edit distance by at most 4.2 points alone and 7.3 with every other stage perfect.
-- Transplanted real components rank stages as the oracle does on 5 of 6 stage pairs; the one reversal coincides with stage-specific transfer rates.
-- OmniDocBench's evaluator couples or omits its metrics in five ways, which can credit the wrong stage; the paper recommends per-metric reporting.
+- The largest single-stage gain lies in a different stage for each tool, robustly only for MinerU: tables for MinerU; layout and reading order for Marker (narrowly ahead of tables, not robust to document clustering, on a baseline below its published score); and formulas for Docling, whose default configuration has no formula recognition (with it on, the formula oracle gains about as much as MinerU's).
+- Tables are a major cost for all three (+16.5 to +29.6 TEDS), while perfect text on matched regions (a lower bound on text recognition's cost) improves text edit distance by at most 4.2 points alone and 7.3 with every other stage perfect.
+- Transplanted real components rank stages as the oracle does on 5 of 6 stage pairs, two of them through formula-off Docling's missing formula stage; MinerU's formulas do not help formula-on Docling, and the one reversal coincides with stage-specific transfer rates.
+- OmniDocBench's evaluator couples or omits its metrics in five ways (one tentative), which can credit the wrong stage; the paper recommends per-metric reporting.
 
 ## What this contains
 - `scripts/phase2/`: the ground-truth (GT) injection harnesses for MinerU 3.4.0 (pipeline backend; harness v7, see `CHANGELOG.md`), Docling 2.149.0 (standard pipeline,
@@ -43,6 +43,11 @@ For three open-source parsers (MinerU, Docling, Marker), one stage at a time is 
   reported number), `superseded` (replaced by a later run, named in `superseded_by`), `invalid` (a known bug; replaced), `check` (a
   verification or sanity run, not a result), `smoke` (3-page pipeline test), `replication` (the original MinerU replication run; its re-run is
   of record). Every run the paper cites is `record`.
+- `docs/round8_frozen.md`: the frozen transplant protocol, including the pre-registered test claims (its Section 5). It was first committed at
+  01:15 on 21 November 2026, when the first test transplant model run started and 17.6 hours before any test transplant arm was scored;
+  later commits only appended bug-fix entries (Section 7) and notes (Section 8), and the claims did not change.
+- `logs/ijdar/review/loo_lro_fresh_vs_cached.txt` and `results/runs/test_mineru_LOO-LRO_mz_cachedCHECK/`: the MinerU LOO-LRO arm assembled
+  from the cache, scored to show that its 7 pages differing from the fresh run of record leave every per-page score unchanged.
 - `logs/`: the gate logs of record (aggregate counts only): injection-correctness, layout-invariant, nested-duplicate and fresh-vs-cached
   checks of the test arms for each tool (`logs/phase2/test_v7/` MinerU, `logs/phase2/docling/test_B/` and `.../items_recheck/` Docling,
   `logs/phase2/marker/test_v3b/` Marker), the transplant arms (`logs/phase2/transplant/test/`) and the text-matching threshold runs
